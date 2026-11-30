@@ -3,23 +3,23 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,297",
-  "value": 7297.49,
-  "change": "+1.6% on Fri 27 Nov in a Black Friday half-day session, capping a +5.6% week, its biggest weekly gain since April 2025. Rally was broad: Dow +1.2% to 50,775 (+5.5% for the week), Russell 2000 small caps about 2,750 (+6.5% for the week), equal-weight S&P 500 fund +1.2% vs +1.6% for the cap-weighted one. Still about 4–5% below the 6 Oct record",
+  "display": "~7,344",
+  "value": 7343.76,
+  "change": "+0.6% on Mon 30 Nov, a second straight gain, led by Alphabet and AI stocks. The Dow was flat (+0.04%, 50,795) and the Russell 2000 small caps edged up about 0.2% to 2,756, so tech did the lifting. The S&P 500 still lost about 3% in November and sits about 4% below its 6 Oct record",
   "status": "Watch",
-  "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov (closes); The Glass Desk weekly review 27 Nov (Russell 2000, equal-weight)"
+  "asof": "Close 30 Nov 2026 (preliminary)",
+  "source": "Reuters via GV Wire 30 Nov (preliminary closes); Vista Partners 30 Nov (Russell 2000)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,130",
-  "value": 24129.5,
-  "change": "+2.3% on Fri 27 Nov, and +6.7% for the week, after the Nasdaq-100 briefly hit bear-market territory on Wed 25 Nov. Nasdaq-100 +2.6% to 26,726",
+  "display": "~24,450",
+  "value": 24447.96,
+  "change": "+1.3% on Mon 30 Nov (one source +1.45%), led by Alphabet, memory chips and cybersecurity, while software names fell after Anthropic said it would replace outside software tools with its own. Down almost 4% for November",
   "status": "Watch",
-  "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; The Glass Desk weekly review 27 Nov"
+  "asof": "Close 30 Nov 2026 (preliminary)",
+  "source": "Reuters via GV Wire 30 Nov; Vista Partners 30 Nov"
  },
  {
   "id": "sox",
@@ -27,21 +27,21 @@
   "label": "Semiconductor index (SOX)",
   "display": "9,187",
   "value": 9186.71,
-  "change": "+4.7% on Fri 27 Nov from 8,775 on Wed 25 Nov, as chips led the rebound: Micron +7.6%, Broadcom +3.8%, TSMC ADR +3.2%, SanDisk about +16%. Still below its 17 Nov level of 9,643. Chip fund SMH +10% for the week",
+  "change": "Chips rose again on Mon 30 Nov, led by Broadcom (Morgan Stanley's new top chip pick, replacing Nvidia) and memory makers Micron, SK hynix, Sandisk, Seagate and Western Digital, but no closing index level was published in the sources checked. Last confirmed: 9,187 on Fri 27 Nov (+4.7%)",
   "status": "Watch",
   "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; The Glass Desk weekly review 27 Nov"
+  "source": "BigGo Finance 27 Nov (level); Reuters via GV Wire and Yahoo Finance 30 Nov (Monday direction)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "US$150.49",
-  "value": 150.49,
-  "change": "+0.8% on Fri 27 Nov, its first gain in three sessions, lagging the chip rebound. Still about 30% below a month ago. Jensen Huang was reinstated as CEO on 23 Nov; the board investigation and a congressional probe continue, and Reuters has reported SEC staff are examining possible accounting issues (no finding of wrongdoing). S&P Global Ratings has put Nvidia’s AA rating on watch for a possible downgrade within 90 days over governance; Moody’s cut its outlook to stable on 18 Nov",
+  "display": "~US$150.6",
+  "value": 150.59,
+  "change": "About flat on Mon 30 Nov (US$150.59, +0.1% late in the session; no official close found) while other chips rallied; down about 27% in November. Morgan Stanley dropped it as top chip pick for Broadcom. Huang gives House committees a closed-door interview Tue 1 Dec and faces a public Senate Banking hearing on export controls Thu 3 Dec. Nvidia announced tougher export safeguards, including a chip-location tool for non-US clouds and a new chief compliance officer. S&P Global still has its AA rating on watch for downgrade; SEC staff examination reported by Reuters (no finding of wrongdoing)",
   "status": "Stress",
-  "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; The Glass Desk weekly review 27 Nov; AP via BNN Bloomberg 26 Nov (S&P Global warning)"
+  "asof": "30 Nov 2026 (late session, about 3:35pm ET)",
+  "source": "Yahoo Finance live 30 Nov; Reuters via GV Wire 30 Nov; FinanceFeeds 30 Nov; StockTitan 30 Nov"
  },
  {
   "id": "amd",
@@ -49,43 +49,43 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "US$424.54",
   "value": 424.54,
-  "change": "+4.6% on Fri 27 Nov in the chip rebound (one source), after falls on 24–25 Nov. The Hunterbrook allegation about firmware reaching a blacklisted Chinese server maker is still unresolved (AMD denies wrongdoing)",
+  "change": "+4.6% on Fri 27 Nov; up about 2% before Monday's open (US$433), but no Monday close found. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Stress",
   "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; BigGo Finance 24 Nov"
+  "source": "BigGo Finance 27 Nov; FinanceFeeds 30 Nov (pre-market)"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~23.8",
-  "value": 23.81,
-  "change": "Fell about 11% to 23.8 on Fri 27 Nov, down about a third over the week from its spike. Still above its long-run average of about 20",
+  "display": "~21.7",
+  "value": 21.72,
+  "change": "Fell about 9% to 21.7 on Mon 30 Nov, its lowest since the mid-November spike, but still above its long-run average of about 20",
   "status": "Watch",
-  "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; The Glass Desk weekly review 27 Nov"
+  "asof": "Close 30 Nov 2026",
+  "source": "Vista Partners 30 Nov; Yahoo Finance live 30 Nov (22.1 late session)"
  },
  {
   "id": "crwv",
   "group": "Credit",
   "label": "CoreWeave 5-yr default protection",
-  "display": "~1,233 bp",
-  "value": 1232.6,
-  "change": "No dated default-swap figure since Fri 20 Nov (1,233 bp intraday high). A 25 Nov Disruption Banking report put CoreWeave protection at 1,314 bp, a record, but gave no date, so the clock still uses 20 Nov. Shares rose about 12% over the week (+22% on Monday) to around US$43–44, after −11.9% on Tue 24 Nov. AI-debt ETFs that would bet against CoreWeave, Oracle and Meta credit have been filed with the SEC",
+  "display": "~1,314 bp",
+  "value": 1314,
+  "change": "A record 1,314 bp on Wed 25 Nov (S&P Global data via Bloomberg), deep in distressed territory and up from about 1,233 bp on 20 Nov; that implies roughly a two-in-three chance of default over five years on market pricing. No later figure. Shares rose with AI stocks on Mon 30 Nov",
   "status": "Stress",
-  "asof": "20 Nov 2026",
-  "source": "Le Private Banker 20 Nov (default swap data); Disruption Banking 25 Nov; The Glass Desk weekly review 27 Nov"
+  "asof": "25 Nov 2026",
+  "source": "Esscher 25 Nov (S&P Global via Disruption Banking/Bloomberg); 24/7 Wall St via Yahoo Finance 28 Nov; Reuters via GV Wire 30 Nov"
  },
  {
   "id": "orcl",
   "group": "Credit",
   "label": "Oracle 5-yr default protection",
-  "display": "~328 bp",
-  "value": 328,
-  "change": "No dated default-swap figure since Fri 20 Nov (about 328 bp, above this watch’s 300 bp bursting level). A 25 Nov Disruption Banking report cited a record 356 bp and SoftBank at 501 bp, without a date. Oracle shares rose about 5% over the week despite a 4.8% fall on Wed 25 Nov. Rated BBB-; no rating change reported",
+  "display": "~356 bp",
+  "value": 356,
+  "change": "A record of about 356 bp on Wed 25 Nov (S&P Global data via Bloomberg; another report gives 377 bp for the same day), above this watch's 300 bp bursting level and up about 73% in three months. SoftBank's protection hit 501 bp, its highest since 2022. Oracle is still rated investment grade (BBB-), but default swaps price it like junk",
   "status": "Stress",
-  "asof": "20 Nov 2026",
-  "source": "Le Private Banker 20 Nov (default swap data); Disruption Banking 25 Nov; The Glass Desk weekly review 27 Nov"
+  "asof": "25 Nov 2026",
+  "source": "Esscher 25 Nov (S&P Global via Disruption Banking/Bloomberg); 24/7 Wall St via Yahoo Finance 28 Nov"
  },
  {
   "id": "googl",
@@ -146,12 +146,12 @@
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~4.90%",
-  "value": 4.9,
-  "change": "About 4.90% on Fri 27 Nov in a shortened session, up about 3–5 bp as money moved back into stocks. 2-yr about 4.66%, 30-yr about 5.29% (intraday). Official closing yields were not yet published",
+  "display": "~4.92%",
+  "value": 4.92,
+  "change": "About 4.92% on Mon 30 Nov, roughly unchanged (sources range from 4.92% down 1 bp to 4.98% up 4 bp), and broadly flat for November. 2-yr about 4.78%, 30-yr about 5.35% (intraday). Chicago PMI beat forecasts at 57.4",
   "status": "Stress",
-  "asof": "27 Nov 2026 (early close, intraday)",
-  "source": "BigGo Finance 27 Nov (4.904%); Eurasia Business News 27 Nov (2-yr, 30-yr, intraday)"
+  "asof": "30 Nov 2026",
+  "source": "Vista Partners 30 Nov (4.923%); Trading Economics 30 Nov; Eurasia Business News 30 Nov (2-yr, 30-yr, intraday)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "3.75–4.00%",
   "value": 4,
-  "change": "A 25 bp hike on 9 Dec is about 97–99% priced after October PCE inflation rose to 3.8% a year (core 3.3%) and Q3 growth was revised up to 4.3%. Markets expect another hike in January or early 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decision at 6am Thursday 10 Dec",
+  "change": "A 25 bp hike on 9 Dec is fully priced (Reuters, 30 Nov; about 95% in one pre-market estimate), with more hikes expected in 2027 and some bets on a larger January move. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decision at 6am Thursday 10 Dec",
   "status": "Stress",
-  "asof": "27 Nov 2026",
-  "source": "CME FedWatch 26 Nov via Quackonomist (97.4%); Mitrade via FinanceFeeds 27 Nov (99.4%); BigGo Finance 27 Nov"
+  "asof": "30 Nov 2026",
+  "source": "Reuters via GV Wire 30 Nov; Options Oracle 30 Nov; Trading Economics 30 Nov; Vista Partners 30 Nov"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$83.1",
-  "value": 83.08,
-  "change": "WTI settled at US$83.08 on Fri 27 Nov (−0.7% from Wednesday, −0.9% for the week). Brent fell 1.2% to US$95.44 but rose about 3% for the week, its first weekly gain in November, on attacks on tankers and Saudi facilities. OPEC+ is expected to hold output at Sunday’s meeting",
+  "display": "~US$82.4",
+  "value": 82.4,
+  "change": "WTI settled at US$82.40 on Mon 30 Nov (−0.8%), down about 21% in November, its first monthly loss since June. Brent's January contract expired at US$95.66; the new front-month February contract settled at US$90.44 (about −19% for the month). OPEC+ deferred its 2027 output baselines to June 2027 amid rifts; Middle East exports keep flowing despite attacks",
   "status": "Watch",
-  "asof": "Settle 27 Nov 2026",
-  "source": "Reuters via AOL 27 Nov; Political.org 27 Nov"
+  "asof": "Settle 30 Nov 2026",
+  "source": "Reuters via rallies.ai 30 Nov; Esscher 30 Nov (OPEC+); Options Oracle 30 Nov"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,675/oz",
-  "value": 3674.5,
-  "change": "Gold futures rose about 3.9% to around US$3,675 on Fri 27 Nov (+4.5% for the week), rebounding from a 15-month low; silver jumped about 6%. Metals rose with stocks, so no forced-selling signal",
+  "display": "~US$3,660/oz",
+  "value": 3660.2,
+  "change": "About −0.2% to US$3,660 on Mon 30 Nov after Friday's 4% jump, touching a 15-month low earlier in the session; a third monthly fall. Silver about −1.3%. Gold drifted down while stocks rose, so no forced-selling signal",
   "status": "Watch",
-  "asof": "27 Nov 2026 (US session)",
-  "source": "The Glass Desk weekly review 27 Nov (Yahoo front-month); FinanceFeeds 27 Nov; Eurasia Business News 27 Nov"
+  "asof": "30 Nov 2026 (US session)",
+  "source": "Vista Partners 30 Nov; Kitco via Eurasia Business News 30 Nov; Yahoo Finance live 30 Nov"
  },
  {
   "id": "copper",

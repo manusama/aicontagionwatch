@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,344",
-  "value": 7343.76,
-  "change": "+0.6% on Mon 30 Nov, a second straight gain, led by Alphabet and AI stocks. The Dow was flat (+0.04%, 50,795) and the Russell 2000 small caps edged up about 0.2% to 2,756, so tech did the lifting. The S&P 500 still lost about 3% in November and sits about 4% below its 6 Oct record",
+  "display": "~7,404",
+  "value": 7404.2,
+  "change": "+0.8% to 7,404 on Tue 1 Dec, a third straight gain, again led by AI and chip stocks. The Dow rose 0.2% to 50,940 and the Russell 2000 small caps 0.5% to 2,766, but more S&P 500 stocks fell than rose (233 up, 251 down), so the rally stayed narrow. AP puts the index about 5% below its early-October record",
   "status": "Watch",
-  "asof": "Close 30 Nov 2026 (preliminary)",
-  "source": "Reuters via GV Wire 30 Nov (preliminary closes); Vista Partners 30 Nov (Russell 2000)"
+  "asof": "Close 1 Dec 2026",
+  "source": "InvestingLive 1 Dec (closes, breadth); AP via Rock FM 1 Dec; Yahoo Finance live 1 Dec"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,450",
-  "value": 24447.96,
-  "change": "+1.3% on Mon 30 Nov (one source +1.45%), led by Alphabet, memory chips and cybersecurity, while software names fell after Anthropic said it would replace outside software tools with its own. Down almost 4% for November",
+  "display": "~24,800",
+  "value": 24800.05,
+  "change": "+1.3% to 24,800 on Tue 1 Dec (Nasdaq 100 +1.7%), led by AMD, Broadcom, Nvidia and networking chips, even as the 10-yr yield went back above 5%. Microsoft fell about 2-3%",
   "status": "Watch",
-  "asof": "Close 30 Nov 2026 (preliminary)",
-  "source": "Reuters via GV Wire 30 Nov; Vista Partners 30 Nov"
+  "asof": "Close 1 Dec 2026",
+  "source": "InvestingLive 1 Dec; AP via Rock FM 1 Dec; 24/7 Wall St 1 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "9,187",
-  "value": 9186.71,
-  "change": "Chips rose again on Mon 30 Nov, led by Broadcom (Morgan Stanley's new top chip pick, replacing Nvidia) and memory makers Micron, SK hynix, Sandisk, Seagate and Western Digital, but no closing index level was published in the sources checked. Last confirmed: 9,187 on Fri 27 Nov (+4.7%)",
+  "display": "~9,725",
+  "value": 9724.72,
+  "change": "Up about 3% to 9,725 in Tuesday afternoon trade on 1 Dec (no close found), a third straight rise. Broadcom closed +6.5% and AMD +8.4%; Cerebras jumped about 20% intraday on a multiyear Nvidia deal before paring gains. Last confirmed close: 9,187 on Fri 27 Nov",
   "status": "Watch",
-  "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov (level); Reuters via GV Wire and Yahoo Finance 30 Nov (Monday direction)"
+  "asof": "1 Dec 2026 (intraday, afternoon)",
+  "source": "Longbridge 1 Dec (intraday level); AP via Rock FM 1 Dec; InvestingLive 1 Dec; Yahoo Finance live 1 Dec"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$150.6",
-  "value": 150.59,
-  "change": "About flat on Mon 30 Nov (US$150.59, +0.1% late in the session; no official close found) while other chips rallied; down about 27% in November. Morgan Stanley dropped it as top chip pick for Broadcom. Huang gives House committees a closed-door interview Tue 1 Dec and faces a public Senate Banking hearing on export controls Thu 3 Dec. Nvidia announced tougher export safeguards, including a chip-location tool for non-US clouds and a new chief compliance officer. S&P Global still has its AA rating on watch for downgrade; SEC staff examination reported by Reuters (no finding of wrongdoing)",
+  "display": "US$156.67",
+  "value": 156.67,
+  "change": "+2.7% to US$156.67 on Tue 1 Dec, still about 34% below its 6 Oct record (AP). Nvidia unveiled Kyber Galaxy, a space-computing system designed with SpaceX, and a multiyear deal with Cerebras. Huang gave a closed-door interview to House lawmakers on Tuesday, saying in prepared remarks he did not believe Alice Huang was a Chinese intelligence asset and that, as far as he knows, her company did not divert chips to China; Rep. Brian Mast wants a full damage assessment. Public Senate Banking hearing Thu 3 Dec. S&P Global still has its AA rating on watch for downgrade",
   "status": "Stress",
-  "asof": "30 Nov 2026 (late session, about 3:35pm ET)",
-  "source": "Yahoo Finance live 30 Nov; Reuters via GV Wire 30 Nov; FinanceFeeds 30 Nov; StockTitan 30 Nov"
+  "asof": "Close 1 Dec 2026",
+  "source": "Yahoo Finance live 1 Dec (close); AP via Rock FM 1 Dec; StockTitan 1 Dec"
  },
  {
   "id": "amd",
@@ -49,21 +49,21 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "US$424.54",
   "value": 424.54,
-  "change": "+4.6% on Fri 27 Nov; up about 2% before Monday's open (US$433), but no Monday close found. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "change": "Jumped about 8.4% on Tue 1 Dec, the best of the big chip makers (InvestingLive, AP), but no closing price was found, so the level shown is still Friday 27 Nov. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Stress",
   "asof": "Close 27 Nov 2026",
-  "source": "BigGo Finance 27 Nov; FinanceFeeds 30 Nov (pre-market)"
+  "source": "Stock Analysis (27 Nov close); InvestingLive 1 Dec; AP via Rock FM 1 Dec"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~21.7",
-  "value": 21.72,
-  "change": "Fell about 9% to 21.7 on Mon 30 Nov, its lowest since the mid-November spike, but still above its long-run average of about 20",
+  "display": "~19.3",
+  "value": 19.33,
+  "change": "Fell about 12% to 19.3 on Tue 1 Dec, back below its long-run average of about 20 for the first time since the mid-November spike",
   "status": "Watch",
-  "asof": "Close 30 Nov 2026",
-  "source": "Vista Partners 30 Nov; Yahoo Finance live 30 Nov (22.1 late session)"
+  "asof": "Close 1 Dec 2026",
+  "source": "Yahoo Finance 1 Dec (market close ticker)"
  },
  {
   "id": "crwv",
@@ -146,12 +146,12 @@
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~4.92%",
-  "value": 4.92,
-  "change": "About 4.92% on Mon 30 Nov, roughly unchanged (sources range from 4.92% down 1 bp to 4.98% up 4 bp), and broadly flat for November. 2-yr about 4.78%, 30-yr about 5.35% (intraday). Chicago PMI beat forecasts at 57.4",
+  "display": "~5.05%",
+  "value": 5.05,
+  "change": "Rose about 12-13 bp to about 5.05% on Tue 1 Dec, back above 5% for the first time in nearly two weeks, after stronger US manufacturing (ISM 55.4, prices paid 70.2) and job openings (7.7m) data. Stocks rallied anyway. Homebuilders fell. No 2-yr or 30-yr closing levels found",
   "status": "Stress",
-  "asof": "30 Nov 2026",
-  "source": "Vista Partners 30 Nov (4.923%); Trading Economics 30 Nov; Eurasia Business News 30 Nov (2-yr, 30-yr, intraday)"
+  "asof": "1 Dec 2026",
+  "source": "AP via Rock FM 1 Dec (5.05% from 4.93%); Yahoo Finance live 1 Dec (5.06% intraday)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "3.75–4.00%",
   "value": 4,
-  "change": "A 25 bp hike on 9 Dec is fully priced (Reuters, 30 Nov; about 95% in one pre-market estimate), with more hikes expected in 2027 and some bets on a larger January move. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decision at 6am Thursday 10 Dec",
+  "change": "CME FedWatch on 1 Dec: about 92% chance of a 25 bp hike on 9 Dec and 8% of a 50 bp hike, with more hikes expected in 2027. Fed supervision chief Bowman testified to Congress on Tuesday. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decision at 6am Thursday 10 Dec",
   "status": "Stress",
-  "asof": "30 Nov 2026",
-  "source": "Reuters via GV Wire 30 Nov; Options Oracle 30 Nov; Trading Economics 30 Nov; Vista Partners 30 Nov"
+  "asof": "1 Dec 2026",
+  "source": "TipRanks 1 Dec (CME FedWatch); Yahoo Finance live 1 Dec; StockTitan 1 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$82.4",
-  "value": 82.4,
-  "change": "WTI settled at US$82.40 on Mon 30 Nov (−0.8%), down about 21% in November, its first monthly loss since June. Brent's January contract expired at US$95.66; the new front-month February contract settled at US$90.44 (about −19% for the month). OPEC+ deferred its 2027 output baselines to June 2027 amid rifts; Middle East exports keep flowing despite attacks",
+  "display": "~US$86.4",
+  "value": 86.41,
+  "change": "WTI settled at US$86.41 on Tue 1 Dec (+4.9%), and Brent rose about 4.8% to US$94.79, after renewed tanker attacks and Iranian mine claims in the Strait of Hormuz revived supply fears. That reverses part of November's roughly 21% fall",
   "status": "Watch",
-  "asof": "Settle 30 Nov 2026",
-  "source": "Reuters via rallies.ai 30 Nov; Esscher 30 Nov (OPEC+); Options Oracle 30 Nov"
+  "asof": "Settle 1 Dec 2026",
+  "source": "InvestingLive 1 Dec (WTI settle); AP via Rock FM 1 Dec (Brent); Wise Voter 1 Dec"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,660/oz",
-  "value": 3660.2,
-  "change": "About −0.2% to US$3,660 on Mon 30 Nov after Friday's 4% jump, touching a 15-month low earlier in the session; a third monthly fall. Silver about −1.3%. Gold drifted down while stocks rose, so no forced-selling signal",
+  "display": "~US$3,604/oz",
+  "value": 3603.9,
+  "change": "Spot gold fell about 0.7% to US$3,604 on Tue 1 Dec (futures about −0.8% to US$3,636) as higher yields, a firm US dollar and Fed hike bets weighed; down about 8% over a month. Gold fell while stocks rose, so this is not the forced-selling pattern",
   "status": "Watch",
-  "asof": "30 Nov 2026 (US session)",
-  "source": "Vista Partners 30 Nov; Kitco via Eurasia Business News 30 Nov; Yahoo Finance live 30 Nov"
+  "asof": "1 Dec 2026 (spot, about 1pm ET)",
+  "source": "TipRanks 1 Dec; Yahoo Finance 1 Dec (gold futures)"
  },
  {
   "id": "copper",

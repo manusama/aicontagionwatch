@@ -7,13 +7,13 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips kept rising on Monday 30 Nov, led by Broadcom (Morgan Stanley's new top chip pick in place of Nvidia) and memory makers Micron, SK hynix, Sandisk, Seagate and Western Digital. Nvidia was about flat near US$150.6 and lost about 27% in November. Huang gives House committees a closed-door interview on Tuesday and faces a public Senate Banking hearing on export controls on Thursday (from about 2am Friday Melbourne time). Nvidia has added a chip-location tool for non-US clouds and a chief compliance officer. S&P Global still has its AA rating on watch for downgrade.",
-  "status": "Rebounding; Nvidia lagging",
+  "why": "Chips rose for a third day on Tuesday 1 Dec: AMD about +8.4%, Broadcom +6.5% and Nvidia +2.7% to US$156.67, with the semiconductor index up about 3% in the afternoon. Nvidia unveiled a space-computing system with SpaceX and a multiyear Cerebras deal. In a closed-door House interview, Huang said he did not believe Alice Huang was a Chinese intelligence asset and, as far as he knows, her company did not divert chips to China; his public Senate Banking hearing on export controls is on Thursday (from about 2am Friday Melbourne time). Nvidia is still about 34% below its October record, and S&P Global still has its AA rating on watch for downgrade.",
+  "status": "Third day up",
   "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "Money markets fully price a 25 bp hike on 9 Dec (Reuters, 30 Nov), with more hikes expected in 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decides at 6am Thursday 10 Dec.",
+  "why": "CME FedWatch on 1 Dec put about a 92% chance on a 25 bp hike on 9 Dec and 8% on a 50 bp hike, after stronger US manufacturing and job-openings data. More hikes are expected in 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decides at 6am Thursday 10 Dec.",
   "status": "Fully priced",
   "state": "Stress"
  },
@@ -25,20 +25,20 @@
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic jumped again on Monday, closing above US$100 (reports put it about +16% to roughly US$106, its best day since listing), well above its US$83 IPO price. CEO Dario Amodei said pretraining of its next model is delayed to January for safety work, and that Anthropic will replace outside software tools with its own, which hit software stocks. No new OpenAI funding news. Nvidia's US$118bn of customer guarantees, about US$105bn tied to one OpenAI campus, remains in focus. (Disclosure: Claude is made by Anthropic.)",
+  "why": "Anthropic rose again on Tuesday, trading around US$109-111 (+3-4%) after Monday's record close of US$106.45, well above its US$83 IPO price; Dan Ives and Baird started coverage at Outperform, while HSBC (Hold, US$90) warned its large fixed compute commitments could weigh if demand cools. OpenAI reportedly expects about US$45bn of cash burn in 2026, about 80% above its earlier forecast (The Information). Nvidia's US$118bn of customer guarantees, about US$105bn tied to one OpenAI campus, remains in focus. (Disclosure: Claude is made by Anthropic.)",
   "status": "Well above IPO price",
   "state": "Watch"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "About 4.92% on Monday, roughly unchanged, and broadly flat for November. Yields are not falling while stocks rise, so the bursting pattern (yields falling sharply while stocks fall) is absent.",
-  "status": "~4.92%, steady",
-  "state": "Watch"
+  "why": "The 10-yr rose about 12 bp to about 5.05% on Tuesday, back above 5% for the first time in nearly two weeks, after strong manufacturing and job-openings data. Stocks rose anyway. Yields are rising, not falling, so the bursting pattern (yields falling sharply while stocks fall) is absent, but higher borrowing costs add pressure on debt-funded AI build-outs.",
+  "status": "Back above 5%",
+  "state": "Stress"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "WTI settled at US$82.40 on Monday (−0.8%), about 21% lower in November, its first monthly fall since June. Brent's new front-month contract settled at US$90.44. OPEC+ put off setting 2027 output baselines until June 2027 amid rifts, while Middle East exports keep flowing despite attacks. Lower oil eases some inflation pressure on the Fed.",
-  "status": "~US$82 WTI, ~US$90 Brent",
+  "why": "WTI jumped 4.9% to settle at US$86.41 on Tuesday and Brent rose about 4.8% to US$94.79 after renewed tanker attacks and Iranian mine claims in the Strait of Hormuz. That reverses part of November's roughly 21% fall and adds back some inflation pressure just before the Fed meets.",
+  "status": "~US$86 WTI, ~US$95 Brent",
   "state": "Watch"
  },
  {
@@ -49,7 +49,7 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Monday's gains were narrow: the Nasdaq rose about 1.3% and the S&P 500 0.6%, but the Dow was flat and small caps rose only about 0.2%, while software stocks fell. After last week's broad rebound, leadership has narrowed back to AI and chip names.",
+  "why": "Tuesday's gains were narrow again: the Nasdaq rose 1.3% and the S&P 500 0.8%, but more S&P 500 stocks fell than rose (233 up, 251 down), the Dow rose only 0.2% and small caps 0.5%. Leadership is concentrated in AI and chip names.",
   "status": "Narrowing",
   "state": "Watch"
  }

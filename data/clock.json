@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 4.92,
+  "now": 5.05,
   "unit": "%",
-  "now_display": "~4.92% (30 Nov, about unchanged)",
+  "now_display": "~5.05% (1 Dec, back above 5%)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike fully priced, more expected in 2027, 30 Nov)",
+  "now_display": "~2 (Dec hike ~92% for 25 bp plus 8% for 50 bp, more in 2027; CME FedWatch 1 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 21.72,
+  "now": 19.33,
   "unit": "",
-  "now_display": "~21.7 (30 Nov close, down ~9%)",
+  "now_display": "~19.3 (1 Dec close, down ~12%)",
   "thresholds": "15 → 30"
  },
  {
@@ -80,7 +80,7 @@
   "breach": 1,
   "now": 0.5,
   "unit": "score",
-  "now_display": "US$11bn wired 6 Nov at US$1.25tn; up to US$9bn more",
+  "now_display": "US$11bn wired 6 Nov at US$1.25tn; reported 2026 cash burn ~US$45bn, ~80% above earlier forecast",
   "thresholds": "Funded → delayed or renegotiated"
  }
 ]

@@ -3,7 +3,7 @@
   "title": "Temperature",
   "question": "How much of the market rides on AI",
   "metric": "Share of the US share market held by its 10 biggest companies",
-  "now": 37.0,
+  "now": 38.2,
   "cold": 20,
   "hot": 45,
   "redline": 35,
@@ -11,9 +11,9 @@
    "value": 26,
    "label": "2000 peak"
   },
-  "display": "37.0%",
-  "asof": "12 Nov 2026",
-  "source": "Trefis (13 Nov 2026), from SPDR S&P 500 ETF holdings at the 12 Nov close; Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
+  "display": "38.2%",
+  "asof": "1 Dec 2026",
+  "source": "Slickcharts S&P 500 index weights, sum of the 10 largest (accessed 2 Dec 2026; Alphabet's two share classes counted separately, so not directly comparable with the earlier Trefis figure); Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
   "update_note": "Sum the 10 largest weights in the S&P 500 (for example from Slickcharts or SPY holdings)."
  },
  "pressure": {
@@ -24,13 +24,13 @@
    {
     "id": "ust10",
     "label": "US 10-year bond yield",
-    "now": 4.92,
+    "now": 5.05,
     "low": 4.0,
     "high": 5.5,
     "weight": 0.35,
-    "display": "~4.92%",
-    "asof": "30 Nov 2026",
-    "source": "Vista Partners 30 Nov; Trading Economics 30 Nov"
+    "display": "~5.05%",
+    "asof": "1 Dec 2026",
+    "source": "AP via Rock FM 1 Dec; Yahoo Finance live 1 Dec"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 90.44,
+    "now": 94.79,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$90.40",
-    "asof": "30 Nov 2026 (settle, February contract)",
-    "source": "Reuters via rallies.ai 30 Nov"
+    "display": "~US$94.80",
+    "asof": "1 Dec 2026 (late session, February contract)",
+    "source": "AP via Rock FM 1 Dec"
    },
    {
     "id": "aucpi",

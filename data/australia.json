@@ -17,11 +17,11 @@
   "display": "CPI 4.9%, cash rate 4.85%",
   "status": "Stress",
   "channel": "Two forces pull in opposite directions. The AI boom itself has added to inflation through global energy and equipment demand, and the RBA cites it directly. A bust would cool demand, but a falling Australian dollar, which tends to drop when global markets sell off, makes imports and fuel dearer.",
-  "reading": "Headline inflation jumped to 4.9% in the year to October, the highest since 2023 and above forecasts (trimmed mean 3.8%, up from 3.6%). Housing (+6.4%), fuel (+32.5%) and electricity (+25.2%, as last year’s power rebates dropped out) led the rise. The RBA raised the cash rate to 4.85% on 3 November, an 18-year high, in a 6–3 split vote. Even so, markets on 25 November priced about a 97% chance the RBA holds in December, and the Australian dollar fell to about US$0.659.",
+  "reading": "Headline inflation jumped to 4.9% in the year to October, the highest since 2023 and above forecasts (trimmed mean 3.8%, up from 3.6%). Housing (+6.4%), fuel (+32.5%) and electricity (+25.2%, as last year’s power rebates dropped out) led the rise. The RBA raised the cash rate to 4.85% on 3 November, an 18-year high, in a 6–3 split vote. Even so, markets on 25 November priced about a 97% chance the RBA holds in December, and the Australian dollar fell to about US$0.659. On 1 December RBA Governor Michele Bullock called inflation “uncomfortably high”, said data-centre construction is adding to demand in sectors already short of capacity, and warned that a deeper housing downturn is a downside risk; she said inflation should stay fairly high for about nine months before easing.",
   "watch": "The RBA decision at 2:30pm on 8 December, and whether fuel and power costs keep pushing inflation up while unemployment rises.",
-  "asof": "CPI Oct 2026; cash rate 3 Nov; market pricing 25 Nov",
+  "asof": "CPI Oct 2026; cash rate 3 Nov; Bullock remarks 1 Dec",
   "next": "RBA decision, 8 Dec 2026",
-  "source": "ABS CPI October 2026 (25 Nov); ABC News business live 25 Nov; CommBank 25 Nov; RBA decision 3 Nov 2026 via Westpac IQ and ABC"
+  "source": "ABS CPI October 2026 (25 Nov); ABC News business live 25 Nov; CommBank 25 Nov; RBA decision 3 Nov 2026 via Westpac IQ and ABC; ABC News 1 Dec (Bullock at the Australian Business Economists dinner)"
  },
  {
   "id": "govt",
@@ -29,11 +29,11 @@
   "display": "Small direct, large and growing indirect",
   "status": "Watch",
   "channel": "Government spending on AI itself is modest. The bigger exposure is policy that relies on private money: the National AI Plan (December 2025) aims to attract data-centre investment, and states compete for projects. If global AI investors pull back, promised data centres, jobs and grid upgrades could stall.",
-  "reading": "Direct commitments are small, such as A$29.9m for an AI Safety Institute. But private investment is surging: business investment jumped 12.2% in the September quarter (18.6% over the year), the biggest rise since the 2011 mining boom, driven by data-centre equipment, and firms raised their 2026–27 spending plans by 11.8%. RBA Governor Bullock has said about 70% of that equipment is imported, so less of it flows into local jobs. On 26 November a proposed A$32bn Anthropic-backed data centre in Queensland’s Western Downs won federal environmental approval (disclosure: Claude is made by Anthropic). Nvidia plans up to 2 gigawatts of Australian data-centre capacity by the end of 2027. AEMO reports more than 40% of data-centre projects proposed since 2025 have dropped out or gone backwards in the grid queue. The RBA’s forecasts assume no AI productivity boost and no regional data-centre hub.",
+  "reading": "Direct commitments are small, such as A$29.9m for an AI Safety Institute. But private investment is surging: business investment jumped 12.2% in the September quarter (18.6% over the year), the biggest rise since the 2011 mining boom, driven by data-centre equipment, and firms raised their 2026–27 spending plans by 11.8%. RBA Governor Bullock has said about 70% of that equipment is imported, so less of it flows into local jobs. On 26 November a proposed A$32bn Anthropic-backed data centre in Queensland’s Western Downs won federal environmental approval (disclosure: Claude is made by Anthropic). Nvidia plans up to 2 gigawatts of Australian data-centre capacity by the end of 2027. AEMO reports more than 40% of data-centre projects proposed since 2025 have dropped out or gone backwards in the grid queue. On 1 December Governor Bullock said the data-centre build-out will add substantially to demand over the next year or so, so other spending may need to slow to make room. The RBA’s forecasts assume no AI productivity boost and no regional data-centre hub.",
   "watch": "Whether the big data-centre plans get firm financing and grid connections, cancellations in Sydney and Melbourne, the September-quarter national accounts on 2 December, and any change to the National AI Plan.",
-  "asof": "Capex Sep qtr 2026 (26 Nov); Queensland approval 26 Nov; Nvidia plan 18 Nov",
+  "asof": "Capex Sep qtr 2026 (26 Nov); Queensland approval 26 Nov; Bullock remarks 1 Dec",
   "next": "National accounts 2 Dec; MYEFO, Dec 2026",
-  "source": "ABS Private New Capital Expenditure Sep 2026 (26 Nov); ABC News business live 26 Nov; TechTimes 26 Nov (Bullock on imports); AEMO 2026 ESOO via Data Centre Magazine; RBA Statement on Monetary Policy Nov 2026 via Westpac IQ; ABC News business live 18 Nov"
+  "source": "ABS Private New Capital Expenditure Sep 2026 (26 Nov); ABC News business live 26 Nov; TechTimes 26 Nov (Bullock on imports); AEMO 2026 ESOO via Data Centre Magazine; RBA Statement on Monetary Policy Nov 2026 via Westpac IQ; ABC News business live 18 Nov; ABC News 1 Dec (Bullock)"
  },
  {
   "id": "critical",

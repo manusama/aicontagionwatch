@@ -18,9 +18,9 @@
   "weight": 0.175,
   "calm": 500,
   "breach": 1500,
-  "now": 1314,
+  "now": 1534,
   "unit": "bp",
-  "now_display": "~1,314 bp (25 Nov record, S&P Global via Bloomberg)",
+  "now_display": "~1,534 bp (25 Nov record, ICE Data via Bloomberg; S&P Global series 1,314 bp)",
   "thresholds": "500 → 1,500 bp"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.05,
+  "now": 5.08,
   "unit": "%",
-  "now_display": "~5.05% (1 Dec, back above 5%)",
+  "now_display": "~5.08% (2 Dec, second day above 5%)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike ~92% for 25 bp plus 8% for 50 bp, more in 2027; CME FedWatch 1 Dec)",
+  "now_display": "~2 (Dec hike nearly 90% for 25 bp with some 50 bp bets, more in 2027; CME FedWatch 2 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 19.33,
+  "now": 18.35,
   "unit": "",
-  "now_display": "~19.3 (1 Dec close, down ~12%)",
+  "now_display": "~18.4 (2 Dec, late session)",
   "thresholds": "15 → 30"
  },
  {
@@ -80,7 +80,7 @@
   "breach": 1,
   "now": 0.5,
   "unit": "score",
-  "now_display": "US$11bn wired 6 Nov at US$1.25tn; reported 2026 cash burn ~US$45bn, ~80% above earlier forecast",
+  "now_display": "US$11bn wired 6 Nov at US$1.25tn; reported to be struggling to close a ~US$20bn round; 2026 cash burn ~US$45bn",
   "thresholds": "Funded → delayed or renegotiated"
  }
 ]

@@ -7,38 +7,38 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips rose for a third day on Tuesday 1 Dec: AMD about +8.4%, Broadcom +6.5% and Nvidia +2.7% to US$156.67, with the semiconductor index up about 3% in the afternoon. Nvidia unveiled a space-computing system with SpaceX and a multiyear Cerebras deal. In a closed-door House interview, Huang said he did not believe Alice Huang was a Chinese intelligence asset and, as far as he knows, her company did not divert chips to China; his public Senate Banking hearing on export controls is on Thursday (from about 2am Friday Melbourne time). Nvidia is still about 34% below its October record, and S&P Global still has its AA rating on watch for downgrade.",
-  "status": "Third day up",
+  "why": "Chips fell on Wednesday 2 Dec after the best start to December since 1997: Nvidia −3.2% to US$151.72, the chip fund SMH −2.5%, Intel about −3% and Astera Labs −8%. Lawmakers accused Huang of “willful blindness” after his closed-door House testimony, general counsel Tim Teter faced his own interview, and Nvidia was reportedly subpoenaed by the Justice Department as a witness in chip-smuggling probes. Huang’s public Senate Banking hearing on export controls is on Thursday (from about 2am Friday Melbourne time). Nvidia is about 36% below its October record, and S&P Global still has its AA rating on watch for downgrade.",
+  "status": "Rally snapped",
   "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "CME FedWatch on 1 Dec put about a 92% chance on a 25 bp hike on 9 Dec and 8% on a 50 bp hike, after stronger US manufacturing and job-openings data. More hikes are expected in 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decides at 6am Thursday 10 Dec.",
+  "why": "CME FedWatch on 2 Dec put nearly 90% on a 25 bp hike on 9 Dec, with some bets on 50 bp, even after softer private hiring (ADP +76,000 in November). More hikes are expected in 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decides at 6am Thursday 10 Dec.",
   "status": "Fully priced",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Dated figures now show new records on Wednesday 25 Nov: Oracle about 356 bp (another report says 377 bp), above the 300 bp bursting threshold, and CoreWeave 1,314 bp, deep in distressed territory and closing on 1,500 bp. SoftBank hit 501 bp. Both companies' shares rose with AI stocks on Monday, so stock and credit markets are telling different stories.",
-  "status": "Records; Oracle above 300 bp",
+  "why": "A newly found ICE Data reading (via Bloomberg) shows CoreWeave’s five-year protection hit a record 1,534 bp on Wednesday 25 Nov, above the 1,500 bp distress level, after its biggest one-day jump on record; S&P Global’s series gave 1,314 bp that day. Oracle was about 356 bp (another report says 377 bp), above the 300 bp bursting threshold, and SoftBank hit 501 bp. No later dated figures. Shares of both rose with AI stocks early this week, so stock and credit markets are telling different stories.",
+  "status": "Both past bursting levels on one series",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic rose again on Tuesday, trading around US$109-111 (+3-4%) after Monday's record close of US$106.45, well above its US$83 IPO price; Dan Ives and Baird started coverage at Outperform, while HSBC (Hold, US$90) warned its large fixed compute commitments could weigh if demand cools. OpenAI reportedly expects about US$45bn of cash burn in 2026, about 80% above its earlier forecast (The Information). Nvidia's US$118bn of customer guarantees, about US$105bn tied to one OpenAI campus, remains in focus. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Well above IPO price",
+  "why": "Anthropic closed at a record US$110.76 on Tuesday 1 Dec and slipped about 2% on Wednesday; it remains well above its US$83 IPO price. Its CFO sold about US$75m of shares on 27 Nov (disclosed 1 Dec), valuation expert Aswath Damodaran called its roughly US$2.3tn value “dystopian” (he puts it near US$1.4tn), and a lock-up release on 15 Dec frees up to about 300m more shares. OpenAI is reported to be struggling to close a ~US$20bn round at US$1.25tn, and expects about US$45bn of cash burn in 2026. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Above IPO price; insider selling",
   "state": "Watch"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr rose about 12 bp to about 5.05% on Tuesday, back above 5% for the first time in nearly two weeks, after strong manufacturing and job-openings data. Stocks rose anyway. Yields are rising, not falling, so the bursting pattern (yields falling sharply while stocks fall) is absent, but higher borrowing costs add pressure on debt-funded AI build-outs.",
-  "status": "Back above 5%",
+  "why": "The 10-yr edged up to about 5.08% on Wednesday, above 5% for a second day and up from 4.85% before Thanksgiving. Yields rose while tech stocks fell, so the bursting pattern (yields falling sharply while stocks fall) is absent, but higher borrowing costs keep pressure on debt-funded AI build-outs.",
+  "status": "Above 5% for a second day",
   "state": "Stress"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "WTI jumped 4.9% to settle at US$86.41 on Tuesday and Brent rose about 4.8% to US$94.79 after renewed tanker attacks and Iranian mine claims in the Strait of Hormuz. That reverses part of November's roughly 21% fall and adds back some inflation pressure just before the Fed meets.",
-  "status": "~US$86 WTI, ~US$95 Brent",
+  "why": "Oil rose for a second day on Wednesday: Brent briefly hit US$96.55 and settled about US$95.30, WTI about US$87, after Iran said more tankers struck mines in the Strait of Hormuz and an LNG tanker was hit by a projectile. That reverses part of November’s roughly 21% fall and adds inflation pressure just before the Fed and RBA meet.",
+  "status": "~US$87 WTI, ~US$95 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Tuesday's gains were narrow again: the Nasdaq rose 1.3% and the S&P 500 0.8%, but more S&P 500 stocks fell than rose (233 up, 251 down), the Dow rose only 0.2% and small caps 0.5%. Leadership is concentrated in AI and chip names.",
-  "status": "Narrowing",
+  "why": "Breadth improved on Wednesday as money rotated out of AI: the S&P 500 was flat but 312 stocks rose and 170 fell, the Dow rose 0.6% and small caps 0.6%, while the Nasdaq fell 0.45% and Nvidia was the biggest drag. That is a rotation within stocks, not tech and the broad market falling together.",
+  "status": "Broadening",
   "state": "Watch"
  }
 ]

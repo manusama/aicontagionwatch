@@ -29,8 +29,8 @@
     "high": 5.5,
     "weight": 0.35,
     "display": "~5.08%",
-    "asof": "2 Dec 2026",
-    "source": "AP 2 Dec (5.08% from 5.06%); InvestingLive 2 Dec"
+    "asof": "3 Dec 2026",
+    "source": "Yahoo Finance live 3 Dec (late session); TradingNews 3 Dec"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 95.3,
+    "now": 92.94,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$95.30",
-    "asof": "2 Dec 2026 (settle)",
-    "source": "AP 2 Dec"
+    "display": "~US$92.94",
+    "asof": "3 Dec 2026 (settle)",
+    "source": "The Circuitry 3 Dec (settle)"
    },
    {
     "id": "aucpi",

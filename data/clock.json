@@ -44,7 +44,7 @@
   "breach": 5.5,
   "now": 5.08,
   "unit": "%",
-  "now_display": "~5.08% (2 Dec, second day above 5%)",
+  "now_display": "~5.08% (3 Dec, steady, third day above 5%)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike nearly 90% for 25 bp with some 50 bp bets, more in 2027; CME FedWatch 2 Dec)",
+  "now_display": "~2 (Dec hike 96% priced, January hike ~71%; CME FedWatch 3 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 18.35,
+  "now": 18.73,
   "unit": "",
-  "now_display": "~18.4 (2 Dec, late session)",
+  "now_display": "~18.7 (3 Dec, late session)",
   "thresholds": "15 → 30"
  },
  {

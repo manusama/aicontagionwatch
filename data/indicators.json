@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,402",
-  "value": 7402.22,
-  "change": "Almost flat (−0.03%) at 7,402 on Wed 2 Dec, ending a three-day run of gains. The rally broadened: the Dow rose 0.6% to 51,260, the Russell 2000 small caps 0.6% to 2,781, and more S&P 500 stocks rose than fell (312 up, 170 down), led by health care and utilities. Nvidia was the biggest drag on the index",
+  "display": "~7,405",
+  "value": 7405,
+  "change": "Up 0.06% to about 7,405 on Thu 3 Dec after swinging from a 0.7% fall early on. The Dow slipped 0.2% to 51,156, ending a seven-day winning streak, and small caps eased (Russell 2000 about −0.15% late). Breadth was weaker than the index: at midday NYSE decliners outnumbered advancers about 1.55 to 1. Salesforce fell about 5% on soft guidance, while cybersecurity stocks jumped (Palo Alto and Zscaler about +14%)",
   "status": "Watch",
-  "asof": "Close 2 Dec 2026",
-  "source": "Reuters via GV Wire 2 Dec (closes); InvestingLive 2 Dec (breadth, Russell 2000); AP 2 Dec"
+  "asof": "Close 3 Dec 2026",
+  "source": "Kiplinger 3 Dec (closes); Reuters via Devdiscourse 3 Dec (midday breadth); Yahoo Finance live 3 Dec (Russell 2000, 3:37pm ET)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,689",
-  "value": 24689.01,
-  "change": "−0.45% to 24,689 on Wed 2 Dec (Nasdaq 100 −0.6%) as investors rotated out of AI and chip stocks into health care and utilities, ending a three-day rally. Alphabet fell about 2.8%; Microsoft edged up 0.2%",
+  "display": "~24,773",
+  "value": 24773,
+  "change": "Up about 0.3% to 24,773 on Thu 3 Dec as chip makers bounced and cybersecurity stocks surged, offsetting falls in Salesforce, Apple, Meta and Microsoft (each down about 2% at midday)",
   "status": "Watch",
-  "asof": "Close 2 Dec 2026",
-  "source": "Reuters via GV Wire 2 Dec; InvestingLive 2 Dec"
+  "asof": "Close 3 Dec 2026",
+  "source": "Kiplinger 3 Dec; Reuters via Devdiscourse 3 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,680",
+  "display": "Up ~4.4% (midday)",
   "value": 9680.06,
-  "change": "Down about 2% to 9,680 in early trade on Wed 2 Dec (no close found); the VanEck chip fund (SMH) closed −2.5%, so the index likely finished around 2-3% lower. Nvidia −3.2%, Intel about −3%, Astera Labs −8%, after the semiconductor index’s best start to December since 1997. Last confirmed close: 9,187 on Fri 27 Nov",
+  "change": "Rebounded about 4.4% by midday on Thu 3 Dec (Reuters), led by AMD (about +7.5%) and Broadcom (+1.2%), after Wednesday’s roughly 2-3% fall. No closing level found; the value shown is Wednesday’s early-trade level of about 9,680. Last confirmed close: 9,187 on Fri 27 Nov",
   "status": "Watch",
-  "asof": "2 Dec 2026 (intraday, early session)",
-  "source": "Longbridge 2 Dec (intraday level); StockTitan 2 Dec (SMH close); 24/7 Wall St 2 Dec"
+  "asof": "3 Dec 2026 (midday)",
+  "source": "Reuters via Devdiscourse 3 Dec (11:47am ET); Longbridge 2 Dec (Wed level)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "US$151.72",
-  "value": 151.72,
-  "change": "−3.2% to US$151.72 on Wed 2 Dec. Lawmakers criticised Huang for evasive answers in about 12 hours of closed-door House testimony on Tuesday (Rep. Brian Mast accused him of “willful blindness” on national-security risks), general counsel Tim Teter faced his own closed-door interview on Wednesday, and Nvidia was reportedly subpoenaed by the Justice Department as a witness in chip-smuggling probes. Huang’s public Senate Banking hearing is Thu 3 Dec. S&P Global still has its AA rating on watch for downgrade",
+  "display": "~US$150.5",
+  "value": 150.5,
+  "change": "About −0.8% on Thu 3 Dec (to roughly US$150.5), after falling as much as 3.7% during Huang’s first public congressional hearing, at the Senate Banking Committee. Senators pressed him on an alleged relationship with a suspected Chinese spy and whether Nvidia chips reached China; he acknowledged that computers containing Nvidia chips are being smuggled and said he learned of the affiliates from media reports. A reported SEC look at possible accounting issues was also mentioned in coverage. S&P Global still has its AA rating on watch for downgrade",
   "status": "Stress",
-  "asof": "Close 2 Dec 2026",
-  "source": "InvestingLive 2 Dec (close); AP via WPTF 2 Dec; Yahoo Finance live 2 Dec; Investing.com 2 Dec (subpoena report)"
+  "asof": "Close 3 Dec 2026",
+  "source": "Kiplinger 3 Dec (−0.8% close); Reuters via Devdiscourse 3 Dec; Yahoo Finance live 3 Dec; Motley Fool 3 Dec (SEC report)"
  },
  {
   "id": "amd",
@@ -49,21 +49,21 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "US$463.70",
   "value": 463.7,
-  "change": "Closed +8.4% at US$463.70 on Tue 1 Dec. It slipped on Wed 2 Dec with other chip makers (down about 1% in early trade, about 3.5% before the open) after a five-day run of about 14-15%; no Wednesday close found. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "change": "Up about 7.5% at midday on Thu 3 Dec (Reuters), and about 6% in Yahoo Finance’s afternoon update, as chip makers rebounded; no confirmed close found, so the price shown is still the 1 Dec close. Intel rose about 4%. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Stress",
-  "asof": "Close 1 Dec 2026",
-  "source": "Trefis 2 Dec (1 Dec close); Benzinga via TradingView 2 Dec; Longbridge 2 Dec"
+  "asof": "Close 1 Dec 2026 (price); 3 Dec move intraday",
+  "source": "Trefis 2 Dec (1 Dec close); Reuters via Devdiscourse 3 Dec; Yahoo Finance live 3 Dec"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~18.4",
-  "value": 18.35,
-  "change": "Down about 5% to about 18.4 late on Wed 2 Dec, a second day below its long-run average of about 20, even as chip stocks fell: the sell-off was a rotation, not a rush for protection",
+  "display": "~18.7",
+  "value": 18.73,
+  "change": "About 18.7 late on Thu 3 Dec, up about 2%, after jumping above 20 in the first hour as stocks fell at the open. Still below its long-run average of about 20",
   "status": "Watch",
-  "asof": "2 Dec 2026 (late session, 3:38pm ET)",
-  "source": "Yahoo Finance live 2 Dec (3:38pm ET)"
+  "asof": "3 Dec 2026 (late session, ~3:37pm ET)",
+  "source": "Yahoo Finance live 3 Dec; TradingNews 3 Dec (intraday high)"
  },
  {
   "id": "crwv",
@@ -124,12 +124,12 @@
   "id": "hyoas",
   "group": "Credit",
   "label": "US high-yield bond spread",
-  "display": "377 bp",
-  "value": 377,
-  "change": "377 bp on Wed 25 Nov, from 372 bp on 24 Nov and 323 bp on 13 Nov: junk-bond spreads have widened about 55 bp in under two weeks. The Friday stock rally has not yet shown up in this series. Still well below crisis levels",
+  "display": "351 bp",
+  "value": 351,
+  "change": "Narrowed to 351 bp on Tue 1 Dec from 377 bp on 25 Nov, as the late-November rally reached junk bonds. Still above the 323 bp of 13 Nov, and well below crisis levels",
   "status": "Watch",
-  "asof": "25 Nov 2026",
-  "source": "ICE BofA US High Yield OAS via FRED, cited by The Glass Desk 27 Nov"
+  "asof": "1 Dec 2026",
+  "source": "ICE BofA US High Yield OAS via FRED (BAMLH0A0HYM2)"
  },
  {
   "id": "capex",
@@ -148,10 +148,10 @@
   "label": "US 10-yr Treasury yield",
   "display": "~5.08%",
   "value": 5.08,
-  "change": "Edged up about 2 bp to about 5.08% on Wed 2 Dec, above 5% for a second straight day and up from 4.85% before Thanksgiving, even though private hiring was soft (ADP +76,000 in November, below forecasts). Yields rose while tech stocks fell, the opposite of the bursting pattern. No 2-yr or 30-yr closing levels found",
+  "change": "Steady at about 5.08% on Thu 3 Dec (it dipped to about 5.05% in the morning), a third day above 5%. Weekly jobless claims fell to their lowest in more than 57 years and services activity picked up in November. No 2-yr close found; the 30-yr ended Wednesday at about 5.43%",
   "status": "Stress",
-  "asof": "2 Dec 2026",
-  "source": "AP via WPTF 2 Dec (5.08% from 5.06%); InvestingLive 2 Dec; Yahoo Finance live 2 Dec"
+  "asof": "3 Dec 2026",
+  "source": "Yahoo Finance live 3 Dec (^TNX late session); TradingNews 3 Dec (morning, 30-yr Wed close); Reuters via Devdiscourse 3 Dec (claims, services)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "3.75–4.00%",
   "value": 4,
-  "change": "CME FedWatch on 2 Dec: nearly 90% chance of a 25 bp hike on 9 Dec, with some bets on a 50 bp move, and more hikes expected in 2027. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time; the Fed decision at 6am Thursday 10 Dec",
+  "change": "CME FedWatch on 3 Dec: about 96% chance of a 25 bp hike on 9 Dec and about 71% chance of another in January. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time (economists expect about 90,000 jobs); the Fed decision at 6am Thursday 10 Dec",
   "status": "Stress",
-  "asof": "2 Dec 2026",
-  "source": "Yahoo Finance live 2 Dec (CME FedWatch); Reuters via GV Wire 2 Dec"
+  "asof": "3 Dec 2026",
+  "source": "Kiplinger 3 Dec (CME FedWatch); Reuters via Devdiscourse 3 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$87",
-  "value": 87.01,
-  "change": "WTI rose about 0.7% to about US$87 on Wed 2 Dec (late trade; no settle found), and Brent briefly hit US$96.55 before settling about 0.5% higher at US$95.30, after Iran said more tankers had struck mines in the Strait of Hormuz and an LNG tanker was hit by a projectile. A second day of gains after November’s roughly 21% fall",
+  "display": "~US$84.36",
+  "value": 84.36,
+  "change": "WTI settled −3.0% at US$84.36 and Brent −2.5% at US$92.94 on Thu 3 Dec, ending a two-day rally, after US crude stocks rose 3.3m barrels for a fourth straight weekly build and US output hit another record. Tanker attacks in the Gulf and unverified Iranian claims of strikes on Saudi Aramco sites kept prices volatile",
   "status": "Watch",
-  "asof": "2 Dec 2026 (late session)",
-  "source": "Yahoo Finance live 2 Dec (WTI, 3:38pm ET); AP via WPTF 2 Dec (Brent settle); Wise Voter 2 Dec"
+  "asof": "Settle 3 Dec 2026",
+  "source": "The Circuitry 3 Dec (settles); OilPrice.com 3 Dec (inventories)"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,691/oz",
-  "value": 3690.9,
-  "change": "Gold futures rose about 1.7% to about US$3,691 late on Wed 2 Dec (spot touched near US$3,700 in the morning) after soft private hiring data, despite the 10-yr yield above 5% and a firm US dollar. Gold rose while chip stocks fell, so this is not the forced-selling pattern. Some analysts warn a hawkish Fed could push it towards the low US$3,000s",
+  "display": "~US$3,774/oz",
+  "value": 3774.4,
+  "change": "Gold futures jumped about 2.6% to about US$3,774 late on Thu 3 Dec (spot about US$3,743 at midday, its highest since 18 Nov) as bitcoin fell to a two-year low and money rotated into hard assets, and lower oil eased inflation worries. Gold rose while stocks were mixed, the opposite of the forced-selling pattern",
   "status": "Watch",
-  "asof": "2 Dec 2026 (futures, late session)",
-  "source": "Yahoo Finance live 2 Dec (futures, 3:38pm ET); Kitco AM Report 2 Dec (spot); Kitco 2 Dec (analysts)"
+  "asof": "3 Dec 2026 (futures, late session)",
+  "source": "Yahoo Finance live 3 Dec (futures ~3:37pm ET); Korea Times via urgent.news 3 Dec (spot, reasons)"
  },
  {
   "id": "copper",

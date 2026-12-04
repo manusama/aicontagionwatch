@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,405",
-  "value": 7405,
-  "change": "Up 0.06% to about 7,405 on Thu 3 Dec after swinging from a 0.7% fall early on. The Dow slipped 0.2% to 51,156, ending a seven-day winning streak, and small caps eased (Russell 2000 about −0.15% late). Breadth was weaker than the index: at midday NYSE decliners outnumbered advancers about 1.55 to 1. Salesforce fell about 5% on soft guidance, while cybersecurity stocks jumped (Palo Alto and Zscaler about +14%)",
+  "display": "~7,297",
+  "value": 7297.07,
+  "change": "Down 1.47% to 7,297 on Fri 4 Dec, wiping out the week's gain, as AI stocks sold off after a WSJ report that OpenAI is running about 20% behind its internal revenue target and a Semafor report that Nvidia will miss its quarterly-filing deadline. The damage was concentrated at the top: around midday more S&P 500 stocks were rising than falling (about 1.2 to 1), health care, staples and real estate gained, and small caps slipped only about 0.2% (Russell 2000 ~2,773). The Dow fell 0.76% to 50,766",
   "status": "Watch",
-  "asof": "Close 3 Dec 2026",
-  "source": "Kiplinger 3 Dec (closes); Reuters via Devdiscourse 3 Dec (midday breadth); Yahoo Finance live 3 Dec (Russell 2000, 3:37pm ET)"
+  "asof": "Close 4 Dec 2026",
+  "source": "Finwire 4 Dec (closes); Reuters via MarketScreener and The Spokesman-Review 4 Dec (breadth, midday); Unusual Whales 4 Dec (sectors)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,773",
-  "value": 24773,
-  "change": "Up about 0.3% to 24,773 on Thu 3 Dec as chip makers bounced and cybersecurity stocks surged, offsetting falls in Salesforce, Apple, Meta and Microsoft (each down about 2% at midday)",
-  "status": "Watch",
-  "asof": "Close 3 Dec 2026",
-  "source": "Kiplinger 3 Dec; Reuters via Devdiscourse 3 Dec"
+  "display": "~24,187",
+  "value": 24187.18,
+  "change": "Down 2.36% to 24,187 on Fri 4 Dec, its worst day in weeks, led by Nvidia, AMD, Broadcom and Oracle. The Nasdaq-100 tracker (QQQ) fell 2.6% and the tech sector about 3.8%",
+  "status": "Stress",
+  "asof": "Close 4 Dec 2026",
+  "source": "Finwire 4 Dec; Unusual Whales 4 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "Up ~4.4% (midday)",
+  "display": "Down ~6.4%",
   "value": 9680.06,
-  "change": "Rebounded about 4.4% by midday on Thu 3 Dec (Reuters), led by AMD (about +7.5%) and Broadcom (+1.2%), after Wednesday’s roughly 2-3% fall. No closing level found; the value shown is Wednesday’s early-trade level of about 9,680. Last confirmed close: 9,187 on Fri 27 Nov",
-  "status": "Watch",
-  "asof": "3 Dec 2026 (midday)",
-  "source": "Reuters via Devdiscourse 3 Dec (11:47am ET); Longbridge 2 Dec (Wed level)"
+  "change": "Fell about 6.4% on Fri 4 Dec, reversing Thursday's roughly 4% rebound (which had lifted it back above 10,000). AMD about −8%, Broadcom about −8%, Micron about −6%. No closing level found, so the value shown is still the 2 Dec early-trade level of about 9,680",
+  "status": "Stress",
+  "asof": "Close 4 Dec 2026 (change only)",
+  "source": "WorldAttention closing report 4 Dec; Finwire 4 Dec; Reuters via MarketScreener 4 Dec"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$150.5",
-  "value": 150.5,
-  "change": "About −0.8% on Thu 3 Dec (to roughly US$150.5), after falling as much as 3.7% during Huang’s first public congressional hearing, at the Senate Banking Committee. Senators pressed him on an alleged relationship with a suspected Chinese spy and whether Nvidia chips reached China; he acknowledged that computers containing Nvidia chips are being smuggled and said he learned of the affiliates from media reports. A reported SEC look at possible accounting issues was also mentioned in coverage. S&P Global still has its AA rating on watch for downgrade",
+  "display": "~US$138.8",
+  "value": 138.81,
+  "change": "About −7.8% on Fri 4 Dec to roughly US$138.8, wiping out about US$270–280bn of market value, after Semafor reported Nvidia will miss Friday's deadline for its quarterly 10-Q filing, reportedly to review risk disclosures tied to the revelations about CEO Jensen Huang (Nvidia has not commented). It was already down about 4% on the OpenAI revenue report. Its last comparable delay, in 2006, led to restated results; a delay alone does not mean accounting problems. S&P Global still has its AA rating on watch for downgrade",
   "status": "Stress",
-  "asof": "Close 3 Dec 2026",
-  "source": "Kiplinger 3 Dec (−0.8% close); Reuters via Devdiscourse 3 Dec; Yahoo Finance live 3 Dec; Motley Fool 3 Dec (SEC report)"
+  "asof": "Close 4 Dec 2026",
+  "source": "WorldAttention 4 Dec (−7.81% close; price derived from Yahoo Finance prior close of US$150.57); Reuters via MarketScreener 4 Dec; Motley Fool 4 Dec; Beinsure 4 Dec"
  },
  {
   "id": "amd",
@@ -49,21 +49,21 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "US$463.70",
   "value": 463.7,
-  "change": "Up about 7.5% at midday on Thu 3 Dec (Reuters), and about 6% in Yahoo Finance’s afternoon update, as chip makers rebounded; no confirmed close found, so the price shown is still the 1 Dec close. Intel rose about 4%. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "change": "About −8% on Fri 4 Dec in the chip sell-off, after rebounding about 6–7.5% on Thursday. No confirmed closing price found, so the price shown is still the 1 Dec close. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Stress",
-  "asof": "Close 1 Dec 2026 (price); 3 Dec move intraday",
-  "source": "Trefis 2 Dec (1 Dec close); Reuters via Devdiscourse 3 Dec; Yahoo Finance live 3 Dec"
+  "asof": "Close 1 Dec 2026 (price); 4 Dec move",
+  "source": "Trefis 2 Dec (1 Dec close); WorldAttention 4 Dec (−8.01%); Finwire 4 Dec"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~18.7",
-  "value": 18.73,
-  "change": "About 18.7 late on Thu 3 Dec, up about 2%, after jumping above 20 in the first hour as stocks fell at the open. Still below its long-run average of about 20",
+  "display": "~21.8",
+  "value": 21.82,
+  "change": "Up about 18% to about 21.8 on Fri 4 Dec, back above its long-run average of about 20 as the AI sell-off deepened",
   "status": "Watch",
-  "asof": "3 Dec 2026 (late session, ~3:37pm ET)",
-  "source": "Yahoo Finance live 3 Dec; TradingNews 3 Dec (intraday high)"
+  "asof": "4 Dec 2026 (close)",
+  "source": "Finwire 4 Dec (market ticker)"
  },
  {
   "id": "crwv",
@@ -71,21 +71,21 @@
   "label": "CoreWeave 5-yr default protection",
   "display": "~1,534 bp",
   "value": 1534,
-  "change": "Newly found reading: ICE Data Services put the yearly cost of five-year protection at a record 15.34% (1,534 bp) on Wed 25 Nov, up 2.09 points in a day, its biggest one-day jump on record and above this watch’s 1,500 bp distress level (Bloomberg). S&P Global’s series gave 1,314 bp for the same day. Either way the market implies roughly a two-in-three or higher chance of default over five years. No later figure",
+  "change": "Shares fell about 11–12% on Fri 4 Dec. Last dated default-protection reading: ICE Data Services put the yearly cost of five-year protection at a record 15.34% (1,534 bp) on Wed 25 Nov, above this watch's 1,500 bp distress level (Bloomberg); S&P Global's series gave 1,314 bp that day. Either way the market implies roughly a two-in-three or higher chance of default over five years. No later figure found",
   "status": "Stress",
   "asof": "25 Nov 2026",
-  "source": "Bloomberg 25 Nov (ICE Data Services) via GuruFocus/TradingView and KuCoin/MarsBit; Esscher 25 Nov (S&P Global); 24/7 Wall St via Yahoo Finance 28 Nov"
+  "source": "Bloomberg 25 Nov (ICE Data Services) via GuruFocus/TradingView and KuCoin/MarsBit; Esscher 25 Nov (S&P Global); Finwire and Unusual Whales 4 Dec (shares)"
  },
  {
   "id": "orcl",
   "group": "Credit",
   "label": "Oracle 5-yr default protection",
-  "display": "~356 bp",
-  "value": 356,
-  "change": "A record of about 356 bp on Wed 25 Nov (S&P Global data via Bloomberg; another report gives 377 bp for the same day), above this watch’s 300 bp bursting level and up about 73% in three months. SoftBank’s protection hit 501 bp, its highest since 2022. No later dated figure found. Oracle is still rated investment grade (BBB-), but default swaps price it like junk",
+  "display": "~385 bp",
+  "value": 384.87,
+  "change": "A new record of about 385 bp on Fri 4 Dec, up 21 bp in a day (Markit), above this watch's 300 bp bursting level. Its bond yields also hit records (2036 bonds about 8.9%). The shares fell about 8% to their lowest in more than three years after the report that OpenAI, its biggest customer, is behind its revenue targets. Still rated BBB− by S&P, one notch above junk, but priced like junk",
   "status": "Stress",
-  "asof": "25 Nov 2026",
-  "source": "Esscher 25 Nov (S&P Global via Disruption Banking/Bloomberg); 24/7 Wall St via Yahoo Finance 28 Nov"
+  "asof": "4 Dec 2026",
+  "source": "Reuters via The Star 5 Dec (Markit CDS, Tradeweb yields)"
  },
  {
   "id": "googl",
@@ -146,12 +146,12 @@
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~5.08%",
-  "value": 5.08,
-  "change": "Steady at about 5.08% on Thu 3 Dec (it dipped to about 5.05% in the morning), a third day above 5%. Weekly jobless claims fell to their lowest in more than 57 years and services activity picked up in November. No 2-yr close found; the 30-yr ended Wednesday at about 5.43%",
+  "display": "~5.00%",
+  "value": 5.0,
+  "change": "Fell about 7 bp to about 5.00% on Fri 4 Dec after the US unexpectedly lost 6,000 jobs in November (90,000 gains expected), though unemployment dipped to 4.0%. The 2-yr fell about 7 bp to about 4.79% and the 30-yr about 6 bp to about 5.36%. Yields fell while tech stocks fell, a mild version of the bursting pattern",
   "status": "Stress",
-  "asof": "3 Dec 2026",
-  "source": "Yahoo Finance live 3 Dec (^TNX late session); TradingNews 3 Dec (morning, 30-yr Wed close); Reuters via Devdiscourse 3 Dec (claims, services)"
+  "asof": "4 Dec 2026",
+  "source": "Reuters via Rallies.ai 4 Dec; Yahoo Finance live 4 Dec; Eurasia Business News 4 Dec"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "3.75–4.00%",
   "value": 4,
-  "change": "CME FedWatch on 3 Dec: about 96% chance of a 25 bp hike on 9 Dec and about 71% chance of another in January. US November jobs data land at 12:30am Saturday 5 Dec Melbourne time (economists expect about 90,000 jobs); the Fed decision at 6am Thursday 10 Dec",
+  "change": "Fed funds futures on 4 Dec still put about 95% on a 25 bp hike on 9 Dec, but traders trimmed 2027 bets to about two more hikes from three after the weak jobs report. The Fed decision is at 6am Thursday 10 Dec Melbourne time",
   "status": "Stress",
-  "asof": "3 Dec 2026",
-  "source": "Kiplinger 3 Dec (CME FedWatch); Reuters via Devdiscourse 3 Dec"
+  "asof": "4 Dec 2026",
+  "source": "Finwire 4 Dec (futures); Reuters via Rallies.ai 4 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$84.36",
-  "value": 84.36,
-  "change": "WTI settled −3.0% at US$84.36 and Brent −2.5% at US$92.94 on Thu 3 Dec, ending a two-day rally, after US crude stocks rose 3.3m barrels for a fourth straight weekly build and US output hit another record. Tanker attacks in the Gulf and unverified Iranian claims of strikes on Saudi Aramco sites kept prices volatile",
+  "display": "~US$83.15",
+  "value": 83.15,
+  "change": "WTI settled −1.4% at US$83.15 and Brent −1.4% at US$91.63 on Fri 4 Dec, ending the week lower, as the jobs report and AI sell-off hit risk appetite, Macquarie forecast a 2027 surplus of about 3m barrels a day, and diesel futures fell to their lowest since July. Gulf tanker attacks lifted prices earlier in the week but the gains faded",
   "status": "Watch",
-  "asof": "Settle 3 Dec 2026",
-  "source": "The Circuitry 3 Dec (settles); OilPrice.com 3 Dec (inventories)"
+  "asof": "Settle 4 Dec 2026",
+  "source": "The Circuitry 4 Dec (settles)"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,774/oz",
-  "value": 3774.4,
-  "change": "Gold futures jumped about 2.6% to about US$3,774 late on Thu 3 Dec (spot about US$3,743 at midday, its highest since 18 Nov) as bitcoin fell to a two-year low and money rotated into hard assets, and lower oil eased inflation worries. Gold rose while stocks were mixed, the opposite of the forced-selling pattern",
+  "display": "~US$3,756/oz",
+  "value": 3756.4,
+  "change": "Comex gold ended the week at about US$3,756 on Fri 4 Dec, up 3.2% for the week, after swinging between about US$3,690 and US$3,790 on the jobs report. Gold held up while chip stocks fell, the opposite of the forced-selling pattern",
   "status": "Watch",
-  "asof": "3 Dec 2026 (futures, late session)",
-  "source": "Yahoo Finance live 3 Dec (futures ~3:37pm ET); Korea Times via urgent.news 3 Dec (spot, reasons)"
+  "asof": "4 Dec 2026 (Comex, week close)",
+  "source": "GoldSeek 4 Dec (Comex); Kitco 4 Dec; Yahoo Finance live 4 Dec"
  },
  {
   "id": "copper",

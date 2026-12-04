@@ -6,9 +6,9 @@
   "weight": 0.175,
   "calm": 100,
   "breach": 400,
-  "now": 356,
+  "now": 384.87,
   "unit": "bp",
-  "now_display": "~356 bp (25 Nov record, S&P Global via Bloomberg; another report says 377 bp)",
+  "now_display": "~385 bp (4 Dec record, Markit via Reuters)",
   "thresholds": "100 → 400 bp"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.08,
+  "now": 5.0,
   "unit": "%",
-  "now_display": "~5.08% (3 Dec, steady, third day above 5%)",
+  "now_display": "~5.00% (4 Dec, down 7 bp after weak jobs data)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike 96% priced, January hike ~71%; CME FedWatch 3 Dec)",
+  "now_display": "~2 (Dec hike ~95% priced; 2027 bets trimmed to about two after weak jobs data, 4 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 18.73,
+  "now": 21.82,
   "unit": "",
-  "now_display": "~18.7 (3 Dec, late session)",
+  "now_display": "~21.8 (4 Dec close)",
   "thresholds": "15 → 30"
  },
  {
@@ -78,9 +78,9 @@
   "weight": 0.15,
   "calm": 0,
   "breach": 1,
-  "now": 0.5,
+  "now": 0.6,
   "unit": "score",
-  "now_display": "US$11bn wired 6 Nov at US$1.25tn; reported to be struggling to close a ~US$20bn round; 2026 cash burn ~US$45bn",
+  "now_display": "WSJ 4 Dec: annualised revenue ~US$50bn, ~20% below internal Q4 target and flat for two months; funding round and target valuation recently cut; 2026 cash burn ~US$45bn",
   "thresholds": "Funded → delayed or renegotiated"
  }
 ]

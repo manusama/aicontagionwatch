@@ -24,13 +24,13 @@
    {
     "id": "ust10",
     "label": "US 10-year bond yield",
-    "now": 5.0,
+    "now": 5.01,
     "low": 4.0,
     "high": 5.5,
     "weight": 0.35,
-    "display": "~5.00%",
-    "asof": "4 Dec 2026",
-    "source": "Reuters via Rallies.ai 4 Dec; Yahoo Finance live 4 Dec"
+    "display": "~5.01%",
+    "asof": "7 Dec 2026",
+    "source": "AP via WPTF 7 Dec; Vista Partners 7 Dec"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 91.63,
+    "now": 89.89,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$91.63",
-    "asof": "4 Dec 2026 (settle)",
-    "source": "The Circuitry 4 Dec (settle)"
+    "display": "~US$89.89",
+    "asof": "7 Dec 2026 (settle)",
+    "source": "Investrade/Hammerstone Markets 7 Dec (settle)"
    },
    {
     "id": "aucpi",

@@ -7,38 +7,38 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips sank on Friday 4 Dec: the semiconductor index fell about 6.4%, Nvidia about 7.8% and AMD and Broadcom about 8% each. Semafor reported Nvidia will miss its 10-Q filing deadline, reportedly to review risk disclosures tied to the revelations about Jensen Huang (Nvidia has not commented), and a WSJ report that OpenAI is behind its revenue targets hit the whole AI supply chain. Nvidia is now more than 40% below its October record, and S&P Global still has its AA rating on watch for downgrade.",
-  "status": "Sharp fall; Nvidia filing late",
+  "why": "Chips fell again on Monday 7 Dec: the semiconductor index lost about 4.9% after Friday's 6.4% drop, Nvidia fell about 5.7% to US$130.87 and AMD about 5%, and Micron about 7% after a downgrade. After Friday's close Nvidia formally said it cannot file its quarterly report on time because of 'material weaknesses' in its financial controls linked to the investigation of CEO Jensen Huang; the report is now due by Wednesday 9 Dec, and Huang faces a House Intelligence Committee hearing on Thursday 10 Dec (US time). Nvidia is now about 45% below its October record.",
+  "status": "Second sharp fall; controls weakness disclosed",
   "state": "Stress"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The US unexpectedly lost 6,000 jobs in November (about 90,000 gains were expected) and earlier months were revised down, though unemployment dipped to 4.0%. Futures still put about 95% on a 25 bp hike on 9 Dec, but traders trimmed 2027 bets to about two more hikes from three. The Fed decides at 6am Thursday 10 Dec Melbourne time.",
+  "why": "Futures put about 95% on a 25 bp hike on 9 Dec (CME FedWatch), which would lift the range to 4.00–4.25%, with 2027 bets trimmed to about two more hikes after November's surprise job losses. US November inflation (expected about 3.7% a year) comes out Thursday. The Fed decides at 6am Thursday 10 Dec Melbourne time.",
   "status": "Hike priced; 2027 bets trimmed",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Oracle's five-year default protection hit a new record of about 385 bp on Friday 4 Dec (Markit, up 21 bp in a day), well above the 300 bp bursting threshold, and its bond yields hit records near 9% as the shares fell about 8% to a three-year low on the OpenAI revenue report. CoreWeave shares fell about 11–12%; its last dated protection reading was a record 1,534 bp on 25 Nov (ICE Data via Bloomberg), above the 1,500 bp distress level. Stocks and credit are now falling together for these two.",
+  "why": "Oracle's five-year default protection is at a record of about 385 bp (4 Dec, Markit), well above the 300 bp bursting threshold; no newer figure has been published. Its shares slipped again on Monday after Friday's 9.4% plunge, and results are due on 14 Dec US time. CoreWeave's last dated reading was a record 1,534 bp on 25 Nov (ICE Data via Bloomberg), above the 1,500 bp distress level. On Monday Bloomberg Intelligence cut its 2027–2030 neocloud and data-centre developer spending outlook by about 40%, citing higher borrowing costs and construction delays, and CoreWeave, Nebius and IREN fell again.",
   "status": "Oracle at new record",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "The Wall Street Journal reported on 4 Dec that OpenAI ended November at about US$50bn of annualised revenue, roughly flat for two months and nearly 20% below its internal fourth-quarter target; it has already cut its funding round and target valuation, has about US$750bn of compute commitments and expects about US$45bn of cash burn in 2026. Anthropic swung between losses and gains on Friday and was reported to close higher; it joins the Nasdaq-100 before the open on 21 Dec, and a lock-up release on 15 Dec frees up to about 300m more shares. (Disclosure: Claude is made by Anthropic.)",
-  "status": "OpenAI revenue miss",
+  "why": "OpenAI is still digesting last week's Wall Street Journal report that it is running nearly 20% behind its internal revenue target, after cutting its funding round and target valuation. Anthropic shares fell about 5–7% on Monday, ending a seven-day winning streak, after CEO Dario Amodei backed a conditional, verifiable global pause in AI development; a lock-up release on 15 Dec frees up to about 300m more shares and it joins the Nasdaq-100 on 21 Dec. (Disclosure: Claude is made by Anthropic.)",
+  "status": "OpenAI miss; Anthropic slips",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr fell about 7 bp to about 5.00% on Friday after the weak jobs report, while the Nasdaq fell 2.4%. That is a mild version of the bursting pattern (yields falling while stocks fall), but the drop was small and yields are still near 5%, which keeps pressure on debt-funded AI build-outs.",
-  "status": "Easing to ~5.00%",
+  "why": "The 10-yr held at about 5.01% on Monday while stocks fell, as traders waited for the Fed and this week's US$119bn of Treasury auctions. Yields are not falling with stocks, so there is no bursting signal from bonds, and near-5% borrowing costs keep pressure on debt-funded AI build-outs.",
+  "status": "Steady near 5.0%",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil slipped again on Friday: WTI settled at US$83.15 (−1.4%) and Brent at US$91.63 (−1.4%), ending the week lower, as the weak jobs report and AI sell-off hurt risk appetite and forecasters pointed to a 2027 supply surplus. Gulf tanker attacks lifted prices earlier in the week but the gains faded. Cheaper oil eases inflation pressure slightly before the RBA and Fed meet.",
-  "status": "~US$83 WTI, ~US$92 Brent",
+  "why": "Oil fell again on Monday: WTI settled at US$81.59 (−1.9%) and Brent at US$89.89 (−1.9%), as the AI sell-off and weak US jobs data hurt risk appetite and forecasters point to a 2027 supply surplus. Cheaper oil eases inflation pressure slightly as the RBA meets today and the Fed on Wednesday (US time).",
+  "status": "~US$82 WTI, ~US$90 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Friday's fall was narrow: the S&P 500 fell 1.5% and the Nasdaq 2.4%, but around midday more S&P 500 stocks were rising than falling (about 1.2 to 1), health care, staples and real estate rose, and the Russell 2000 slipped only about 0.2%. Across the whole market decliners led about 1.5 to 1. This is a sell-off in AI leaders, not yet tech and the broad market falling together.",
-  "status": "AI-led fall, broad market steady",
-  "state": "Watch"
+  "why": "Monday's fall spread beyond AI: the S&P 500 fell 1.0% and the Nasdaq 1.5%, but 10 of 11 sectors also fell and the Russell 2000 small-cap index lost about 1.7%, more than the S&P 500, with only communication services higher. On Friday small caps had held steady. This is the first sign this month of tech and the broad market falling together, one of the bursting signals; one day is not a trend.",
+  "status": "Broad fall: small caps lagged",
+  "state": "Stress"
  }
 ]

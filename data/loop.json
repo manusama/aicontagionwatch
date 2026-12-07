@@ -76,5 +76,11 @@
   "type": "Concurrent share purchase",
   "amount": "US$26bn",
   "note": "Google and Nvidia ~US$10bn each, AMD US$2.5bn: Anthropic’s chip and cloud suppliers buying in at the IPO price (pricing 18 Nov); disclosure: Claude is made by Anthropic"
+ },
+ {
+  "flow": "Jane Street → CoreWeave",
+  "type": "Equity and warrants",
+  "amount": "US$3bn",
+  "note": "Announced 7 Dec 2026, on top of US$1bn in April; CoreWeave also counts Nvidia as a shareholder and Microsoft, OpenAI and Meta as big customers"
  }
 ]

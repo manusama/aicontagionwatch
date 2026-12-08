@@ -14,14 +14,14 @@
  {
   "id": "inflation",
   "factor": "Inflation and interest rates",
-  "display": "CPI 4.9%, cash rate 4.85%",
+  "display": "CPI 4.9%, cash rate 4.85% (held)",
   "status": "Stress",
   "channel": "Two forces pull in opposite directions. The AI boom itself has added to inflation through global energy and equipment demand, and the RBA cites it directly. A bust would cool demand, but a falling Australian dollar, which tends to drop when global markets sell off, makes imports and fuel dearer.",
-  "reading": "Headline inflation jumped to 4.9% in the year to October, the highest since 2023 and above forecasts (trimmed mean 3.8%, up from 3.6%). Housing (+6.4%), fuel (+32.5%) and electricity (+25.2%, as last year’s power rebates dropped out) led the rise. The RBA raised the cash rate to 4.85% on 3 November, an 18-year high, in a 6–3 split vote. Even so, markets on 25 November priced about a 97% chance the RBA holds in December, and the Australian dollar fell to about US$0.659. On 1 December RBA Governor Michele Bullock called inflation “uncomfortably high”, said data-centre construction is adding to demand in sectors already short of capacity, and warned that a deeper housing downturn is a downside risk; she said inflation should stay fairly high for about nine months before easing.",
-  "watch": "The RBA decision at 2:30pm on 8 December, and whether fuel and power costs keep pushing inflation up while unemployment rises.",
-  "asof": "CPI Oct 2026; cash rate 3 Nov; Bullock remarks 1 Dec",
-  "next": "RBA decision, 8 Dec 2026",
-  "source": "ABS CPI October 2026 (25 Nov); ABC News business live 25 Nov; CommBank 25 Nov; RBA decision 3 Nov 2026 via Westpac IQ and ABC; ABC News 1 Dec (Bullock at the Australian Business Economists dinner)"
+  "reading": "The RBA held the cash rate at 4.85% on 8 December, a unanimous decision and its first pause since August after five rises this year. The Board said inflation “remains elevated” and is broadly based, and expects it to stay above 3% for most of 2027 before reaching the top of the 2–3% target band late that year. It said unemployment “has risen a bit more than expected and is projected to rise further”, that the housing market has “weakened significantly”, and that financial conditions should stay restrictive for a time. Governor Michele Bullock warned 2027 will be a difficult year and did not rule out further rises. Headline inflation was 4.9% in the year to October (trimmed mean 3.8%), led by housing, fuel (+32.5%) and electricity (+25.2%). The Australian dollar was about US$0.658 before the decision.",
+  "watch": "Whether fuel and power keep pushing inflation up while unemployment rises; November CPI on 7 January and the RBA’s next decision in February. A sharp fall in the Australian dollar during a global sell-off would make imports dearer.",
+  "asof": "RBA decision 8 Dec 2026; CPI Oct 2026",
+  "next": "Monthly CPI (Nov), 7 Jan 2027; RBA decision, Feb 2027",
+  "source": "RBA Monetary Policy Board statement 8 Dec 2026 via Forbes Australia; Yahoo Finance Australia 8 Dec; ABS CPI October 2026 (25 Nov); ABC News 1 Dec (Bullock)"
  },
  {
   "id": "govt",
@@ -54,7 +54,7 @@
   "status": "Stress",
   "channel": "An AI bust would reach jobs mainly through confidence and spending: falling super and share balances make households spend less (RBA analysis finds a 20% fall in AI shares would noticeably cut household spending), and stalled data-centre and tech projects cut construction and tech hiring.",
   "reading": "Unemployment rose to 4.9% in October, the highest since October 2021, as 43,500 jobs were lost (mostly part-time) and participation fell to 66.6%. Youth unemployment reached 11.3%, and Victoria and Tasmania are highest at 5.4%. Underemployment eased slightly to 6.2%. The rate is already close to the 5.1% the RBA expected only by the end of 2028.",
-  "watch": "November jobs figures on 17 December, and whether rising unemployment shifts the RBA away from further hikes.",
+  "watch": "November jobs figures on 17 December. The RBA said on 8 December that unemployment has risen more than expected and will rise further.",
   "asof": "Oct 2026",
   "next": "Labour Force, 17 Dec 2026",
   "source": "ABS Labour Force October 2026 (19 Nov); NewsCop 19 Nov; RBA Statement on Monetary Policy Nov 2026 via Westpac IQ; RBA research reported by InvestingLive"

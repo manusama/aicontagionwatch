@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.01,
+  "now": 5.03,
   "unit": "%",
-  "now_display": "~5.01% (7 Dec, little changed ahead of the Fed)",
+  "now_display": "~5.03% (8 Dec, up 3 bp ahead of the Fed)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike ~95% priced, CME FedWatch; 2027 bets about two more after weak jobs data)",
+  "now_display": "~2 (Dec hike seen as locked in, CME FedWatch ~95%; 2027 bets about two more, with less conviction)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 23.29,
+  "now": 21.5,
   "unit": "",
-  "now_display": "~23.3 (7 Dec close)",
+  "now_display": "~21.5 (8 Dec, late afternoon)",
   "thresholds": "15 → 30"
  },
  {

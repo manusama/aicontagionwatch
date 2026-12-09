@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,257",
-  "value": 7256.97,
-  "change": "Up 0.48% to 7,257 on Tue 8 Dec, snapping a two-day slide as software and Microsoft (up about 4%) led a rebound ahead of the Fed. The bounce was narrow: the Russell 2000 small-cap index slipped about 0.4% and falling shares outnumbered rising ones on both the NYSE and Nasdaq. The Dow rose 0.63% to 50,739",
+  "display": "~7,258",
+  "value": 7258.07,
+  "change": "Flat (+0.01%) at 7,258 on Wed 9 Dec after a wild Fed day: it fell as much as 1.4% during Chair Warsh's press conference, then clawed it all back. Small caps did better: the Russell 2000 rose 0.6% to 2,733. The Dow was flat at 50,735",
   "status": "Watch",
-  "asof": "Close 8 Dec 2026",
-  "source": "Gate market data via ChainCatcher 8 Dec (closes); Reuters via GV Wire 8 Dec (breadth, 2:30pm ET); MarketAlleys closing tape 8 Dec (IWM proxy)"
+  "asof": "Close 9 Dec 2026",
+  "source": "Yahoo Finance live 9 Dec (closes); AP closing bell 9 Dec via WPTF; Kiplinger 9 Dec"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,026",
-  "value": 24026.1,
-  "change": "Up 0.84% to 24,026 on Tue 8 Dec, a partial bounce after falls of 2.4% on Friday and 1.5% on Monday. Software led; chip stocks were mixed, with Nvidia slightly lower and AMD and Micron down",
+  "display": "~24,063",
+  "value": 24063.38,
+  "change": "Up 0.2% to 24,063 on Wed 9 Dec, a second small gain after falls of 2.4% on Friday and 1.5% on Monday. Chips led (Micron +8%), while Microsoft fell about 4%",
   "status": "Stress",
-  "asof": "Close 8 Dec 2026",
-  "source": "Gate market data via ChainCatcher 8 Dec (closes); Yahoo Finance live 8 Dec"
+  "asof": "Close 9 Dec 2026",
+  "source": "Yahoo Finance live 9 Dec; Kiplinger 9 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~8,900 (little changed)",
-  "value": 8900,
-  "change": "Chip stocks opened higher on Tue 8 Dec but the semiconductor index 'pared' its gains during the day (Reuters); no official close found, so the level is still the estimate of roughly 8,900 after Monday's 4.9% fall. AMD about −2.3%, Micron about −1.6% (Stifel cut its target to US$1,000 from US$1,500), Nvidia slightly lower",
+  "display": "~9,200 (est., up ~3%)",
+  "value": 9200,
+  "change": "Chips rallied on Wed 9 Dec: the semiconductor index was up about 2.1% late morning and the iShares chip ETF closed up about 3.4%, led by Micron (+8.3% to US$720.53 as a CHIPS Act buyback restriction expired). No official index close found, so the level is an estimate. After the close Broadcom beat forecasts: Q4 AI chip revenue US$22.3bn (+245%) and Q1 guidance of US$26bn AI revenue",
   "status": "Stress",
-  "asof": "8 Dec 2026 (estimated level)",
-  "source": "Reuters via GV Wire 8 Dec; ChainCatcher 8 Dec (AMD, Micron); Yahoo Finance live 8 Dec (Stifel); Coinpaper 7 Dec"
+  "asof": "9 Dec 2026 (estimated level)",
+  "source": "BigGo Finance 9 Dec (SOX intraday, Micron); Yahoo Finance live 9 Dec (SOXX); Broadcom results release 9 Dec"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$130",
-  "value": 129.93,
-  "change": "About −0.7% on Tue 8 Dec to roughly US$130 (closing feeds differ between −0.9% and +0.2%), a fifth straight fall or flat day and about 45% below its October record. Its delayed quarterly 10-Q, held up by 'material weaknesses' in financial controls linked to the board's investigation of CEO Jensen Huang, is due by Wed 9 Dec US time. Reports also cite a shareholder lawsuit over Huang's reinstatement. Huang is due before the House Intelligence Committee on Thu 10 Dec. Citi's target is US$190 (Buy)",
+  "display": "~US$129",
+  "value": 129.4,
+  "change": "About −0.4% on Wed 9 Dec to roughly US$129, after being up 2–3% earlier in the day: a sixth straight down or flat day, about 45% below its October record. Wednesday was the last day of its five-day grace period for the delayed 10-Q (held up by 'material weaknesses' in financial controls linked to the investigation of CEO Jensen Huang); no filing had been confirmed when this update was made. Huang is due before the House Intelligence Committee on Thu 10 Dec (US time)",
   "status": "Stress",
-  "asof": "Close 8 Dec 2026",
-  "source": "MarketAlleys closing tape 8 Dec; ChainCatcher 8 Dec; Eurasia Business News 8 Dec; Reuters via GV Wire 8 Dec; Yahoo Finance live 8 Dec"
+  "asof": "Close 9 Dec 2026",
+  "source": "AP closing bell 9 Dec via WPTF; Yahoo Finance 9 Dec (intraday); StockTitan 9 Dec (10-Q deadline)"
  },
  {
   "id": "amd",
@@ -58,12 +58,12 @@
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~21.5",
-  "value": 21.5,
-  "change": "Eased about 7–8% to about 21.5 on Tue 8 Dec as stocks bounced, after Monday's rise to 23.3; still above the sub-20 levels of early December",
+  "display": "~20.9",
+  "value": 20.94,
+  "change": "Down about 4% to 20.94 on Wed 9 Dec as stocks recovered from their post-Fed dip; it had been 23.3 on Monday. Still above the sub-20 levels of early December",
   "status": "Watch",
-  "asof": "8 Dec 2026 (late afternoon)",
-  "source": "Yahoo Finance live 8 Dec (2:38pm ET); MarketAlleys 8 Dec (VIXY proxy −4.2%)"
+  "asof": "Close 9 Dec 2026",
+  "source": "Yahoo Finance live 9 Dec"
  },
  {
   "id": "crwv",
@@ -82,10 +82,10 @@
   "label": "Oracle 5-yr default protection",
   "display": "~385 bp",
   "value": 384.87,
-  "change": "A record of about 385 bp on Fri 4 Dec (Markit), above this watch's 300 bp bursting level; no newer dated figure. The shares bounced about 2–2.5% to roughly US$97 on Tue 8 Dec, after a 50% fall this year; Citi cut its target to US$270 from US$330 (still Buy). Still rated BBB− by S&P, one notch above junk, but priced like junk. Results are due after the US close on Mon 14 Dec (about 8am Tue 15 Dec Melbourne time)",
+  "change": "The last exact dated reading is a record of about 385 bp on Fri 4 Dec (Markit), above this watch's 300 bp bursting level. Reports citing the Financial Times say it went above 400 bp on Mon 7 Dec, but no exact figure has been published, so the number here is unchanged. Still rated BBB− by S&P, one notch above junk, but priced like junk. Results are due after the US close on Mon 14 Dec (about 8am Tue 15 Dec Melbourne time)",
   "status": "Stress",
   "asof": "4 Dec 2026",
-  "source": "Reuters via The Star 5 Dec (Markit CDS); 24/7 Wall St 8 Dec (shares, Citi); FinanceFeeds 7 Dec"
+  "source": "Reuters via The Star 5 Dec (Markit CDS); TLDR Daily News 8 Dec (citing FT, above 400 bp); 24/7 Wall St 8 Dec"
  },
  {
   "id": "googl",
@@ -124,11 +124,11 @@
   "id": "hyoas",
   "group": "Credit",
   "label": "US high-yield bond spread",
-  "display": "351 bp",
-  "value": 351,
-  "change": "Narrowed to 351 bp on Tue 1 Dec from 377 bp on 25 Nov, as the late-November rally reached junk bonds. Still above the 323 bp of 13 Nov, and well below crisis levels",
+  "display": "363 bp",
+  "value": 363,
+  "change": "Widened to 363 bp on Mon 7 Dec from 348 bp on 2–3 Dec, as Monday's broad sell-off reached junk bonds. Above the 323 bp of mid-November but well below crisis levels",
   "status": "Watch",
-  "asof": "1 Dec 2026",
+  "asof": "7 Dec 2026",
   "source": "ICE BofA US High Yield OAS via FRED (BAMLH0A0HYM2)"
  },
  {
@@ -146,34 +146,34 @@
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~5.03%",
-  "value": 5.03,
-  "change": "Edged up about 3 bp to about 5.03% on Tue 8 Dec as stocks bounced and traders braced for Wednesday's expected Fed hike; the 2-yr rose about 5 bp to 4.84% and the 30-yr about 4 bp to 5.39%. Yields are not falling with stocks, so no bursting signal from bonds",
+  "display": "~4.93%",
+  "value": 4.93,
+  "change": "Fell about 10 bp to about 4.93% on Wed 9 Dec even though the Fed hiked and signalled two more rises in 2027; long-dated yields fell more than short ones, as investors bet tighter policy will tame inflation. Stocks were flat, so this is not the 'yields falling while stocks fall' bursting signal",
   "status": "Stress",
-  "asof": "8 Dec 2026",
-  "source": "Eurasia Business News 8 Dec (yields)"
+  "asof": "9 Dec 2026",
+  "source": "AP closing bell 9 Dec via WPTF; Finexus 9 Dec (bull flattening)"
  },
  {
   "id": "fed",
   "group": "Macro",
   "label": "US Fed funds rate",
-  "display": "3.75–4.00%",
-  "value": 4,
-  "change": "A 25 bp hike on Wed 9 Dec (US time) is seen as all but locked in (CME FedWatch about 95% as of 7 Dec), which would lift the range to 4.00–4.25%; investors are less sure about further hikes in 2027 and will watch the new dot plot and Chair Kevin Warsh's press conference. US November CPI, expected about 3.7% a year, is due Thursday. The Fed decision is at 6am Thursday 10 Dec Melbourne time",
+  "display": "4.00–4.25%",
+  "value": 4.25,
+  "change": "The Fed raised rates by 25 bp to 4.00–4.25% on Wed 9 Dec (US time), a unanimous 12–0 vote, its second hike this year. The new projections show two more hikes in 2027 (none in September), with cuts in 2028–29. Chair Warsh called inflation 'Job One' and said he is not 'terribly focused on the equity markets'. Before the decision a January hike was about two-thirds priced. US November CPI is due at 12:30am Friday 11 Dec Melbourne time",
   "status": "Stress",
-  "asof": "4–8 Dec 2026",
-  "source": "TipRanks 7 Dec (CME FedWatch); Reuters via GV Wire 8 Dec; Business Recorder 8 Dec; AP 7 Dec (CPI expectation)"
+  "asof": "9 Dec 2026",
+  "source": "Kiplinger live 9 Dec; Eurasia Business News 9 Dec; AP 9 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$82.29",
-  "value": 82.29,
-  "change": "WTI settled +0.9% at US$82.29 and Brent +1.0% at US$90.75 on Tue 8 Dec, a small bounce after last week's slide. Brent has ranged roughly US$72–114 since the Iran war began in February",
+  "display": "~US$82.03",
+  "value": 82.03,
+  "change": "WTI settled −0.2% at US$82.03 and Brent −1.1% at US$89.67 on Wed 9 Dec, after US crude, petrol and diesel stockpiles rose more than expected; Brent is at its lowest in over two weeks. Brent has ranged roughly US$72–114 since the Iran war began in February",
   "status": "Watch",
-  "asof": "Settle 8 Dec 2026",
-  "source": "Eurasia Business News 8 Dec (settles); AP 7 Dec (range)"
+  "asof": "Settle 9 Dec 2026",
+  "source": "Finexus 9 Dec (settles); Reuters via GV Wire 9 Dec (EIA stocks); AP 7 Dec (range)"
  },
  {
   "id": "cpi",
@@ -190,22 +190,22 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,772/oz",
-  "value": 3772,
-  "change": "Slipped about 0.2% to about US$3,772 on Tue 8 Dec (range US$3,756–3,801), holding near last week's highs ahead of the Fed. Gold is not being dumped along with shares, so no forced-selling signal",
+  "display": "~US$3,795/oz",
+  "value": 3795,
+  "change": "About flat at roughly US$3,795 on Wed 9 Dec (other quotes ranged up to about US$3,870 late in the day), holding near its highs through the Fed hike. Gold is not being dumped along with shares, so no forced-selling signal",
   "status": "Watch",
-  "asof": "8 Dec 2026 (late, not a settle)",
-  "source": "Eurasia Business News 8 Dec; Yahoo Finance live 8 Dec"
+  "asof": "9 Dec 2026",
+  "source": "Finexus 9 Dec; Eurasia Business News 9 Dec (Kitco, WSJ snapshots); Yahoo Finance 9 Dec"
  },
  {
   "id": "copper",
   "group": "Havens",
   "label": "Copper",
-  "display": "~US$5.40/lb",
-  "value": 5.4,
-  "change": "About −4.8% to US$11,912/tonne overnight to Wed 25 Nov Melbourne time (about US$5.40/lb; London benchmark price, not the COMEX settle), about 17% below its September peak",
+  "display": "~US$5.65/lb",
+  "value": 5.65,
+  "change": "Up about 1% to roughly US$5.65/lb on Wed 9 Dec, partly recovering from a 3% fall in London on Fri 4 Dec that erased the previous week's rebound from an 11-month low",
   "status": "Watch",
-  "asof": "24 Nov 2026",
-  "source": "ABC News business live 25 Nov"
+  "asof": "9 Dec 2026",
+  "source": "Finexus 9 Dec; InvestingCube 4 Dec (LME)"
  }
 ]

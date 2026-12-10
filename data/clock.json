@@ -6,9 +6,9 @@
   "weight": 0.175,
   "calm": 100,
   "breach": 400,
-  "now": 384.87,
+  "now": 420,
   "unit": "bp",
-  "now_display": "~385 bp (4 Dec record, Markit via Reuters)",
+  "now_display": "~420 bp (8 Dec record, reported via ZeroHedge; last provider figure 385 bp on 4 Dec, Markit)",
   "thresholds": "100 → 400 bp"
  },
  {
@@ -32,7 +32,7 @@
   "breach": 0,
   "now": 35,
   "unit": "%",
-  "now_display": "+35% (pre-results consensus; no one has cut 2027, but a reported Google chip-order cut and policy risk)",
+  "now_display": "+35% (no hyperscaler cut yet; Broadcom guides higher, but Nscale and Rowan Digital pauses show weaker links cracking)",
   "thresholds": "+50% → flat or cut"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 4.93,
+  "now": 4.92,
   "unit": "%",
-  "now_display": "~4.93% (9 Dec, down about 10 bp after the Fed hike)",
+  "now_display": "~4.92% (10 Dec; touched 4.99% after the CPI report)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00–4.25%; new dots show two more in 2027, January hike about two-thirds priced before the decision)",
+  "now_display": "~2 (Dec hike delivered to 4.00–4.25%; dots show two more in 2027; ~30% odds of three or more after 10 Dec CPI, CME)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 20.94,
+  "now": 25.4,
   "unit": "",
-  "now_display": "~20.9 (9 Dec close)",
+  "now_display": "~25.4 (10 Dec, near close)",
   "thresholds": "15 → 30"
  },
  {

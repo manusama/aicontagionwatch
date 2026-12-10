@@ -3,7 +3,7 @@
   "title": "Temperature",
   "question": "How much of the market rides on AI",
   "metric": "Share of the US share market held by its 10 biggest companies",
-  "now": 38.2,
+  "now": 35.9,
   "cold": 20,
   "hot": 45,
   "redline": 35,
@@ -11,9 +11,9 @@
    "value": 26,
    "label": "2000 peak"
   },
-  "display": "38.2%",
-  "asof": "1 Dec 2026",
-  "source": "Slickcharts S&P 500 index weights, sum of the 10 largest (accessed 2 Dec 2026; Alphabet's two share classes counted separately, so not directly comparable with the earlier Trefis figure); Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
+  "display": "35.9%",
+  "asof": "11 Dec 2026 (accessed)",
+  "source": "Slickcharts S&P 500 index weights, sum of the 10 largest (accessed 11 Dec 2026; Alphabet's two share classes counted separately, so not directly comparable with the earlier Trefis figure); Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
   "update_note": "Sum the 10 largest weights in the S&P 500 (for example from Slickcharts or SPY holdings)."
  },
  "pressure": {
@@ -24,35 +24,35 @@
    {
     "id": "ust10",
     "label": "US 10-year bond yield",
-    "now": 4.93,
+    "now": 4.92,
     "low": 4.0,
     "high": 5.5,
     "weight": 0.35,
-    "display": "~4.93%",
-    "asof": "9 Dec 2026",
-    "source": "AP closing bell 9 Dec"
+    "display": "~4.92%",
+    "asof": "10 Dec 2026",
+    "source": "AP closing bell 10 Dec"
    },
    {
     "id": "uscpi",
     "label": "US inflation, monthly",
-    "now": 0.4,
+    "now": -0.1,
     "low": 0.2,
     "high": 0.5,
     "weight": 0.2,
-    "display": "+0.4% in October",
-    "asof": "Oct 2026",
-    "source": "US Bureau of Labor Statistics, 10 Nov"
+    "display": "−0.1% in November",
+    "asof": "Nov 2026",
+    "source": "US Bureau of Labor Statistics, 10 Dec"
    },
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 89.67,
+    "now": 90.18,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$89.67",
-    "asof": "9 Dec 2026 (settle)",
-    "source": "Finexus 9 Dec (settle)"
+    "display": "~US$90.18",
+    "asof": "10 Dec 2026 (settle)",
+    "source": "AP closing bell 10 Dec (settle)"
    },
    {
     "id": "aucpi",

@@ -1,44 +1,44 @@
 [
  {
   "signal": "Big-tech capex and cash flow",
-  "why": "No hyperscaler has cut 2027 plans, and Broadcom's guidance says big customers are still buying chips. But the weaker links are cracking: Nscale paused its West Virginia campus for Anthropic on 9 Dec while it hunts for financing, Texas developer Rowan Digital paused a project, and Nvidia's 10-Q warns neocloud partners face delays raising capital. Analyst Ming-Chi Kuo says Google is cutting 2027 orders of a Broadcom-designed chip by about a fifth. Spending is still debt-funded, with free cash flow negative at three of the four biggest spenders.",
+  "why": "No hyperscaler has cut 2027 plans, and Broadcom's guidance says big customers are still buying chips. But the weaker links are cracking: Nscale paused its West Virginia campus for Anthropic on 9 Dec while it hunts for financing, Texas developer Rowan Digital paused a project, Bloomberg reports Texas's grid operator has postponed 18 AI data-centre projects, and Nvidia's 10-Q warns neocloud partners face delays raising capital. Analyst Ming-Chi Kuo says Google is cutting 2027 orders of a Broadcom-designed chip by about a fifth. Spending is still debt-funded, with free cash flow negative at three of the four biggest spenders.",
   "status": "Data-centre projects pausing",
   "state": "Stress"
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips fell nearly 4% on Thursday 10 Dec, erasing Wednesday's bounce. Nvidia dropped about 5% to roughly US$125.6, a 19-month low, after its delayed 10-Q disclosed four material weaknesses in internal controls, federal investigations, and the risk of losing Jensen Huang, who gave classified evidence to the House Intelligence Committee the same day. Broadcom was the exception, up about 2.5% on strong results.",
-  "status": "Nvidia at 19-month low",
+  "why": "Chips bounced 4.2% on Friday 11 Dec, led by Broadcom (about +9%) and Micron (about +6%), recovering Thursday's fall. Nvidia lagged, rising only 1.6% to about US$127.5 after first touching a new 52-week low near US$123.9; it fell about 8% for the week. Its delayed 10-Q disclosed four material weaknesses in internal controls and federal investigations. Neocloud stocks kept falling even as chips rallied.",
+  "status": "Chips bounce; Nvidia lags",
   "state": "Stress"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00–4.25% on Wednesday and signalled two more hikes in 2027. Thursday's US inflation report showed prices down 0.1% in November (3.7% a year) but core up 0.2% (2.9%), which markets read as sticky. Traders briefly priced three hikes next year before paring back; a January hike is in play.",
-  "status": "Inflation sticky; Jan hike in play",
+  "why": "The Fed hiked to 4.00–4.25% on Wednesday and signalled two more hikes in 2027. November inflation was 3.7% a year with core at 2.9%, which markets read as sticky. On Friday futures put about a 75% chance on another hike in January, and Chicago Fed President Goolsbee warned hikes could come faster.",
+  "status": "~75% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Oracle's five-year default protection was reported to close at a record 420 bp on Tuesday 8 Dec (market commentary via ZeroHedge, consistent with FT reports of above 400 bp); the last data-provider figure was 385 bp on 4 Dec. Either way it is well above the 300 bp bursting threshold. Results are due on 14 Dec US time. CoreWeave shares fell about 4% on Thursday; its last dated default-protection reading was a record 1,534 bp on 25 Nov, above the 1,500 bp distress level.",
+  "why": "Oracle's five-year default protection was reported to close at a record 420 bp on Tuesday 8 Dec (market commentary via ZeroHedge, consistent with FT reports of above 400 bp); the last data-provider figure was 385 bp on 4 Dec. Either way it is well above the 300 bp bursting threshold. Results are due after the US close on Monday 14 Dec (about 8am Tuesday 15 Dec Melbourne time). CoreWeave shares fell again on Friday as neoclouds slid 6–9%; its last dated default-protection reading was a record 1,534 bp on 25 Nov, above the 1,500 bp distress level.",
   "status": "Oracle ~420 bp (reported)",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Nscale, an Nvidia-backed builder, paused its 8 GW West Virginia campus where Anthropic planned to spend up to US$45bn on compute, saying financing will take longer and it hopes to close in early 2027. Anthropic shares slipped about 1.8% to roughly US$116 on Thursday, holding up better than the market; they join the Nasdaq-100 on 21 Dec. OpenAI is still trying to close a scaled-back US$20bn round. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Nscale pause hits Anthropic site",
+  "why": "Nscale, an Nvidia-backed builder, paused its 8 GW West Virginia campus where Anthropic planned to spend up to US$45bn on compute, saying financing will take longer. Anthropic shares rose about 4% on Friday; about 303 million shares come out of lock-up on 15 Dec and the stock joins the Nasdaq-100 on 21 Dec. OpenAI is still trying to close a scaled-back US$20bn round. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic lock-up ends 15 Dec",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr jumped to 4.99% after the inflation report, then slipped back to about 4.92% as stocks slumped. Yields were flat while stocks fell about 3%, so this is not yet the bursting pattern of yields falling sharply alongside stocks, but it is the setting where that pattern starts. Near-5% borrowing costs still weigh on debt-funded AI build-outs.",
-  "status": "~4.92%, flat",
+  "why": "The 10-yr eased to about 4.88% on Friday from 4.92% as oil's slump cooled inflation fears. Stocks were mixed rather than falling, so this is not the bursting pattern of yields falling sharply alongside stocks. Near-5% borrowing costs still weigh on debt-funded AI build-outs.",
+  "status": "~4.88%, easing",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil was mixed on Thursday: Brent settled up 0.5% at US$90.18 while WTI was about US$81.5, down 0.6%, near the close, as the US dollar surged to its strongest since March 2025.",
-  "status": "~US$81.5 WTI, ~US$90 Brent",
+  "why": "Oil slumped about 6% on Friday, WTI to about US$77 (lowest since August) and Brent to about US$84, after the US House narrowly voted to stop the Iran war unless Congress authorises it and Netanyahu was ousted in Israel. Analysts warn markets are pricing in the possibility of peace, not peace itself.",
+  "status": "~US$77 WTI, ~US$84 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Breadth collapsed on Thursday: nearly 94% of S&P 500 stocks fell, the Russell 2000 dropped about 2.7%, and the bank index entered a bear market. Tech (−4.1%) led, but materials and industrials also fell more than 3.5%. This is the second day this week of tech and the broad market falling together.",
-  "status": "Broad sell-off (94% down)",
+  "why": "Breadth was mixed on Friday: the S&P 500 rose 0.3% and the Nasdaq 1.1%, but the Dow and Russell 2000 slipped, and eight of the 10 biggest US banks are in bear markets. Thursday saw nearly 94% of S&P 500 stocks fall. The S&P 500 lost about 3.2% for the week, its second weekly fall, and is having its worst start to December since 1980.",
+  "status": "Weak; week down ~3%",
   "state": "Stress"
  }
 ]

@@ -3,23 +3,23 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,066",
-  "value": 7066.17,
-  "change": "Up 0.3% to 7,066.17 on Fri 11 Dec after fading from a gain of about 0.9% at midday, closing a week down about 3.2% (its second losing week in a row). Breadth was mixed: the Dow slipped 0.3% to 48,993.88 and the Russell 2000 fell 0.2% to 2,647.75, while tech led. A 6% fall in oil after a US House vote to curb the Iran war and Netanyahu's ouster in Israel lifted airlines; eight of the 10 largest US banks are in bear-market territory",
+  "display": "~6,985",
+  "value": 6984.58,
+  "change": "Down 1.2% (−81.59) to 6,984.58 on Mon 14 Dec after erasing a morning gain of nearly 1%, closing below 7,000 for the first time this month. The fall was broad: the Dow lost 1.0% to 48,499.55 and the Russell 2000 1.0% to 2,620.58, with banks the biggest drag on worries that higher rates will slow the economy (JPMorgan is nearly 19% below its August record). Around midday only about 38% of S&P 500 stocks were rising. FINRA data show margin debt fell US$88bn (6.1%) in November to US$1.36tn, a sign of forced selling",
   "status": "Stress",
-  "asof": "Close 11 Dec 2026",
-  "source": "Yahoo Finance live 11 Dec (closing ticker); JBizNews 11 Dec (4pm close); TipRanks 11 Dec (weekly)"
+  "asof": "Close 14 Dec 2026",
+  "source": "AP via Yahoo Finance and KRMG 14 Dec (closes); TheStreet Pro 14 Dec (midday breadth); Wolf Street 14 Dec (FINRA margin debt)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~23,588",
-  "value": 23587.96,
-  "change": "Up 1.1% to 23,587.96 on Fri 11 Dec as chips rebounded (Nasdaq-100 +1.3%), but down about 2.5% for the week. Broadcom rose about 9% and Micron about 6%",
+  "display": "~23,309",
+  "value": 23308.75,
+  "change": "Down 1.2% (−279.21) to 23,308.75 on Mon 14 Dec, giving back an early rally; it is now up only 0.3% for the year. Several AI stocks rose in the morning but gave back most of their gains",
   "status": "Stress",
-  "asof": "Close 11 Dec 2026",
-  "source": "JBizNews 11 Dec (4pm close); Yahoo Finance live 11 Dec (weekly)"
+  "asof": "Close 14 Dec 2026",
+  "source": "AP via Yahoo Finance and KRMG 14 Dec (closes)"
  },
  {
   "id": "sox",
@@ -27,21 +27,21 @@
   "label": "Semiconductor index (SOX)",
   "display": "~9,168",
   "value": 9167.84,
-  "change": "Up 4.2% to 9,167.84 on Fri 11 Dec, recovering Thursday's fall, led by Broadcom (about +9% to roughly US$351, its highest since November) and Micron (about +6%). AMD was up about 2.8% around midday. Neoclouds did not join in: CoreWeave, IREN and Nebius fell 6–9%",
+  "change": "No closing figure for Mon 14 Dec was published by the time of this update; last close 9,167.84 on Fri 11 Dec (+4.2%). The index ended Friday about 37% below its 22 June peak (CNBC via Yahoo Finance). Broadcom (up about 4% early) and Micron (about +2.5%) held small gains late on Monday",
   "status": "Stress",
   "asof": "Close 11 Dec 2026",
-  "source": "JBizNews 11 Dec (PHLX close); Korea Times/Yonhap 11 Dec (midday moves)"
+  "source": "JBizNews 11 Dec (PHLX close); Yahoo Finance/IBTimes 14 Dec (drawdown); AP 14 Dec (late moves)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$127.5",
-  "value": 127.53,
-  "change": "Up 1.6% to US$127.53 on Fri 11 Dec after first hitting a new 52-week low of about US$123.9 at midday. It lagged the 4% chip rebound and fell about 8% for the week, closing just above its 200-week average of about US$125.9, a line it has not closed a week below since October 2022. Its delayed 10-Q reports record revenue (US$115.8bn) but four 'material weaknesses' in internal controls and SEC, Justice and Commerce investigations. At about 13 times forward earnings it is at its cheapest since 2008",
+  "display": "~US$126",
+  "value": 126.1,
+  "change": "About US$126 in Monday afternoon trade, down about 1% (no published close yet), just above its 200-week average of about US$125.9 and near Friday's 52-week low of about US$123.9. Bank of America cut its price target to US$180 from US$280 and StoneX to US$200 from US$270, citing slower growth and sales shifting to rentals. Senators urged Commerce Secretary Lutnick to revoke some China and South-East Asia export licences; Lutnick testifies Thursday",
   "status": "Stress",
-  "asof": "Close 11 Dec 2026",
-  "source": "StockAnalysis 11 Dec (close); TipRanks 11 Dec (intraday low, valuation); Opening Bell Daily 11 Dec (200-week average); Pomegra 10 Dec (10-Q)"
+  "asof": "14 Dec 2026 (afternoon quote)",
+  "source": "Motley Fool 14 Dec (afternoon quote, BofA); Yahoo Finance/IBTimes 14 Dec (StoneX); Business Upturn 14 Dec (senators); Opening Bell Daily 11 Dec (200-week average)"
  },
  {
   "id": "amd",
@@ -60,10 +60,10 @@
   "label": "VIX volatility index",
   "display": "~23.5",
   "value": 23.51,
-  "change": "Eased about 10% to 23.51 on Fri 11 Dec as stocks steadied, still well above the mid-teens of calmer times",
+  "change": "No closing figure for Mon 14 Dec was published by the time of this update; it was about 23.0 at midday, before stocks slid into the close. Last close 23.51 on Fri 11 Dec, still well above the mid-teens of calmer times",
   "status": "Stress",
   "asof": "Close 11 Dec 2026",
-  "source": "Yahoo Finance live 11 Dec (closing ticker)"
+  "source": "Yahoo Finance live 11 Dec (closing ticker) and 14 Dec (midday ticker)"
  },
  {
   "id": "crwv",
@@ -82,10 +82,10 @@
   "label": "Oracle 5-yr default protection",
   "display": "~420 bp (reported)",
   "value": 420,
-  "change": "Reported to have closed at a record 420 bp on Tue 8 Dec, up 20 bp from 400 bp, matching earlier Financial Times reports that it had broken above 400 bp. This figure comes from a market commentary post rather than a data provider's release, so treat it as indicative; the last provider-sourced figure was about 385 bp on 4 Dec (Markit). Either way it is well above this watch's 300 bp bursting level. Still rated BBB− by S&P, one notch above junk. Results are due after the US close on Mon 14 Dec (about 8am Tue 15 Dec Melbourne time)",
+  "change": "No new default-protection figure was published. Last reading: a record 420 bp on Tue 8 Dec (market commentary via ZeroHedge; last provider figure about 385 bp on 4 Dec, Markit), well above this watch's 300 bp bursting level. Results after Monday's close beat forecasts (revenue US$22.1bn, +38%; cloud infrastructure +146%) and shares rose about 3% after hours to about US$101. But free cash flow was −US$24.4bn for the quarter, the order backlog slipped to US$638bn from US$664bn last quarter, debt is about US$135bn, and Oracle is pushing about US$110bn of costs onto customers and vendors (prepayments, customer-supplied hardware, vendor financing). It reaffirmed US$90–95bn of capex this year and says it is fully funded to 2030. Still rated BBB− by S&P, one notch above junk",
   "status": "Stress",
   "asof": "8 Dec 2026 (reported)",
-  "source": "Global Eye 24 8 Dec citing ZeroHedge; Reuters via The Star 5 Dec (Markit 385 bp); TLDR Daily News 8 Dec (citing FT)"
+  "source": "Oracle Q2 FY27 release via PR Newswire 14 Dec; Benzinga 14 Dec (after-hours); TheStreet 14 Dec (prior-quarter backlog); Global Eye 24 8 Dec citing ZeroHedge; Reuters via The Star 5 Dec (Markit)"
  },
  {
   "id": "googl",
@@ -137,21 +137,21 @@
   "label": "Big-tech capex outlook",
   "display": "Rising, cash-flow negative",
   "value": 0,
-  "change": "No hyperscaler has cut 2027 plans, and Broadcom's strong guidance (US$26bn of AI chip revenue next quarter) says big customers are still spending. But the build-out's weaker links are cracking: Nscale paused its 8 GW West Virginia campus on 9 Dec to sort out financing (hoping to close it in early 2027), Texas developer Rowan Digital paused a project, and Nvidia is reported to be pulling back from backstopping data-centre deals. Bloomberg reported on 11 Dec that Texas's grid operator has postponed 18 AI data-centre projects. Analyst Ming-Chi Kuo says Google is cutting 2027 orders of a Broadcom-designed chip by about a fifth",
+  "change": "No hyperscaler has cut 2027 plans. Oracle on 14 Dec reaffirmed US$90–95bn of capex this year and signed US$42bn of new cloud contracts with Google, Meta and others, but burned US$24.4bn of free cash in the quarter and is leaning on customers and vendors for about US$110bn of up-front costs. Broadcom guides higher, yet the weaker links are cracking: Nscale paused its 8 GW West Virginia campus on 9 Dec to sort out financing, Rowan Digital paused a Texas project, Bloomberg reports Texas's grid operator has postponed 18 AI data-centre projects, and analysts warn Nvidia may cut its 2027 growth forecast",
   "status": "Stress",
-  "asof": "Nov–11 Dec 2026",
-  "source": "TechCrunch 10 Dec; Yahoo Finance live 10–11 Dec (incl. Bloomberg on Texas); Broadcom results 9 Dec; TECHi 20 Nov"
+  "asof": "Nov–14 Dec 2026",
+  "source": "Oracle release via PR Newswire 14 Dec; TechCrunch 10 Dec; Yahoo Finance live 10–11 Dec (incl. Bloomberg on Texas); Yahoo Finance/IBTimes 14 Dec; Broadcom results 9 Dec"
  },
  {
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~4.88%",
-  "value": 4.88,
-  "change": "Eased to about 4.88% on Fri 11 Dec from 4.92%, as falling oil cooled inflation worries; the 2-yr was about 4.71% and the 30-yr about 5.25% during the day, each down about 4 bp. Stocks were mixed, so this is not the 'yields falling sharply while stocks fall' bursting pattern",
+  "display": "~4.86%",
+  "value": 4.86,
+  "change": "Edged down to about 4.86% on Mon 14 Dec from 4.88% on Friday (5.08% earlier this month); the 2-yr was about 4.74% and the 30-yr about 5.23% during the day. A 2 bp dip while stocks fell 1% is not the sharp 'yields falling while stocks fall' bursting pattern",
   "status": "Stress",
-  "asof": "Close 11 Dec 2026",
-  "source": "Yahoo Finance live 11 Dec (closing ticker); Eurasia Business News 11 Dec (2-yr, 30-yr, intraday)"
+  "asof": "14 Dec 2026 (late)",
+  "source": "AP 14 Dec (late); Eurasia Business News 14 Dec (2-yr, 30-yr, intraday)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00–4.25% on Wed 9 Dec, 12–0, and its projections show two more hikes in 2027 (median 4.6% by end-2027). On Fri 11 Dec futures put roughly a 74–75% chance on another 25 bp hike in January, and Governor Waller noted the odds had risen since the meeting. Chicago Fed President Goolsbee warned hikes could come faster",
+  "change": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec and its projections show two more hikes in 2027 (eight of 18 officials see a third). On Fri 11 Dec futures put roughly a 75% chance on a January hike. On Monday St Louis Fed President Musalem said more hikes will be needed, and prediction-market bettors put 35% on two hikes in 2027 and 22% on three. US producer prices are due Tuesday and retail sales Wednesday",
   "status": "Stress",
-  "asof": "11 Dec 2026",
-  "source": "Barchart via The Library forex update 11 Dec; Yahoo Finance live 11 Dec (Waller); TLDR Daily News 11 Dec (Goolsbee); Kiplinger 9 Dec"
+  "asof": "14 Dec 2026",
+  "source": "Barchart via The Library forex update 11 Dec; Yahoo Finance live 14 Dec (Musalem, Polymarket); Eurasia Business News 14 Dec (dot plot); AP 14 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$77.1",
-  "value": 77.13,
-  "change": "WTI fell about 5.8% to roughly US$77.1 on Fri 11 Dec, its lowest since August, and Brent about 6.5% to roughly US$84, after the US House narrowly voted to stop the Iran war unless Congress authorises it and Benjamin Netanyahu was ousted as Israel's prime minister. Oil fell about 7% for the week. Brent has ranged roughly US$72–114 since the Iran war began in February",
+  "display": "~US$77.7",
+  "value": 77.7,
+  "change": "Steady on Mon 14 Dec: Brent settled at US$84.78, up 1 cent, after briefly touching a four-month low on Friday, and WTI traded around US$77.7–78 (up about 0.7%). Yemen's Houthis said they hit five Saudi targets over the weekend, including Jeddah port and an East-West pipeline pumping station, offsetting hopes of an end to the Iran war",
   "status": "Watch",
-  "asof": "Close 11 Dec 2026 (WTI); Brent late quote",
-  "source": "Yahoo Finance live 11 Dec (WTI ticker); MarketRadar and Binance quotes via The Library 11 Dec (Brent); Reuters via Euronext 11 Dec; TipRanks 11 Dec (weekly)"
+  "asof": "14 Dec 2026 (WTI intraday); Brent settle",
+  "source": "AP 14 Dec (Brent settle); Yahoo Finance live 14 Dec (WTI ticker); Reuters via Angel One 14 Dec (Houthi attacks)"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,743/oz",
-  "value": 3742.9,
-  "change": "Roughly flat at about US$3,743 on Fri 11 Dec after rising more than 1% early as the dollar slipped from a 21-month high. Thursday's fall alongside shares has not turned into a run of forced selling",
+  "display": "~US$3,685/oz",
+  "value": 3685,
+  "change": "Down about 1.5–1.7% to roughly US$3,682–3,687 on Mon 14 Dec as the US dollar rose about 0.4% and investors priced more Fed hikes; silver fell about 3%. Gold falling on the same day as stocks is worth watching, though the stronger dollar explains much of it",
   "status": "Watch",
-  "asof": "Close 11 Dec 2026 (futures)",
-  "source": "Yahoo Finance live 11 Dec (gold futures ticker); Kitco and Reuters via Eurasia Business News 11 Dec (early trade)"
+  "asof": "14 Dec 2026 (intraday, futures)",
+  "source": "Yahoo Finance live 14 Dec (gold futures ticker); TheStreet Pro 14 Dec; Kitco via Eurasia Business News 14 Dec"
  },
  {
   "id": "copper",

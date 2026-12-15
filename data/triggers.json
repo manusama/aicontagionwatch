@@ -1,56 +1,56 @@
 [
  {
   "signal": "Big-tech capex and cash flow",
-  "why": "No hyperscaler has cut 2027 plans. Oracle's results on Monday 14 Dec beat forecasts and it reaffirmed US$90–95bn of capex, but it burned US$24.4bn of free cash in the quarter and is shifting about US$110bn of up-front costs onto customers and suppliers. The weaker links are cracking: Nscale paused its West Virginia campus for Anthropic on 9 Dec while it hunts for financing, Rowan Digital paused a Texas project, Bloomberg reports Texas's grid operator has postponed 18 AI data-centre projects, and Nvidia's 10-Q warns neocloud partners face delays raising capital. Spending is still debt-funded, with free cash flow negative at three of the four biggest spenders.",
-  "status": "Data-centre projects pausing",
+  "why": "No hyperscaler has cut 2027 plans, but in Bank of America's December survey 56% of fund managers expect a major AI spender to cut capex by June, and 42% see AI debt as the likeliest source of a systemic credit event. Oracle's shares jumped about 10% on Tuesday after its results, yet it burned US$24.4bn of free cash in the quarter and is shifting about US$110bn of up-front costs onto customers and suppliers. Builders are turning to structured debt (TeraWulf plans US$5.25bn of secured notes for a Kentucky campus leased to Anthropic, backstopped by Google), while Nscale, Rowan Digital and 18 Texas projects are paused or postponed.",
+  "status": "Fund managers expect a cut",
   "state": "Stress"
  },
  {
   "signal": "Chip stocks",
-  "why": "Chip stocks held small gains late on Monday 14 Dec (Broadcom and Micron up) while the wider market fell, but Nvidia slipped about 1% to around US$126, just above its 200-week average and near Friday's 52-week low. Bank of America cut its target to US$180 from US$280, and analysts warn Nvidia may trim its 2027 growth forecast. The chip index ended last week about 37% below its June peak, and margin debt fell 6% in November as leveraged chip bets were unwound.",
-  "status": "Nvidia near its lows",
+  "why": "The chip index fell 3.1% on Monday 14 Dec with 28 of 30 stocks lower, and Nvidia fell a further 3.6% on Tuesday to US$119.22, its lowest close since May 2025 and below the US$125 support level analysts were watching. It is now roughly half its late-October peak. Worries include Jensen Huang's reinstatement and possible board lawsuits, chips reaching China, and Lutnick's export-control testimony on Thursday (US time).",
+  "status": "Nvidia at 19-month low",
   "state": "Stress"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027. On Friday futures put about a 75% chance on another hike in January. On Monday St Louis Fed President Musalem said more hikes will be needed, and banks led stocks lower on worries that higher rates will slow the economy. US producer prices land Tuesday and retail sales Wednesday (US time).",
-  "status": "~75% odds of a January hike",
+  "why": "The Fed hiked to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch put an 82.7% chance on another hike in January early on Tuesday, up from 76% on Friday, and November's core producer prices then rose a hotter-than-expected 0.4%. Goldman Sachs raised its US recession odds to 20%. US retail sales land Wednesday (US time).",
+  "status": "~83% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Oracle's results after Monday's close beat forecasts and its shares rose about 3% after hours, but free cash flow was −US$24.4bn, its order backlog slipped to US$638bn from US$664bn, and debt is about US$135bn. Its five-year default protection was last reported at a record 420 bp on 8 Dec (via ZeroHedge; last provider figure 385 bp on 4 Dec), well above the 300 bp bursting threshold; watch whether it eases after the results. CoreWeave's last dated reading was a record 1,534 bp on 25 Nov, above the 1,500 bp distress level.",
-  "status": "Oracle beats; cash burn deepens",
+  "why": "Oracle shares jumped about 10% on Tuesday after its results, but no new default-protection figure has been published since the record 420 bp reported on 8 Dec, well above the 300 bp bursting threshold; free cash flow was −US$24.4bn in the quarter. CoreWeave's protection was about 1,103–1,155 bp on 7 Dec (Greenwich Research), below the 1,534 bp record of 25 Nov and the 1,500 bp distress level, though Greenwich says four of six CoreWeave-leased campuses are now worth less than their debt on paper. CoreWeave's bonds widened further to a median 1,111 bp on 10 Dec.",
+  "status": "Oracle above 300 bp; CoreWeave eased",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic shares swung from an early 4% fall to a gain of about 7.5% on Monday as its IPO banks (Jefferies, Goldman Sachs, Mizuho, BMO) started coverage with buy-style ratings, while forecasting about US$60bn of cash burn next year. About 303 million shares can be sold from Tuesday 15 Dec, and the stock joins the Nasdaq-100 on 21 Dec. OpenAI launched its new Astra model last week and is still trying to close a scaled-back round. Nscale's West Virginia campus for Anthropic remains paused for financing. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Lock-up ends today",
+  "why": "Anthropic shares rose on Tuesday, the first day about 303 million locked-up shares could be sold, hitting a record of about US$131.82 in the morning (up as much as 6%) as analysts set targets of US$148–170; no insider sale notices had appeared by late morning. More unlocks follow on 5 and 19 January, and the stock joins the Nasdaq-100 on 21 Dec. A TeraWulf unit plans US$5.25bn of notes for a data centre leased to Anthropic, backstopped by Google, and Nscale's West Virginia campus for Anthropic remains paused for financing. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Lock-up passes calmly so far",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr dipped to about 4.86% on Monday from 4.88%, while stocks fell about 1%. A 2 bp move is not the bursting pattern of yields falling sharply alongside stocks. Near-5% borrowing costs still weigh on debt-funded AI build-outs.",
-  "status": "~4.86%, edging down",
+  "why": "The 10-yr eased to about 4.84% on Tuesday from 4.86% while stocks fell 1.3%, as investors sought safety despite hot core producer prices. A 2 bp move is not the bursting pattern of yields falling sharply alongside stocks. Near-5% borrowing costs still weigh on debt-funded AI build-outs.",
+  "status": "~4.84%, edging down",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil steadied on Monday after Friday's 6% slump: Brent settled at US$84.78 and WTI traded near US$78. Houthi attacks on Saudi targets, including Jeddah port and an East-West pipeline pumping station, offset hopes that the US House vote and Netanyahu's ousting will end the Iran war.",
-  "status": "~US$78 WTI, ~US$85 Brent",
+  "why": "Oil fell about 1.9% on Tuesday: Brent settled at US$83.17, a four-month low, and WTI at US$76.08, as demand worries and hopes of an end to the Iran war outweighed Houthi attacks on Saudi targets.",
+  "status": "~US$76 WTI, ~US$83 Brent",
   "state": "Watch"
  },
  {
   "signal": "Private credit and non-banks",
-  "why": "The high-yield spread widened to 363 bp on Monday 7 Dec from 348 bp in early December, as the broad sell-off reached junk bonds. Still far from crisis levels. IMF: US bank loans to non-bank lenders rose 18% in 2026.",
-  "status": "Widening (363 bp)",
+  "why": "The high-yield spread widened to 380 bp on Fri 11 Dec, just above its November high, from 348 bp in early December. Stress is concentrated in AI borrowers, whose bonds trade at a median 526 bp against 265 bp for the broad junk market. In Bank of America's survey, private credit ranks second (35%) behind AI debt as the likeliest source of a credit event. IMF: US bank loans to non-bank lenders rose 18% in 2026.",
+  "status": "Widening (380 bp)",
   "state": "Watch"
  },
  {
   "signal": "Market breadth",
-  "why": "Monday's fall was broad: the S&P 500 and Nasdaq each lost 1.2%, the Dow 1.0% and the small-company Russell 2000 1.0%, with banks the biggest drag; JPMorgan is nearly 19% below its August record. Around midday only about 38% of S&P 500 stocks were up, and more stocks were at 52-week lows than highs. The S&P 500 closed below 7,000 and is now up only 2% for the year.",
-  "status": "Broad fall; S&P below 7,000",
+  "why": "Tuesday's fall was broad again: the S&P 500 lost 1.3%, the Dow 1.6% (wiping out its 2026 gain), the small-company Russell 2000 1.3% and the Nasdaq 0.9%. On Monday nearly three-quarters of S&P 500 stocks fell and decliners outnumbered advancers about 2 to 1 on the NYSE. The S&P 500 is down 4.9% so far in December.",
+  "status": "Broad fall; Dow negative for 2026",
   "state": "Stress"
  }
 ]

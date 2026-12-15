@@ -88,5 +88,11 @@
   "type": "Prepayments, customer-supplied hardware and vendor financing",
   "amount": "~US$110bn",
   "note": "Disclosed with Oracle's Q2 results (14 Dec 2026): about US$40bn of customer prepayments, US$45bn of customer-provided hardware and US$25bn of vendor financing, deferring up-front costs while Oracle burns cash (−US$24.4bn free cash flow in the quarter)"
+ },
+ {
+  "flow": "Google (backstop) → TeraWulf campus leased to Anthropic",
+  "type": "Senior secured notes with credit backstop",
+  "amount": "US$5.25bn",
+  "note": "A TeraWulf unit plans notes due 2031 (about 8.6% indicated) to build three buildings at its Hawesville, Kentucky campus, leased to Anthropic for 20 years; Google backstops the lease until Anthropic holds an investment-grade rating (456x Research, 14 Dec 2026); disclosure: Claude is made by Anthropic"
  }
 ]

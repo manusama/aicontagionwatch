@@ -18,9 +18,9 @@
   "weight": 0.175,
   "calm": 500,
   "breach": 1500,
-  "now": 1534,
+  "now": 1129,
   "unit": "bp",
-  "now_display": "~1,534 bp (25 Nov record, ICE Data via Bloomberg; S&P Global series 1,314 bp)",
+  "now_display": "~1,103–1,155 bp (7 Dec, Greenwich Research; record intraday print 1,534 bp on 25 Nov)",
   "thresholds": "500 → 1,500 bp"
  },
  {
@@ -32,7 +32,7 @@
   "breach": 0,
   "now": 35,
   "unit": "%",
-  "now_display": "+35% (no hyperscaler cut yet; Oracle reaffirms US$90–95bn but burned US$24.4bn of free cash in the quarter; Nscale and Rowan Digital pauses and 18 postponed Texas projects show weaker links cracking)",
+  "now_display": "+35% (no hyperscaler cut yet; 56% of fund managers expect a major AI spender to cut by June; Oracle burned US$24.4bn of free cash in the quarter; project pauses at Nscale, Rowan Digital and in Texas)",
   "thresholds": "+50% → flat or cut"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 4.86,
+  "now": 4.84,
   "unit": "%",
-  "now_display": "~4.86% (14 Dec, late)",
+  "now_display": "~4.84% (15 Dec close)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00–4.25%; dots show two more in 2027; ~75% odds of a January hike on 11 Dec; Musalem says more hikes needed, 14 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00–4.25%; dots show two more in 2027; 82.7% odds of a January hike, CME FedWatch 15 Dec; core PPI +0.4% in Nov)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 23.51,
+  "now": 25.3,
   "unit": "",
-  "now_display": "~23.5 (11 Dec close)",
+  "now_display": "~25.3 (15 Dec close)",
   "thresholds": "15 → 30"
  },
  {

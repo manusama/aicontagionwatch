@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street fell for a second day on Tuesday: the S&P 500 lost 1.3%, the Dow wiped out its 2026 gain and Nvidia closed at its lowest since May 2025, while Oracle jumped 10% on its results. The clock moves back to about 3.7 minutes to midnight (from 3.2), mainly because the latest dated CoreWeave default-protection reading (about 1,100–1,155 bp on 7 Dec) is below the November record, not because markets calmed. Next: US retail sales at 12:30am and Australian jobs figures at 11:30am on Thursday 17 December, then Commerce Secretary Lutnick's export-control testimony overnight into Friday, Melbourne time."
+  "text": "Wall Street bounced on Wednesday: the S&P 500 rose 1.2% to 6,974 and the Nasdaq 1.5%, led by AI chip stocks after China said the US may export more chips, while oil jumped 3% on Gulf tanker attacks and the 10-yr yield rose to about 4.90%. The clock moves to about 3.6 minutes to midnight (from 3.7): Oracle's default protection eased to about 374 bp after its results, though CoreWeave's crept up to about 1,300 bp. Next: Australian jobs figures at 11:30am today (Thursday 17 December), then Micron's results and Commerce Secretary Lutnick's export-control testimony overnight into Friday, Melbourne time."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 16 Dec 2026 Melbourne time (market data to the US close on Tue 15 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 17 Dec 2026 Melbourne time (market data to the US close on Wed 16 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

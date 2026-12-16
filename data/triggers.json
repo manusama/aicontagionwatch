@@ -7,38 +7,38 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "The chip index fell 3.1% on Monday 14 Dec with 28 of 30 stocks lower, and Nvidia fell a further 3.6% on Tuesday to US$119.22, its lowest close since May 2025 and below the US$125 support level analysts were watching. It is now roughly half its late-October peak. Worries include Jensen Huang's reinstatement and possible board lawsuits, chips reaching China, and Lutnick's export-control testimony on Thursday (US time).",
-  "status": "Nvidia at 19-month low",
+  "why": "Chip stocks bounced on Wednesday 16 Dec: the chip index was up about 4% at midday and the rally strengthened into the close, with AMD up about 9% and Nvidia about 3–4% to roughly US$123 in late trade, after China said President Trump told Xi Jinping the US is willing to export more chips. Nvidia is still about half its October peak. Next tests: Micron's results and Commerce Secretary Lutnick's export-control testimony, both Thursday (US time).",
+  "status": "Rebound from 19-month low",
   "state": "Stress"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch put an 82.7% chance on another hike in January early on Tuesday, up from 76% on Friday, and November's core producer prices then rose a hotter-than-expected 0.4%. Goldman Sachs raised its US recession odds to 20%. US retail sales land Wednesday (US time).",
+  "why": "The Fed hiked to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch still put an 82.7% chance on another hike in January on Wednesday. November retail sales were flat (sales excluding petrol stations +0.7%), and the jump in oil and the strong US dollar kept rate-hike bets alive. Goldman Sachs puts US recession odds at 20%.",
   "status": "~83% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Oracle shares jumped about 10% on Tuesday after its results, but no new default-protection figure has been published since the record 420 bp reported on 8 Dec, well above the 300 bp bursting threshold; free cash flow was −US$24.4bn in the quarter. CoreWeave's protection was about 1,103–1,155 bp on 7 Dec (Greenwich Research), below the 1,534 bp record of 25 Nov and the 1,500 bp distress level, though Greenwich says four of six CoreWeave-leased campuses are now worth less than their debt on paper. CoreWeave's bonds widened further to a median 1,111 bp on 10 Dec.",
-  "status": "Oracle above 300 bp; CoreWeave eased",
+  "why": "Oracle's default protection was about 374 bp after its results, barely changed from 377.5 bp before them (S&P Global Market Intelligence), below the ~420 bp record reported on 8 Dec but still above the 300 bp bursting threshold; its long bonds yield about 9.4% even after the shares jumped 10%. CoreWeave's protection edged up to about 1,300 bp on 15 Dec (Oninvest), from about 1,103–1,155 bp on 7 Dec, moving back towards the 1,500 bp distress level.",
+  "status": "Oracle above 300 bp; CoreWeave ~1,300 bp",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic shares rose on Tuesday, the first day about 303 million locked-up shares could be sold, hitting a record of about US$131.82 in the morning (up as much as 6%) as analysts set targets of US$148–170; no insider sale notices had appeared by late morning. More unlocks follow on 5 and 19 January, and the stock joins the Nasdaq-100 on 21 Dec. A TeraWulf unit plans US$5.25bn of notes for a data centre leased to Anthropic, backstopped by Google, and Nscale's West Virginia campus for Anthropic remains paused for financing. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
+  "why": "Anthropic shares rose on Tuesday, the first day about 303 million locked-up shares could be sold, and were up about 4% in premarket trade on Wednesday. More unlocks follow on 5 and 19 January, and the stock joins the Nasdaq-100 on 21 Dec. A TeraWulf unit plans US$5.25bn of notes for a data centre leased to Anthropic, backstopped by Google, and Nscale's West Virginia campus for Anthropic remains paused for financing. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
   "status": "Lock-up passes calmly so far",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr eased to about 4.84% on Tuesday from 4.86% while stocks fell 1.3%, as investors sought safety despite hot core producer prices. A 2 bp move is not the bursting pattern of yields falling sharply alongside stocks. Near-5% borrowing costs still weigh on debt-funded AI build-outs.",
-  "status": "~4.84%, edging down",
+  "why": "The 10-yr rose about 5.6 bp to 4.895% on Wednesday as oil jumped and stocks rallied, and the 30-yr was near 5.3%. Yields and stocks rising together is the opposite of the bursting pattern, but near-5% borrowing costs still weigh on debt-funded AI build-outs.",
+  "status": "~4.90%, up",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil fell about 1.9% on Tuesday: Brent settled at US$83.17, a four-month low, and WTI at US$76.08, as demand worries and hopes of an end to the Iran war outweighed Houthi attacks on Saudi targets.",
-  "status": "~US$76 WTI, ~US$83 Brent",
+  "why": "Oil jumped about 3% on Wednesday: Brent settled at US$86.18 and WTI at US$78.34, bouncing from four-month lows after reported tanker attacks in the Strait of Hormuz, off Iraq and off Saudi Arabia, and a surprise fall in US crude stocks.",
+  "status": "~US$78 WTI, ~US$86 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Tuesday's fall was broad again: the S&P 500 lost 1.3%, the Dow 1.6% (wiping out its 2026 gain), the small-company Russell 2000 1.3% and the Nasdaq 0.9%. On Monday nearly three-quarters of S&P 500 stocks fell and decliners outnumbered advancers about 2 to 1 on the NYSE. The S&P 500 is down 4.9% so far in December.",
-  "status": "Broad fall; Dow negative for 2026",
-  "state": "Stress"
+  "why": "Wednesday's rebound was led by chips but spread out by the close: the S&P 500 gained 1.2%, the Nasdaq 1.5%, the Russell 2000 0.8% and the Dow 0.4% (still down 0.3% for 2026). Earlier in the day most S&P 500 stocks were falling even as Nvidia rose. The S&P 500 remains down about 3.8% in December.",
+  "status": "Rebound, still down in December",
+  "state": "Watch"
  }
 ]

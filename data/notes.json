@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street bounced on Wednesday: the S&P 500 rose 1.2% to 6,974 and the Nasdaq 1.5%, led by AI chip stocks after China said the US may export more chips, while oil jumped 3% on Gulf tanker attacks and the 10-yr yield rose to about 4.90%. The clock moves to about 3.6 minutes to midnight (from 3.7): Oracle's default protection eased to about 374 bp after its results, though CoreWeave's crept up to about 1,300 bp. Next: Australian jobs figures at 11:30am today (Thursday 17 December), then Micron's results and Commerce Secretary Lutnick's export-control testimony overnight into Friday, Melbourne time."
+  "text": "Wall Street surged on Thursday: the S&P 500 jumped 3.2% to 7,199 and the Nasdaq 4.1% as Nvidia rose about 12% on reports of Anthropic's planned US$17bn chip purchase (disclosure: Claude is made by Anthropic), and the rally spread across every sector. The clock moves back to about 3.8 minutes to midnight (from 3.6) as the fear gauge (VIX) fell to about 20, though oil's second 4% jump pushed the 10-yr yield to about 4.98% and Oracle and CoreWeave default protection remain high. Next: how markets digest Micron's cautious demand comments and Friday's big options expiry, with the US close at 8am Saturday 19 December, Melbourne time."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 17 Dec 2026 Melbourne time (market data to the US close on Wed 16 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 18 Dec 2026 Melbourne time (market data to the US close on Thu 17 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

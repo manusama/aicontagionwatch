@@ -1,44 +1,44 @@
 [
  {
   "signal": "Big-tech capex and cash flow",
-  "why": "No hyperscaler has cut 2027 plans, but in Bank of America's December survey 56% of fund managers expect a major AI spender to cut capex by June, and 42% see AI debt as the likeliest source of a systemic credit event. Oracle's shares jumped about 10% on Tuesday after its results, yet it burned US$24.4bn of free cash in the quarter and is shifting about US$110bn of up-front costs onto customers and suppliers. Builders are turning to structured debt (TeraWulf plans US$5.25bn of secured notes for a Kentucky campus leased to Anthropic, backstopped by Google), while Nscale, Rowan Digital and 18 Texas projects are paused or postponed.",
-  "status": "Fund managers expect a cut",
+  "why": "No hyperscaler has cut 2027 plans, but in Bank of America's December survey 56% of fund managers expect a major AI spender to cut capex by June. Micron beat forecasts on Thursday (revenue US$63.6bn, guiding to US$68bn) yet its CEO said export licensing, data-centre rules and financing, and weak consumer markets have hurt its demand outlook, and its shares fell about 4-5% after hours. AI build-outs lean ever more on borrowed money: Anthropic is reportedly in talks with Blackstone, Apollo and Goldman Sachs on about US$17bn of financing to buy Nvidia chips, Oracle burned US$24.4bn of free cash last quarter, and Nscale, Rowan Digital and 18 Texas projects are paused or postponed. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Fund managers expect a cut; more debt-funded chips",
   "state": "Stress"
  },
  {
   "signal": "Chip stocks",
-  "why": "Chip stocks bounced on Wednesday 16 Dec: the chip index was up about 4% at midday and the rally strengthened into the close, with AMD up about 9% and Nvidia about 3–4% to roughly US$123 in late trade, after China said President Trump told Xi Jinping the US is willing to export more chips. Nvidia is still about half its October peak. Next tests: Micron's results and Commerce Secretary Lutnick's export-control testimony, both Thursday (US time).",
-  "status": "Rebound from 19-month low",
-  "state": "Stress"
+  "why": "Chip stocks surged for a second day on Thursday 17 Dec: the chip index rose about 8.7%, Nvidia about 11.8% to roughly US$138 (its best day since Jensen Huang's return) and AMD about 11.6%, on reports of Anthropic's planned US$17bn Nvidia chip purchase and hopes of more exports to China. Commerce Secretary Lutnick told senators chip smuggling is 'certain'. Micron's results beat forecasts but its shares slipped after hours on a cautious demand outlook. Two big up days do not yet reverse the fall from October's peak.",
+  "status": "Sharp two-day rebound",
+  "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch still put an 82.7% chance on another hike in January on Wednesday. November retail sales were flat (sales excluding petrol stations +0.7%), and the jump in oil and the strong US dollar kept rate-hike bets alive. Goldman Sachs puts US recession odds at 20%.",
-  "status": "~83% odds of a January hike",
+  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch put an 80.4% chance on another hike in January on Thursday, slightly lower than Wednesday's 82.7%. The European Central Bank also raised rates on Thursday, and oil's second 4% jump keeps inflation worries alive.",
+  "status": "~80% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Oracle's default protection was about 374 bp after its results, barely changed from 377.5 bp before them (S&P Global Market Intelligence), below the ~420 bp record reported on 8 Dec but still above the 300 bp bursting threshold; its long bonds yield about 9.4% even after the shares jumped 10%. CoreWeave's protection edged up to about 1,300 bp on 15 Dec (Oninvest), from about 1,103–1,155 bp on 7 Dec, moving back towards the 1,500 bp distress level.",
+  "why": "No new default-protection readings were published after Wednesday. Oracle's protection was about 374 bp after its results (S&P Global Market Intelligence), below the ~420 bp record reported on 8 Dec but still above the 300 bp bursting threshold; its shares rose about 7% on Thursday. CoreWeave's protection was about 1,300 bp on 15 Dec, moving back towards the 1,500 bp distress level.",
   "status": "Oracle above 300 bp; CoreWeave ~1,300 bp",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic shares rose on Tuesday, the first day about 303 million locked-up shares could be sold, and were up about 4% in premarket trade on Wednesday. More unlocks follow on 5 and 19 January, and the stock joins the Nasdaq-100 on 21 Dec. A TeraWulf unit plans US$5.25bn of notes for a data centre leased to Anthropic, backstopped by Google, and Nscale's West Virginia campus for Anthropic remains paused for financing. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Lock-up passes calmly so far",
+  "why": "Anthropic shares rose about 4% on Thursday, a fifth straight gain, after Reuters and Bloomberg reported it is in talks with Blackstone, Apollo and Goldman Sachs on about US$17bn of financing to buy Nvidia chips, part of Nvidia's US$500bn financing platform (likely to be finalised in the new year). More lock-up expiries follow on 5 and 19 January, and the stock joins the Nasdaq-100 on 21 Dec. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Lock-up passes calmly; more debt for chips",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr rose about 5.6 bp to 4.895% on Wednesday as oil jumped and stocks rallied, and the 30-yr was near 5.3%. Yields and stocks rising together is the opposite of the bursting pattern, but near-5% borrowing costs still weigh on debt-funded AI build-outs.",
-  "status": "~4.90%, up",
+  "why": "The 10-yr rose to about 4.98% on Thursday from 4.90% on Wednesday as oil jumped again; the 30-yr was near 5.37%. Yields and stocks rising together is the opposite of the bursting pattern, but borrowing costs near 5% still weigh on debt-funded AI build-outs.",
+  "status": "~4.98%, up",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil jumped about 3% on Wednesday: Brent settled at US$86.18 and WTI at US$78.34, bouncing from four-month lows after reported tanker attacks in the Strait of Hormuz, off Iraq and off Saudi Arabia, and a surprise fall in US crude stocks.",
-  "status": "~US$78 WTI, ~US$86 Brent",
+  "why": "Oil jumped about 4% for a second day on Thursday: Brent settled at US$89.66 and WTI at US$81.51 after at least eight tankers were reportedly hit near the Strait of Hormuz within 24 hours and Iran's Revolutionary Guards declared a new phase in managing the strait.",
+  "status": "~US$81.5 WTI, ~US$89.7 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Wednesday's rebound was led by chips but spread out by the close: the S&P 500 gained 1.2%, the Nasdaq 1.5%, the Russell 2000 0.8% and the Dow 0.4% (still down 0.3% for 2026). Earlier in the day most S&P 500 stocks were falling even as Nvidia rose. The S&P 500 remains down about 3.8% in December.",
-  "status": "Rebound, still down in December",
+  "why": "Thursday's rally was broad: all 11 S&P 500 sectors rose and about 80% of stocks were up at midday. The S&P 500 gained 3.2%, the Nasdaq 4.1%, the Dow 2.2% and the Russell 2000 about 2.3%, though the equal-weight S&P 500 (about +1.5% at midday) lagged the big chip names.",
+  "status": "Broad rally, led by chips",
   "state": "Watch"
  }
 ]

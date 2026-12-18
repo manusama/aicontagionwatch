@@ -6,9 +6,9 @@
   "weight": 0.175,
   "calm": 100,
   "breach": 400,
-  "now": 374,
+  "now": 360,
   "unit": "bp",
-  "now_display": "~374 bp (16 Dec, S&P Global Market Intelligence via Benzinga; 376 bp on 15 Dec per Moneycontrol; ~420 bp record reported 8 Dec; no newer reading)",
+  "now_display": "~360 bp (17 Dec close, Bloomberg data via Moneycontrol and The Inference; ~374 bp on 16 Dec; ~420 bp record reported 8 Dec)",
   "thresholds": "100 → 400 bp"
  },
  {
@@ -18,9 +18,9 @@
   "weight": 0.175,
   "calm": 500,
   "breach": 1500,
-  "now": 1300,
+  "now": 1180,
   "unit": "bp",
-  "now_display": "~1,300 bp (15 Dec, Oninvest; 1,294 bp per Moneycontrol; record intraday print 1,534 bp on 25 Nov; no newer reading)",
+  "now_display": "~1,180 bp (17 Dec close, down 105 bp in a day, Bloomberg data via Moneycontrol and The Inference; ~1,300 bp on 15 Dec; record intraday print 1,534 bp on 25 Nov)",
   "thresholds": "500 → 1,500 bp"
  },
  {
@@ -32,7 +32,7 @@
   "breach": 0,
   "now": 35,
   "unit": "%",
-  "now_display": "+35% (no hyperscaler cut yet; 56% of fund managers expect a major AI spender to cut by June; Micron says data-centre financing and export rules have hurt its demand outlook; Anthropic seeking ~US$17bn of debt for Nvidia chips)",
+  "now_display": "+35% (no hyperscaler cut yet; 56% of fund managers expect a major AI spender to cut by June; Micron fell about 6% on 18 Dec after warning that data-centre financing and export rules have hurt its demand outlook; Anthropic seeking ~US$17bn of debt for Nvidia chips)",
   "thresholds": "+50% → flat or cut"
  },
  {
@@ -44,7 +44,7 @@
   "breach": 5.5,
   "now": 4.98,
   "unit": "%",
-  "now_display": "~4.98% (17 Dec close, AP)",
+  "now_display": "~4.98% (18 Dec close, Yahoo Finance; little changed on the day)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; 80.4% odds of a January hike, CME FedWatch 17 Dec; ECB also hiked)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; about 85% odds of a January hike, CME FedWatch via FinScans 18 Dec; NY Fed's Williams says tighter policy is needed; Bank of Japan also hiked on 18 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 20.3,
+  "now": 17.39,
   "unit": "",
-  "now_display": "~20.3 (late session 17 Dec, Yahoo Finance; 23.77 close on 16 Dec)",
+  "now_display": "~17.4 (18 Dec close, Yahoo Finance; third straight fall, lowest intraday level since 23 Nov)",
   "thresholds": "15 → 30"
  },
  {

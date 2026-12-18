@@ -3,89 +3,89 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,199",
-  "value": 6974.08,
-  "change": "Up 3.2% to 7,198.67 on Thu 17 Dec, its second-best day of 2026 and back within 8% of its record, as AI chip stocks surged for a second day. The rally was broad: all 11 sectors rose, the Dow added 2.2% (more than 1,000 points) to 48,974.59 and the small-company Russell 2000 gained about 2.3%. Reports that Anthropic is arranging about US$17bn of financing to buy Nvidia chips and talk of more US chip exports to China lifted the mood",
+  "display": "~7,301",
+  "value": 7196.6,
+  "change": "Up 1.5% to about 7,301 on Fri 18 Dec, a third straight gain, with all 11 sectors higher and consumer stocks (up more than 2%) leading. The Dow added 1.2% to about 49,575 and the Russell 2000 0.7%. The rally came despite Micron's slide and a quarterly 'triple witching' options expiry covering about US$8.3tn of shares",
   "status": "Watch",
-  "asof": "Close 17 Dec 2026",
-  "source": "Bloomingbit 18 Dec (closing levels); AP via WSVN 17 Dec; Yahoo Finance live 17 Dec"
+  "asof": "Close 18 Dec 2026",
+  "source": "Yahoo Finance live 18 Dec (closing tickers); Reuters via Freedom 96.9 18 Dec"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,420",
-  "value": 23448.5,
-  "change": "Up 4.1% to 24,420.18 on Thu 17 Dec, led by Nvidia, AMD, Arm and Intel; about 4% above its end-2025 level",
+  "display": "~24,888",
+  "value": 24420.18,
+  "change": "Up 1.9% to about 24,888 on Fri 18 Dec; about 5.5% higher for the week. Anthropic shares hit a record ahead of joining the Nasdaq-100 on Monday 21 Dec (disclosure: Claude is made by Anthropic)",
   "status": "Watch",
-  "asof": "Close 17 Dec 2026",
-  "source": "Bloomingbit 18 Dec (close); AP via WSVN 17 Dec"
+  "asof": "Close 18 Dec 2026",
+  "source": "Yahoo Finance live 18 Dec; Reuters via Freedom 96.9 18 Dec; MLQ.ai 18 Dec (weekly change, headline)"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~10,180",
-  "value": 9369.93,
-  "change": "Up about 8.7% on Thu 17 Dec to roughly 10,180 (calculated from Wednesday's 9,369.93 close and the reported 8.65% gain), after about 6% on Wednesday. Still roughly 30% below its 22 June record. Micron beat forecasts after the close (revenue US$63.6bn, guiding to US$68bn) but its shares fell about 4-5% after hours as its CEO said export licensing, data-centre financing and weak consumer markets have hurt its demand outlook",
+  "display": "~10,175",
+  "value": 10179.8,
+  "change": "Roughly flat (about −0.05%) late on Fri 18 Dec at about 10,175 after a 15.2% two-day jump, its biggest since November 2002. Micron fell about 6.2% to US$806 after its results, as its CEO warned that export licensing, stricter data-centre rules and financing, and weak China demand have hurt its outlook. Still roughly 30% below its 22 June record",
   "status": "Watch",
-  "asof": "Close 17 Dec 2026",
-  "source": "ChainCatcher 18 Dec (Gate closing changes); Miyano US Market Report 17 Dec (16 Dec close); StockAnalysis 17 Dec (Micron)"
+  "asof": "18 Dec 2026 (3:35pm New York)",
+  "source": "The Company Chronicle 18 Dec (3:35pm prices); Reuters via Freedom 96.9 18 Dec; Yahoo Finance live 18 Dec (Micron close)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$138",
-  "value": 123.28,
-  "change": "Up about 11.8% on Thu 17 Dec to roughly US$138, its biggest gain since Jensen Huang's return, after reports that Anthropic is in talks with Blackstone, Apollo and Goldman Sachs on about US$17bn of financing to buy Nvidia chips, and comments that more chips may go to China. Commerce Secretary Lutnick told senators chip smuggling is 'certain'. Still well below its October peak",
+  "display": "~US$140",
+  "value": 137.78,
+  "change": "Up about 1.7% to roughly US$140 late on Fri 18 Dec, recovering from early losses a day after its 11.8% jump on reports of Anthropic's planned US$17bn chip purchase (disclosure: Claude is made by Anthropic). Still well below its October peak",
   "status": "Watch",
-  "asof": "Close 17 Dec 2026 (calculated)",
-  "source": "ChainCatcher 18 Dec (closing change); Yahoo Finance live 17 Dec; Reuters via Investing.com 16 Dec (Anthropic financing; disclosure: Claude is made by Anthropic)"
+  "asof": "18 Dec 2026 (3:35pm New York)",
+  "source": "The Company Chronicle 18 Dec; Reuters via Freedom 96.9 18 Dec (closed higher)"
  },
  {
   "id": "amd",
   "group": "Equities",
   "label": "AMD after Nvidia’s CEO exit",
-  "display": "~US$500",
-  "value": 453.0,
-  "change": "Up about 11.6% on Thu 17 Dec to roughly US$500, a second strong day for chip makers. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "display": "~US$505",
+  "value": 500.0,
+  "change": "Up about 1% late on Fri 18 Dec to roughly US$505 (approx.), holding Thursday's 11.6% jump. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Watch",
-  "asof": "Close 17 Dec 2026 (approx.)",
-  "source": "ChainCatcher 18 Dec (closing change); KuCoin 17 Dec (intraday quote)"
+  "asof": "18 Dec 2026 (3:35pm New York, approx.)",
+  "source": "The Company Chronicle 18 Dec (percentage change); ChainCatcher 18 Dec (17 Dec change)"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~20.3",
-  "value": 23.77,
-  "change": "Down about 15% to roughly 20.3 late on Thu 17 Dec, from 23.77 on Wednesday, as stocks surged; back near calmer levels but still above the mid-teens",
+  "display": "~17.4",
+  "value": 20.38,
+  "change": "Down about 15% to 17.39 on Fri 18 Dec, a third straight fall and its lowest intraday level since 23 Nov. Back towards calm territory",
   "status": "Watch",
-  "asof": "17 Dec 2026 (late session)",
-  "source": "Yahoo Finance live 17 Dec (3pm New York ticker); Miyano US Market Report 17 Dec (16 Dec close)"
+  "asof": "Close 18 Dec 2026",
+  "source": "Yahoo Finance live 18 Dec; Reuters via Freedom 96.9 18 Dec"
  },
  {
   "id": "crwv",
   "group": "Credit",
   "label": "CoreWeave 5-yr default protection",
-  "display": "~1,300 bp",
-  "value": 1129,
-  "change": "Edged up to about 1,300 bp on Tue 15 Dec (Oninvest, via Shattered), up from about 1,103–1,155 bp on 7 Dec (Greenwich Research) and approaching the 1,500 bp distress level, though below the 1,534 bp intraday record of 25 Nov. Greenwich estimates four of six CoreWeave-leased campuses are worth less than their debt on paper. CoreWeave's bonds traded at a median spread of 1,111 bp on 10 Dec, and it is being dropped from the Nasdaq-100. No newer dated reading was found (News Minimalist/Moneycontrol put it at 1,294 bp on 15 Dec)",
+  "display": "~1,180 bp",
+  "value": 1300,
+  "change": "Fell about 105 bp in one session to roughly 1,180 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 1,294-1,300 bp earlier in the week, as worries about AI debt eased with the chip rally. Still far above healthy levels but further from the 1,500 bp distress level and the 1,534 bp intraday record of 25 Nov. Greenwich Research estimates four of six CoreWeave-leased campuses are worth less than their debt on paper, and CoreWeave leaves the Nasdaq-100 on 21 Dec",
   "status": "Stress",
-  "asof": "15 Dec 2026 (reported)",
-  "source": "Greenwich Research note 11 Dec via Blockspace Media 14 Dec; FinancialMarkets.com 14 Dec (bond spreads); 24/7 Wall St 12 Dec (Nasdaq-100)"
+  "asof": "17 Dec 2026 (close)",
+  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; Greenwich Research via Blockspace Media 14 Dec; 24/7 Wall St 12 Dec (Nasdaq-100)"
  },
  {
   "id": "orcl",
   "group": "Credit",
   "label": "Oracle 5-yr default protection",
-  "display": "~374 bp",
-  "value": 420,
-  "change": "About 374 bp after its results, barely changed from 377.5 bp before them (S&P Global Market Intelligence via Benzinga, 16 Dec). That is below the record of about 420 bp reported on 8 Dec but still well above this watch's 300 bp bursting level. Its 2046 bonds yield about 9.4%, roughly 4.1 points over 30-yr Treasuries, and the shares rose about 7% on Thursday 17 Dec. Free cash flow was −US$24.4bn for the quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's. No newer dated default-protection reading was published",
+  "display": "~360 bp",
+  "value": 374,
+  "change": "Eased to about 360 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 374 bp on 16 Dec and a record of about 420 bp reported on 8 Dec. Still well above this watch's 300 bp bursting level. Its 2046 bonds yield about 9.4%. Free cash flow was −US$24.4bn last quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's",
   "status": "Stress",
-  "asof": "16 Dec 2026 (S&P Global MI)",
-  "source": "S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release via PR Newswire 14 Dec; News Minimalist/Moneycontrol 16 Dec (376 bp on 15 Dec)"
+  "asof": "17 Dec 2026 (close)",
+  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release via PR Newswire 14 Dec"
  },
  {
   "id": "googl",
@@ -147,11 +147,11 @@
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
   "display": "~4.98%",
-  "value": 4.91,
-  "change": "Rose about 7-8 bp to 4.98% on Thu 17 Dec, from 4.90% late Wednesday, as oil jumped for a second day; the 2-yr was about 4.80% and the 30-yr about 5.37% at midday. Yields and stocks rose together, the opposite of the bursting pattern, but borrowing costs near 5% still weigh on debt-funded AI build-outs",
+  "value": 4.97,
+  "change": "Little changed at about 4.98% on Fri 18 Dec, near its highest in weeks, as the US dollar hovered near a 21-month high and the Fed's Williams argued for tighter policy. Yields and stocks rose together this week, the opposite of the bursting pattern, but borrowing costs near 5% still weigh on debt-funded AI build-outs. No dated 2-yr or 30-yr close was found (about 4.80% and 5.37% at midday on 17 Dec)",
   "status": "Stress",
-  "asof": "Close 17 Dec 2026",
-  "source": "AP via WSVN 17 Dec (close); Benzinga 17 Dec (midday 2-yr and 30-yr)"
+  "asof": "Close 18 Dec 2026",
+  "source": "Yahoo Finance live 18 Dec (10-yr ticker); FinScans 18 Dec (dollar); Benzinga 17 Dec (2-yr and 30-yr)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. CME FedWatch put an 80.4% chance on a January hike on Thu 17 Dec (82.7% on Wednesday). The European Central Bank also raised its deposit rate to 2.75% on Thursday, and weekly US jobless claims fell",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. CME FedWatch put about an 85% chance on a January hike on Fri 18 Dec, and New York Fed President Williams said changing inflation drivers point to tighter policy. The Bank of Japan raised its rate to 1.5% on Friday, after the ECB hiked on Thursday; the Bank of England held",
   "status": "Stress",
-  "asof": "17 Dec 2026",
-  "source": "CME FedWatch via MarketIntelLabs 17 Dec; Yahoo Finance live 17 Dec (ECB); AP 17 Dec"
+  "asof": "18 Dec 2026",
+  "source": "CME FedWatch via FinScans 18 Dec; Reuters via Freedom 96.9 18 Dec (Williams); Yahoo Finance live 18 Dec (central banks)"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$81.5",
-  "value": 78.34,
-  "change": "Up about 4% for a second day on Thu 17 Dec: WTI settled at US$81.51 (+4.05%) and Brent at US$89.66 (+4.04%), about 7% above Tuesday's four-month lows, after at least eight tankers were reportedly hit near the Strait of Hormuz within 24 hours as Iran's Revolutionary Guards declared a 'new phase' in managing the strait",
+  "display": "~US$81.3",
+  "value": 81.51,
+  "change": "Steady on Fri 18 Dec: WTI settled at US$81.25 (−0.3%) and Brent at US$90.01 (+0.4%), leaving both up more than 5% for the week after tanker attacks near the Strait of Hormuz and a surprise fall in US crude stocks",
   "status": "Watch",
-  "asof": "Settle 17 Dec 2026",
-  "source": "The Circuitry 17 Dec (settlements)"
+  "asof": "Settle 18 Dec 2026",
+  "source": "EnergyNow 18 Dec (settlements)"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,730/oz",
-  "value": 3657.29,
-  "change": "Up about 2.5% to roughly US$3,730 in the afternoon of Thu 17 Dec as the US dollar eased back from its highest level since March 2025. Gold rose with stocks, so it is not the 'everything falls together' pattern",
+  "display": "~US$3,668/oz",
+  "value": 3734.6,
+  "change": "Down about 1.8% to roughly US$3,668 on Fri 18 Dec (futures) as the US dollar stayed near a 21-month high and Fed hike bets firmed; heading for a second weekly loss. Gold fell while stocks rose, so it is not the 'everything falls together' pattern",
   "status": "Watch",
-  "asof": "17 Dec 2026 (afternoon, futures)",
-  "source": "Yahoo Finance live 17 Dec (gold futures ticker); Miyano US Market Report 17 Dec (16 Dec level)"
+  "asof": "18 Dec 2026 (futures, close)",
+  "source": "Yahoo Finance live 18 Dec (gold futures ticker); FinScans 18 Dec"
  },
  {
   "id": "copper",

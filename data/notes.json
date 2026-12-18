@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street surged on Thursday: the S&P 500 jumped 3.2% to 7,199 and the Nasdaq 4.1% as Nvidia rose about 12% on reports of Anthropic's planned US$17bn chip purchase (disclosure: Claude is made by Anthropic), and the rally spread across every sector. The clock moves back to about 3.8 minutes to midnight (from 3.6) as the fear gauge (VIX) fell to about 20, though oil's second 4% jump pushed the 10-yr yield to about 4.98% and Oracle and CoreWeave default protection remain high. Next: how markets digest Micron's cautious demand comments and Friday's big options expiry, with the US close at 8am Saturday 19 December, Melbourne time."
+  "text": "Wall Street rose for a third day on Friday: the S&P 500 gained 1.5% to about 7,301 with every sector up, the fear gauge (VIX) fell to about 17, and Oracle and CoreWeave default protection eased, while Anthropic shares hit a record ahead of joining the Nasdaq-100 (disclosure: Claude is made by Anthropic). The clock moves back to about 4.3 minutes to midnight (from 3.8), though Micron's 6% slide on a cautious outlook, about 85% odds of a January Fed hike and a 10-yr yield near 5% keep the pressure on. Next: the RBA's December minutes at 11.30am Tuesday 22 December and the US close at 8am that morning, Melbourne time."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 18 Dec 2026 Melbourne time (market data to the US close on Thu 17 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 19 Dec 2026 Melbourne time (market data to the US close on Fri 18 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

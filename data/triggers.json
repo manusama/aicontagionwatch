@@ -1,20 +1,20 @@
 [
  {
   "signal": "Big-tech capex and cash flow",
-  "why": "No hyperscaler has cut 2027 plans, but in Bank of America's December survey 56% of fund managers expect a major AI spender to cut capex by June. Micron fell about 6% on Friday after its CEO warned that export licensing, stricter data-centre rules and financing, and weak China demand have hurt its outlook, despite record results. AI build-outs lean ever more on borrowed money: Anthropic is reportedly in talks with Blackstone, Apollo and Goldman Sachs on about US$17bn of financing to buy Nvidia chips, Oracle burned US$24.4bn of free cash last quarter, and Nscale, Rowan Digital and 18 Texas projects are paused or postponed. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Fund managers expect a cut; Micron warns",
+  "why": "No hyperscaler has cut 2027 plans, but the warnings are getting louder. RBC said on Monday that AI infrastructure spending is a bubble that pops in 2027, leading to credit losses, and 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June. The Financial Times reported that part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Broadcom has reportedly agreed to backstop much of the funding for OpenAI's custom chips, and Anthropic is in talks on about US$17bn of debt for Nvidia chips. (Disclosure: Claude is made by Anthropic.)",
+  "status": "RBC warns of 2027 bust; Nscale site collapse",
   "state": "Stress"
  },
  {
   "signal": "Chip stocks",
-  "why": "After a 15.2% two-day jump (the biggest since November 2002), the chip index was roughly flat on Friday 18 Dec. Micron fell about 6% on a cautious outlook, while Nvidia (about +1.7%, near US$140) and AMD (about +1%) held their gains. Three good days do not yet reverse the fall from October's peak, and the index is still about 30% below its June record.",
-  "status": "Rebound pauses; Micron slides",
+  "why": "Chips slipped on Monday 21 Dec: the semiconductor ETF was down about 2.5% at midday and chip-equipment makers (KLA, Applied Materials, Lam Research) fell about 5% as Congress passed a chip export-control package 331-0 in the House, which would push allies to restrict more equipment sales to China. Nvidia was roughly flat near US$140. The index closed at 10,194 on Friday and is still about 30% below its June record.",
+  "status": "Equipment makers hit by export bill",
   "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. CME FedWatch put about an 85% chance on another hike in January on Friday, and New York Fed President Williams said changing inflation drivers point to tighter policy. The Bank of Japan hiked on Friday and the ECB on Thursday, so global borrowing costs are still rising.",
-  "status": "~85% odds of a January hike",
+  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. Futures on Monday implied about an 83% chance of another hike on 27 January and about 59% for March. November PCE inflation, the Fed's preferred gauge, is due Wednesday night US time (Thursday 12.30am Melbourne).",
+  "status": "~83% odds of a January hike",
   "state": "Stress"
  },
  {
@@ -25,20 +25,20 @@
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic shares closed at a record US$155.07 on Friday, more than doubling from their 25 Nov low and taking its market value above US$2tn, ahead of joining the Nasdaq-100 on Monday 21 Dec (CoreWeave leaves). It is reportedly arranging about US$17bn of debt from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips. More lock-up expiries follow on 5 and 19 January. OpenAI is still trying to close a scaled-back round. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Anthropic at a record; more debt for chips",
+  "why": "Anthropic fell on its first day in the Nasdaq-100: down as much as 12% before closing about 4.2% lower near US$148.5, ending a six-day run that took its value above US$2tn. Reasons cited include profit-taking after index buying, a 'DeClaude' boycott by some developers over new limits on using Claude for model-training research, and Google's cheaper Gemini Helium model. More lock-up expiries follow on 5 and 19 January. OpenAI unveiled early partner access to an unreleased model and Broadcom reportedly will backstop much of its custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic −4% on index debut",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr was little changed at about 4.98% on Friday, holding Thursday's rise, with the US dollar near a 21-month high. Yields and stocks rising together is the opposite of the bursting pattern, but borrowing costs near 5% still weigh on debt-funded AI build-outs.",
-  "status": "~4.98%, steady",
+  "why": "The 10-yr climbed back above 5% on Monday (about 5.01-5.02%), with the 2-yr near 4.85% and the 30-yr near 5.40%, ahead of Wednesday's PCE report. Yields and stocks rising together is the opposite of the bursting pattern, but 5% borrowing costs weigh on debt-funded AI build-outs.",
+  "status": "Back above 5%",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil steadied on Friday after two 4% jumps: Brent settled at US$90.01 and WTI at US$81.25, both up more than 5% for the week after tanker attacks near the Strait of Hormuz and a surprise fall in US crude stocks.",
-  "status": "~US$81.3 WTI, ~US$90 Brent",
+  "why": "Oil held last week's 5-6% gain on Monday after weekend attacks on Saudi energy facilities and tankers: WTI was about US$81.8 late in the session and Brent about US$90, with expectations of a 2027 supply surplus capping gains.",
+  "status": "~US$81.8 WTI, ~US$90 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Friday's gains were broad again: all 11 S&P 500 sectors rose, led by consumer stocks (up more than 2%). The S&P 500 gained 1.5%, the Nasdaq 1.9% and the Dow 1.2%, but the small-company Russell 2000 (+0.7%) lagged, and chips paused.",
-  "status": "Broad, small caps lag",
+  "why": "The S&P 500 rose 0.7% for a fourth straight day and the Dow 0.5%, but leadership narrowed: communication services led on Alphabet, while consumer staples fell about 2%, chip-equipment makers slid and the small-company Russell 2000 (+0.3%) lagged again.",
+  "status": "Narrower, small caps lag",
   "state": "Watch"
  }
 ]

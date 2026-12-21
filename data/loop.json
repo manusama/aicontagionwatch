@@ -100,5 +100,11 @@
   "type": "Debt financing (in talks)",
   "amount": "~US$17bn",
   "note": "Reported 16 Dec 2026 (Reuters, Bloomberg): financing for Anthropic to buy Nvidia chips under Nvidia's US$500bn financing platform, where Nvidia may backstop up to 25% of deals; likely to be finalised in the new year. Disclosure: Claude is made by Anthropic"
+ },
+ {
+  "flow": "Broadcom (backstop) → OpenAI custom chips",
+  "type": "Funding backstop (reported)",
+  "amount": "Undisclosed",
+  "note": "Reported 21 Dec 2026: Broadcom has agreed to backstop much of the funding for OpenAI's custom AI chips, which Broadcom designs and supplies, so the chipmaker carries part of its own customer's financing risk (Yahoo Finance live, 21 Dec)"
  }
 ]

@@ -32,7 +32,7 @@
   "breach": 0,
   "now": 35,
   "unit": "%",
-  "now_display": "+35% (no hyperscaler cut yet; 56% of fund managers expect a major AI spender to cut by June; Micron fell about 6% on 18 Dec after warning that data-centre financing and export rules have hurt its demand outlook; Anthropic seeking ~US$17bn of debt for Nvidia chips)",
+  "now_display": "+35% (no hyperscaler cut yet; RBC calls AI infrastructure spending a bubble that pops in 2027; Nscale West Virginia site tied to Anthropic partially collapsed after work halted, FT 21 Dec; 56% of fund managers expect a major AI spender to cut by June)",
   "thresholds": "+50% → flat or cut"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 4.98,
+  "now": 5.01,
   "unit": "%",
-  "now_display": "~4.98% (18 Dec close, Yahoo Finance; little changed on the day)",
+  "now_display": "~5.01% (21 Dec afternoon, Yahoo Finance; back above 5% ahead of PCE)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; about 85% odds of a January hike, CME FedWatch via FinScans 18 Dec; NY Fed's Williams says tighter policy is needed; Bank of Japan also hiked on 18 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; futures imply ~83% odds of a 27 Jan hike and ~59% for March, FinancialMarkets.com 21 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 17.39,
+  "now": 17.02,
   "unit": "",
-  "now_display": "~17.4 (18 Dec close, Yahoo Finance; third straight fall, lowest intraday level since 23 Nov)",
+  "now_display": "~17.0 (21 Dec late afternoon, Yahoo Finance; fourth straight fall)",
   "thresholds": "15 → 30"
  },
  {

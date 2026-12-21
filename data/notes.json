@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street rose for a third day on Friday: the S&P 500 gained 1.5% to about 7,301 with every sector up, the fear gauge (VIX) fell to about 17, and Oracle and CoreWeave default protection eased, while Anthropic shares hit a record ahead of joining the Nasdaq-100 (disclosure: Claude is made by Anthropic). The clock moves back to about 4.3 minutes to midnight (from 3.8), though Micron's 6% slide on a cautious outlook, about 85% odds of a January Fed hike and a 10-yr yield near 5% keep the pressure on. Next: the RBA's December minutes at 11.30am Tuesday 22 December and the US close at 8am that morning, Melbourne time."
+  "text": "Wall Street rose for a fourth day on Monday (S&P 500 up 0.7% to 7,349), but under the surface Anthropic fell about 4% on its first day in the Nasdaq-100 (disclosure: Claude is made by Anthropic), chip-equipment makers slid as Congress passed tighter chip export controls, and the 10-yr yield climbed back above 5%. The clock is steady at about 4.3 minutes to midnight, with no new readings for Oracle or CoreWeave default protection. Next: the RBA's December minutes at 11.30am today (Tuesday 22 December), US PCE inflation at 12.30am Thursday, and the next US close at 8am Wednesday, Melbourne time."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 19 Dec 2026 Melbourne time (market data to the US close on Fri 18 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 22 Dec 2026 Melbourne time (market data to the US close on Mon 21 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

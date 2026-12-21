@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,301",
-  "value": 7196.6,
-  "change": "Up 1.5% to about 7,301 on Fri 18 Dec, a third straight gain, with all 11 sectors higher and consumer stocks (up more than 2%) leading. The Dow added 1.2% to about 49,575 and the Russell 2000 0.7%. The rally came despite Micron's slide and a quarterly 'triple witching' options expiry covering about US$8.3tn of shares",
+  "display": "~7,349",
+  "value": 7301.33,
+  "change": "Up 0.7% to 7,349.16 on Mon 21 Dec, a fourth straight gain and its longest winning run since the early-October record, now within about 6% of its high. Communication services led (Alphabet up about 4-5% on its new Gemini Helium model) while consumer staples fell about 2%. The Dow added 0.5% to 49,799.83 and the Russell 2000 0.3%",
   "status": "Watch",
-  "asof": "Close 18 Dec 2026",
-  "source": "Yahoo Finance live 18 Dec (closing tickers); Reuters via Freedom 96.9 18 Dec"
+  "asof": "Close 21 Dec 2026",
+  "source": "AP via Yahoo Finance 21 Dec (closes); Unusual Whales 21 Dec (sectors); Motley Fool 21 Dec (Alphabet)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,888",
-  "value": 24420.18,
-  "change": "Up 1.9% to about 24,888 on Fri 18 Dec; about 5.5% higher for the week. Anthropic shares hit a record ahead of joining the Nasdaq-100 on Monday 21 Dec (disclosure: Claude is made by Anthropic)",
+  "display": "~25,017",
+  "value": 24888.18,
+  "change": "Up 0.5% to 25,017.28 on Mon 21 Dec, but the Nasdaq-100 was roughly flat as Anthropic fell on its first day in the index: down as much as 12% before closing about 4.2% lower near US$148.5, ending a six-day run. Reasons cited include profit-taking after index buying, a 'DeClaude' developer boycott over new limits on using Claude for model training, and Google's cheaper Gemini Helium (disclosure: Claude is made by Anthropic)",
   "status": "Watch",
-  "asof": "Close 18 Dec 2026",
-  "source": "Yahoo Finance live 18 Dec; Reuters via Freedom 96.9 18 Dec; MLQ.ai 18 Dec (weekly change, headline)"
+  "asof": "Close 21 Dec 2026",
+  "source": "AP via Yahoo Finance 21 Dec; MLQ.ai 21 Dec (Anthropic close); Investing.com 21 Dec (boycott, intraday low); Yahoo Finance 21 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~10,175",
-  "value": 10179.8,
-  "change": "Roughly flat (about −0.05%) late on Fri 18 Dec at about 10,175 after a 15.2% two-day jump, its biggest since November 2002. Micron fell about 6.2% to US$806 after its results, as its CEO warned that export licensing, stricter data-centre rules and financing, and weak China demand have hurt its outlook. Still roughly 30% below its 22 June record",
+  "display": "~9,940 (approx.)",
+  "value": 10194.41,
+  "change": "Fell about 2.5% by midday on Mon 21 Dec (semiconductor ETF as a guide; no index close found) after Friday's close of 10,194.41. Chip-equipment makers led S&P 500 decliners (KLA, Applied Materials and Lam Research down about 5%) as the House passed the Senate's chip export-control package 331-0, which would push allies to restrict more chipmaking equipment sales to China and require chip tracking",
   "status": "Watch",
-  "asof": "18 Dec 2026 (3:35pm New York)",
-  "source": "The Company Chronicle 18 Dec (3:35pm prices); Reuters via Freedom 96.9 18 Dec; Yahoo Finance live 18 Dec (Micron close)"
+  "asof": "21 Dec 2026 (midday, approx.)",
+  "source": "Benzinga 21 Dec (midday ETF move); IG 21 Dec (Friday close, bill contents); Yahoo Finance 21 Dec (equipment stocks); Washington Sun 21 Dec (House vote)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
   "display": "~US$140",
-  "value": 137.78,
-  "change": "Up about 1.7% to roughly US$140 late on Fri 18 Dec, recovering from early losses a day after its 11.8% jump on reports of Anthropic's planned US$17bn chip purchase (disclosure: Claude is made by Anthropic). Still well below its October peak",
+  "value": 141.22,
+  "change": "Roughly flat to slightly lower late on Mon 21 Dec (about −0.6% in the late afternoon, near US$140) after rising about 2% before the open; Friday's close was US$141.22. Congress passed tighter chip export controls after lawmakers questioned CEO Jensen Huang about chips allegedly diverted to China via Singapore",
   "status": "Watch",
-  "asof": "18 Dec 2026 (3:35pm New York)",
-  "source": "The Company Chronicle 18 Dec; Reuters via Freedom 96.9 18 Dec (closed higher)"
+  "asof": "21 Dec 2026 (late afternoon, approx.)",
+  "source": "Yahoo Finance live 21 Dec (late ticker); IG 21 Dec (Friday close); Yahoo Finance 21 Dec (Megaspeed questions); Washington Sun 21 Dec"
  },
  {
   "id": "amd",
@@ -58,12 +58,12 @@
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~17.4",
-  "value": 20.38,
-  "change": "Down about 15% to 17.39 on Fri 18 Dec, a third straight fall and its lowest intraday level since 23 Nov. Back towards calm territory",
+  "display": "~17.0",
+  "value": 17.39,
+  "change": "Edged down about 2% to roughly 17.0 late on Mon 21 Dec, a fourth straight fall and near calm territory",
   "status": "Watch",
-  "asof": "Close 18 Dec 2026",
-  "source": "Yahoo Finance live 18 Dec; Reuters via Freedom 96.9 18 Dec"
+  "asof": "21 Dec 2026 (late afternoon)",
+  "source": "Yahoo Finance live 21 Dec (VIX ticker)"
  },
  {
   "id": "crwv",
@@ -137,21 +137,21 @@
   "label": "Big-tech capex outlook",
   "display": "Rising, cash-flow negative",
   "value": 0,
-  "change": "No hyperscaler has cut 2027 plans, but investors increasingly expect one to: in Bank of America's December fund-manager survey, 56% expect a major AI spender to cut capex by June and 42% name AI debt as the likeliest source of a systemic credit event. Oracle reaffirmed US$90–95bn of capex and its shares jumped 10% on Tuesday, but it burned US$24.4bn of free cash in the quarter. Builders are leaning on structured debt: a TeraWulf unit plans US$5.25bn of secured notes for a Kentucky campus leased to Anthropic, backstopped by Google. Nscale and Rowan Digital have paused projects and Texas's grid operator has postponed 18 AI data-centre projects",
+  "change": "No hyperscaler has cut 2027 plans, but warnings are growing: RBC said on Monday that AI infrastructure spending is a bubble that pops in 2027, leading to credit losses, and 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June. The Financial Times reported part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Broadcom has reportedly agreed to backstop much of the funding for OpenAI's custom chips. Oracle burned US$24.4bn of free cash last quarter (disclosure: Claude is made by Anthropic)",
   "status": "Stress",
-  "asof": "Nov–15 Dec 2026",
-  "source": "BofA fund-manager survey via Yahoo Finance live 15 Dec; Oracle release via PR Newswire 14 Dec; 456x Research 14 Dec (TeraWulf); TechCrunch 10 Dec; Yahoo Finance live 10–11 Dec (incl. Bloomberg on Texas)"
+  "asof": "Nov–21 Dec 2026",
+  "source": "Yahoo Finance live 21 Dec (RBC, Broadcom); FT via GuruFocus 21 Dec (Nscale); BofA survey via Yahoo Finance 15 Dec; Oracle release 14 Dec"
  },
  {
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~4.98%",
-  "value": 4.97,
-  "change": "Little changed at about 4.98% on Fri 18 Dec, near its highest in weeks, as the US dollar hovered near a 21-month high and the Fed's Williams argued for tighter policy. Yields and stocks rose together this week, the opposite of the bursting pattern, but borrowing costs near 5% still weigh on debt-funded AI build-outs. No dated 2-yr or 30-yr close was found (about 4.80% and 5.37% at midday on 17 Dec)",
+  "display": "~5.01%",
+  "value": 4.98,
+  "change": "Back above 5% on Mon 21 Dec (about 5.01-5.02%, up 3-4 bp) ahead of Wednesday's PCE inflation report; the 2-yr was about 4.85% and the 30-yr about 5.40%. Yields and stocks are rising together, the opposite of the bursting pattern, but 5% borrowing costs weigh on debt-funded AI build-outs",
   "status": "Stress",
-  "asof": "Close 18 Dec 2026",
-  "source": "Yahoo Finance live 18 Dec (10-yr ticker); FinScans 18 Dec (dollar); Benzinga 17 Dec (2-yr and 30-yr)"
+  "asof": "21 Dec 2026 (afternoon)",
+  "source": "Yahoo Finance live 21 Dec; FinancialMarkets.com 21 Dec (2-yr, 30-yr, PCE); Benzinga 21 Dec"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. CME FedWatch put about an 85% chance on a January hike on Fri 18 Dec, and New York Fed President Williams said changing inflation drivers point to tighter policy. The Bank of Japan raised its rate to 1.5% on Friday, after the ECB hiked on Thursday; the Bank of England held",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. Futures on Mon 21 Dec implied about an 83% chance of a hike on 27 January and about 59% for another in March. November PCE inflation is due Wednesday (core expected +0.2% m/m, 3.3% a year)",
   "status": "Stress",
-  "asof": "18 Dec 2026",
-  "source": "CME FedWatch via FinScans 18 Dec; Reuters via Freedom 96.9 18 Dec (Williams); Yahoo Finance live 18 Dec (central banks)"
+  "asof": "21 Dec 2026",
+  "source": "FinancialMarkets.com 21 Dec (futures pricing, PCE); Yahoo Finance live 18 Dec (central banks)"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$81.3",
-  "value": 81.51,
-  "change": "Steady on Fri 18 Dec: WTI settled at US$81.25 (−0.3%) and Brent at US$90.01 (+0.4%), leaving both up more than 5% for the week after tanker attacks near the Strait of Hormuz and a surprise fall in US crude stocks",
+  "display": "~US$81.8",
+  "value": 81.25,
+  "change": "WTI was about US$81.8 late on Mon 21 Dec (up roughly 1%, February contract) and Brent about US$90 (no settlement found), holding last week's 5-6% gain after weekend attacks on Saudi energy facilities and tankers, offset by expectations of a 2027 supply surplus",
   "status": "Watch",
-  "asof": "Settle 18 Dec 2026",
-  "source": "EnergyNow 18 Dec (settlements)"
+  "asof": "21 Dec 2026 (late afternoon, approx.)",
+  "source": "Yahoo Finance live 21 Dec (crude ticker); EnergyNow 21 Dec; Benzinga 21 Dec (Brent midday)"
  },
  {
   "id": "cpi",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,668/oz",
-  "value": 3734.6,
-  "change": "Down about 1.8% to roughly US$3,668 on Fri 18 Dec (futures) as the US dollar stayed near a 21-month high and Fed hike bets firmed; heading for a second weekly loss. Gold fell while stocks rose, so it is not the 'everything falls together' pattern",
+  "display": "~US$3,633/oz",
+  "value": 3668.0,
+  "change": "Down about 1.2% to roughly US$3,633 (futures) late on Mon 21 Dec, near a three-week low, as the 10-yr yield topped 5% and rate-hike bets held; more than 15% lower this year. Gold falling while stocks rise is not the 'everything falls together' pattern",
   "status": "Watch",
-  "asof": "18 Dec 2026 (futures, close)",
-  "source": "Yahoo Finance live 18 Dec (gold futures ticker); FinScans 18 Dec"
+  "asof": "21 Dec 2026 (futures, late afternoon)",
+  "source": "Yahoo Finance live 21 Dec (gold futures ticker); FinancialMarkets.com 21 Dec; CNBC 21 Dec (headline)"
  },
  {
   "id": "copper",

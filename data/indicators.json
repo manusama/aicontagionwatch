@@ -3,67 +3,67 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,349",
-  "value": 7301.33,
-  "change": "Up 0.7% to 7,349.16 on Mon 21 Dec, a fourth straight gain and its longest winning run since the early-October record, now within about 6% of its high. Communication services led (Alphabet up about 4-5% on its new Gemini Helium model) while consumer staples fell about 2%. The Dow added 0.5% to 49,799.83 and the Russell 2000 0.3%",
+  "display": "~7,318",
+  "value": 7349.16,
+  "change": "Down 0.4% to 7,318.07 on Tue 22 Dec, ending a four-day winning run as chip stocks slid after Congress sent a chip export-control bill to President Trump. Losses were mild outside tech: the Dow was flat (−0.04% to 49,781.23), the equal-weight S&P 500 was down only about 0.3% at midday and more than half of S&P 500 stocks rose, while energy gained with oil. December consumer confidence fell 10.2 points to 92.2, well below forecasts",
   "status": "Watch",
-  "asof": "Close 21 Dec 2026",
-  "source": "AP via Yahoo Finance 21 Dec (closes); Unusual Whales 21 Dec (sectors); Motley Fool 21 Dec (Alphabet)"
+  "asof": "Close 22 Dec 2026",
+  "source": "BigGo Finance and MLQ.ai 22 Dec (closes); TheStreet Pro live blog 22 Dec (midday breadth); FinancialMarkets.com 22 Dec (consumer confidence)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~25,017",
-  "value": 24888.18,
-  "change": "Up 0.5% to 25,017.28 on Mon 21 Dec, but the Nasdaq-100 was roughly flat as Anthropic fell on its first day in the index: down as much as 12% before closing about 4.2% lower near US$148.5, ending a six-day run. Reasons cited include profit-taking after index buying, a 'DeClaude' developer boycott over new limits on using Claude for model training, and Google's cheaper Gemini Helium (disclosure: Claude is made by Anthropic)",
+  "display": "~24,746",
+  "value": 25017.28,
+  "change": "Down 1.1% to 24,745.98 on Tue 22 Dec; the Nasdaq-100 fell 1.3% to 27,528.26. Anthropic fell about 7% on its second day in the index, after Monday's 4% drop from a record US$155.07 (disclosure: Claude is made by Anthropic). On the Nasdaq about 63% of stocks fell at midday",
   "status": "Watch",
-  "asof": "Close 21 Dec 2026",
-  "source": "AP via Yahoo Finance 21 Dec; MLQ.ai 21 Dec (Anthropic close); Investing.com 21 Dec (boycott, intraday low); Yahoo Finance 21 Dec"
+  "asof": "Close 22 Dec 2026",
+  "source": "BigGo Finance 22 Dec (closes); MLQ.ai 22 Dec (Anthropic headline); TheStreet Pro live blog 22 Dec (breadth); FinancialContent (Anthropic history)"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,940 (approx.)",
-  "value": 10194.41,
-  "change": "Fell about 2.5% by midday on Mon 21 Dec (semiconductor ETF as a guide; no index close found) after Friday's close of 10,194.41. Chip-equipment makers led S&P 500 decliners (KLA, Applied Materials and Lam Research down about 5%) as the House passed the Senate's chip export-control package 331-0, which would push allies to restrict more chipmaking equipment sales to China and require chip tracking",
+  "display": "~9,663",
+  "value": 10125.62,
+  "change": "Fell 4.6% to 9,662.63 on Tue 22 Dec (from 10,125.62), its lowest close in this watch's December run, after the House passed the chip export-control bill 331-0 and sent it to President Trump. The bill would require chip tracking and push allies to restrict chipmaking-equipment sales to China. Lam Research fell 5.8%, Cadence about 12% and Coherent about 14%; Asian chip stocks also fell about 3%",
   "status": "Watch",
-  "asof": "21 Dec 2026 (midday, approx.)",
-  "source": "Benzinga 21 Dec (midday ETF move); IG 21 Dec (Friday close, bill contents); Yahoo Finance 21 Dec (equipment stocks); Washington Sun 21 Dec (House vote)"
+  "asof": "Close 22 Dec 2026",
+  "source": "MLQ.ai 22 Dec (SOX, Lam closes); TheStreet Pro and StockTitan live blogs 22 Dec; Admiral Markets 22 Dec (Asia)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$140",
-  "value": 141.22,
-  "change": "Roughly flat to slightly lower late on Mon 21 Dec (about −0.6% in the late afternoon, near US$140) after rising about 2% before the open; Friday's close was US$141.22. Congress passed tighter chip export controls after lawmakers questioned CEO Jensen Huang about chips allegedly diverted to China via Singapore",
+  "display": "~US$134.9",
+  "value": 141.44,
+  "change": "Fell 4.6% to US$134.93 on Tue 22 Dec after the chip export bill passed and S&P Global cut Nvidia's credit rating one notch to AA− from AA (outlook negative), citing material weaknesses in internal controls, management-oversight deficiencies and ongoing investigations, 27 days after putting it on watch",
   "status": "Watch",
-  "asof": "21 Dec 2026 (late afternoon, approx.)",
-  "source": "Yahoo Finance live 21 Dec (late ticker); IG 21 Dec (Friday close); Yahoo Finance 21 Dec (Megaspeed questions); Washington Sun 21 Dec"
+  "asof": "Close 22 Dec 2026",
+  "source": "MLQ.ai and BigGo Finance 22 Dec (close, rating); StockTitan 22 Dec (rating time)"
  },
  {
   "id": "amd",
   "group": "Equities",
   "label": "AMD after Nvidia’s CEO exit",
-  "display": "~US$505",
-  "value": 500.0,
-  "change": "Up about 1% late on Fri 18 Dec to roughly US$505 (approx.), holding Thursday's 11.6% jump. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "display": "~US$475.6",
+  "value": 504.94,
+  "change": "Fell 5.8% to US$475.64 on Tue 22 Dec (down as much as about 8% early) with the chip sell-off. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Watch",
-  "asof": "18 Dec 2026 (3:35pm New York, approx.)",
-  "source": "The Company Chronicle 18 Dec (percentage change); ChainCatcher 18 Dec (17 Dec change)"
+  "asof": "Close 22 Dec 2026",
+  "source": "MLQ.ai 22 Dec (close and intraday)"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~17.0",
-  "value": 17.39,
-  "change": "Edged down about 2% to roughly 17.0 late on Mon 21 Dec, a fourth straight fall and near calm territory",
+  "display": "~17.7",
+  "value": 17.0,
+  "change": "Rose about 4% to roughly 17.7 during Tue 22 Dec as chips fell, ending four straight declines; still near calm territory (no close found)",
   "status": "Watch",
-  "asof": "21 Dec 2026 (late afternoon)",
-  "source": "Yahoo Finance live 21 Dec (VIX ticker)"
+  "asof": "22 Dec 2026 (intraday)",
+  "source": "Around Prague market report 22 Dec (intraday VIX)"
  },
  {
   "id": "crwv",
@@ -71,10 +71,10 @@
   "label": "CoreWeave 5-yr default protection",
   "display": "~1,180 bp",
   "value": 1300,
-  "change": "Fell about 105 bp in one session to roughly 1,180 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 1,294-1,300 bp earlier in the week, as worries about AI debt eased with the chip rally. Still far above healthy levels but further from the 1,500 bp distress level and the 1,534 bp intraday record of 25 Nov. Greenwich Research estimates four of six CoreWeave-leased campuses are worth less than their debt on paper, and CoreWeave leaves the Nasdaq-100 on 21 Dec",
+  "change": "Fell about 105 bp in one session to roughly 1,180 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 1,294-1,300 bp earlier in the week, as worries about AI debt eased with the chip rally. Still far above healthy levels but further from the 1,500 bp distress level and the 1,534 bp intraday record of 25 Nov. Greenwich Research estimates four of six CoreWeave-leased campuses are worth less than their debt on paper, and CoreWeave leaves the Nasdaq-100 on 21 Dec. Its shares fell 4.7% to US$52.27 on 22 Dec with the chip sell-off; no newer default-protection reading found",
   "status": "Stress",
   "asof": "17 Dec 2026 (close)",
-  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; Greenwich Research via Blockspace Media 14 Dec; 24/7 Wall St 12 Dec (Nasdaq-100)"
+  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; Greenwich Research via Blockspace Media 14 Dec; 24/7 Wall St 12 Dec (Nasdaq-100); BigGo Finance 22 Dec (shares)"
  },
  {
   "id": "orcl",
@@ -147,11 +147,11 @@
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
   "display": "~5.01%",
-  "value": 4.98,
-  "change": "Back above 5% on Mon 21 Dec (about 5.01-5.02%, up 3-4 bp) ahead of Wednesday's PCE inflation report; the 2-yr was about 4.85% and the 30-yr about 5.40%. Yields and stocks are rising together, the opposite of the bursting pattern, but 5% borrowing costs weigh on debt-funded AI build-outs",
+  "value": 5.01,
+  "change": "Steady at about 5.01% on Tue 22 Dec (about 5.03% early), barely moving even as consumer confidence slumped, ahead of Wednesday's PCE inflation report. Yields holding while chips fell is not the bursting pattern (in a bust, yields fall sharply as money runs to safety)",
   "status": "Stress",
-  "asof": "21 Dec 2026 (afternoon)",
-  "source": "Yahoo Finance live 21 Dec; FinancialMarkets.com 21 Dec (2-yr, 30-yr, PCE); Benzinga 21 Dec"
+  "asof": "22 Dec 2026 (afternoon)",
+  "source": "FinancialMarkets.com 22 Dec; TheStreet Pro live blog 22 Dec"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. Futures on Mon 21 Dec implied about an 83% chance of a hike on 27 January and about 59% for another in March. November PCE inflation is due Wednesday (core expected +0.2% m/m, 3.3% a year)",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. Futures on Tue 22 Dec implied about an 84% chance of a hike on 27 January. November PCE inflation is due Wednesday 8.30am New York (core expected about 3.3% a year)",
   "status": "Stress",
-  "asof": "21 Dec 2026",
-  "source": "FinancialMarkets.com 21 Dec (futures pricing, PCE); Yahoo Finance live 18 Dec (central banks)"
+  "asof": "22 Dec 2026",
+  "source": "FinancialMarkets.com 22 Dec (futures pricing, PCE)"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$81.8",
-  "value": 81.25,
-  "change": "WTI was about US$81.8 late on Mon 21 Dec (up roughly 1%, February contract) and Brent about US$90 (no settlement found), holding last week's 5-6% gain after weekend attacks on Saudi energy facilities and tankers, offset by expectations of a 2027 supply surplus",
+  "display": "~US$84.3",
+  "value": 81.8,
+  "change": "WTI February futures settled up 3.3% at US$84.34 on Tue 22 Dec and Brent rose about 3.3% to roughly US$93.6, as tanker attacks spread from the Strait of Hormuz to Iraq's Basra port and Houthi strikes on Saudi Arabia continued. Rising Saudi exports and a forecast 2027 surplus limit the gains",
   "status": "Watch",
-  "asof": "21 Dec 2026 (late afternoon, approx.)",
-  "source": "Yahoo Finance live 21 Dec (crude ticker); EnergyNow 21 Dec; Benzinga 21 Dec (Brent midday)"
+  "asof": "22 Dec 2026 (WTI settle)",
+  "source": "StockTitan 22 Dec (WTI settle); The National 22 Dec (Brent, reasons)"
  },
  {
   "id": "cpi",
@@ -190,22 +190,22 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,633/oz",
-  "value": 3668.0,
-  "change": "Down about 1.2% to roughly US$3,633 (futures) late on Mon 21 Dec, near a three-week low, as the 10-yr yield topped 5% and rate-hike bets held; more than 15% lower this year. Gold falling while stocks rise is not the 'everything falls together' pattern",
+  "display": "~US$3,607/oz",
+  "value": 3633.0,
+  "change": "Slid to about US$3,607, under 1% lower and near a three-week low, as the 10-yr yield held above 5% ahead of PCE data. Gold falling while stocks only dip is not the 'everything falls together' pattern",
   "status": "Watch",
-  "asof": "21 Dec 2026 (futures, late afternoon)",
-  "source": "Yahoo Finance live 21 Dec (gold futures ticker); FinancialMarkets.com 21 Dec; CNBC 21 Dec (headline)"
+  "asof": "22 Dec 2026",
+  "source": "USAGold daily report 22 Dec (headline); TheStreet Pro live blog 22 Dec (midday US$3,613)"
  },
  {
   "id": "copper",
   "group": "Havens",
   "label": "Copper",
-  "display": "~US$5.48/lb",
-  "value": 5.42,
-  "change": "Up about 3.5% to roughly US$5.48/lb at midday on Thu 17 Dec, recovering from the 11 Dec low near US$5.42 as the dollar softened and risk appetite returned",
+  "display": "~US$5.46/lb",
+  "value": 5.48,
+  "change": "About US$5.46/lb at midday on Tue 22 Dec, down 0.5%, holding most of last week's rebound from the 11 Dec low near US$5.42",
   "status": "Watch",
-  "asof": "17 Dec 2026 (midday)",
-  "source": "TheStreet Pro live blog 17 Dec"
+  "asof": "22 Dec 2026 (midday)",
+  "source": "TheStreet Pro live blog 22 Dec"
  }
 ]

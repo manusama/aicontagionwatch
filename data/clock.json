@@ -44,7 +44,7 @@
   "breach": 5.5,
   "now": 5.01,
   "unit": "%",
-  "now_display": "~5.01% (21 Dec afternoon, Yahoo Finance; back above 5% ahead of PCE)",
+  "now_display": "~5.01% (22 Dec afternoon, FinancialMarkets.com; steady above 5% ahead of PCE)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; futures imply ~83% odds of a 27 Jan hike and ~59% for March, FinancialMarkets.com 21 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; futures imply ~84% odds of a 27 Jan hike, FinancialMarkets.com 22 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 17.02,
+  "now": 17.7,
   "unit": "",
-  "now_display": "~17.0 (21 Dec late afternoon, Yahoo Finance; fourth straight fall)",
+  "now_display": "~17.7 (22 Dec intraday, up about 4% as chips fell; no close found)",
   "thresholds": "15 → 30"
  },
  {

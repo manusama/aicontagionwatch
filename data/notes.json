@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street rose for a fourth day on Monday (S&P 500 up 0.7% to 7,349), but under the surface Anthropic fell about 4% on its first day in the Nasdaq-100 (disclosure: Claude is made by Anthropic), chip-equipment makers slid as Congress passed tighter chip export controls, and the 10-yr yield climbed back above 5%. The clock is steady at about 4.3 minutes to midnight, with no new readings for Oracle or CoreWeave default protection. Next: the RBA's December minutes at 11.30am today (Tuesday 22 December), US PCE inflation at 12.30am Thursday, and the next US close at 8am Wednesday, Melbourne time."
+  "text": "Wall Street's four-day rally ended on Tuesday: chip stocks fell about 4.6% after Congress sent a chip export-control bill to President Trump, and S&P cut Nvidia's credit rating to AA−, but the broader market held up (S&P 500 down 0.4%, Dow flat) and the 10-yr yield stayed near 5.0%. The clock is steady at about 4.3 minutes to midnight, with oil jumping 3% on new tanker attacks and Anthropic down about 7% (disclosure: Claude is made by Anthropic). Next: US PCE inflation at 12.30am Thursday 24 December and the next US close at 8am Thursday, Melbourne time."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 22 Dec 2026 Melbourne time (market data to the US close on Mon 21 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 23 Dec 2026 Melbourne time (market data to the US close on Tue 22 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

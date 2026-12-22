@@ -7,38 +7,38 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips slipped on Monday 21 Dec: the semiconductor ETF was down about 2.5% at midday and chip-equipment makers (KLA, Applied Materials, Lam Research) fell about 5% as Congress passed a chip export-control package 331-0 in the House, which would push allies to restrict more equipment sales to China. Nvidia was roughly flat near US$140. The index closed at 10,194 on Friday and is still about 30% below its June record.",
-  "status": "Equipment makers hit by export bill",
-  "state": "Watch"
+  "why": "Chips fell hard on Tuesday 22 Dec: the SOX index dropped 4.6% to 9,663, Nvidia 4.6% to US$134.93 and AMD 5.8%, after Congress sent a chip export-control bill to President Trump (chip tracking, tighter equipment sales to China). S&P Global also cut Nvidia's credit rating to AA− (outlook negative) over internal-control weaknesses and governance. The index is now about a third below its June record.",
+  "status": "SOX −4.6%; Nvidia rating cut to AA−",
+  "state": "Stress"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. Futures on Monday implied about an 83% chance of another hike on 27 January and about 59% for March. November PCE inflation, the Fed's preferred gauge, is due Wednesday night US time (Thursday 12.30am Melbourne).",
-  "status": "~83% odds of a January hike",
+  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. Futures on Tuesday implied about an 84% chance of another hike on 27 January. November PCE inflation, the Fed's preferred gauge, is due Wednesday 8.30am New York time (Thursday 12.30am Melbourne).",
+  "status": "~84% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "Default protection eased with the chip rally. Oracle's was about 360 bp at Thursday's close (Bloomberg data via Moneycontrol), down from about 374 bp and a ~420 bp record on 8 Dec, but still above the 300 bp bursting threshold. CoreWeave's fell about 105 bp in a day to roughly 1,180 bp, further from the 1,500 bp distress level.",
+  "why": "No newer default-protection readings since Thursday 17 Dec. Oracle's was about 360 bp then (Bloomberg data via Moneycontrol), down from a ~420 bp record on 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,180 bp, below the 1,500 bp distress level. CoreWeave shares fell 4.7% on Tuesday with the chip sell-off.",
   "status": "Oracle ~360 bp; CoreWeave ~1,180 bp, both easing",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic fell on its first day in the Nasdaq-100: down as much as 12% before closing about 4.2% lower near US$148.5, ending a six-day run that took its value above US$2tn. Reasons cited include profit-taking after index buying, a 'DeClaude' boycott by some developers over new limits on using Claude for model-training research, and Google's cheaper Gemini Helium model. More lock-up expiries follow on 5 and 19 January. OpenAI unveiled early partner access to an unreleased model and Broadcom reportedly will backstop much of its custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Anthropic −4% on index debut",
+  "why": "Anthropic fell about 7% on Tuesday, its second day in the Nasdaq-100, after Monday's 4% drop from a record US$155.07, as chip and AI stocks sold off. Monday's reasons included profit-taking after index buying, a 'DeClaude' developer boycott over new limits on using Claude for model-training research, and Google's cheaper Gemini Helium. More lock-up expiries follow on 5 and 19 January. Broadcom reportedly will backstop much of OpenAI's custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic −7% on day two in index",
   "state": "Stress"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr climbed back above 5% on Monday (about 5.01-5.02%), with the 2-yr near 4.85% and the 30-yr near 5.40%, ahead of Wednesday's PCE report. Yields and stocks rising together is the opposite of the bursting pattern, but 5% borrowing costs weigh on debt-funded AI build-outs.",
-  "status": "Back above 5%",
+  "why": "The 10-yr held at about 5.01% on Tuesday even as chips fell and consumer confidence slumped, ahead of Wednesday's PCE report. A bursting pattern would show yields falling sharply as stocks fall; instead they are stuck high, which keeps pressure on debt-funded AI build-outs.",
+  "status": "Steady above 5%",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil held last week's 5-6% gain on Monday after weekend attacks on Saudi energy facilities and tankers: WTI was about US$81.8 late in the session and Brent about US$90, with expectations of a 2027 supply surplus capping gains.",
-  "status": "~US$81.8 WTI, ~US$90 Brent",
+  "why": "Oil jumped about 3% on Tuesday as tanker attacks spread from the Strait of Hormuz to Iraq's Basra port and Houthi strikes on Saudi Arabia continued: WTI settled at US$84.34 and Brent was about US$93.6. Rising Saudi exports and a forecast 2027 surplus cap gains.",
+  "status": "~US$84.3 WTI, ~US$93.6 Brent",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "The S&P 500 rose 0.7% for a fourth straight day and the Dow 0.5%, but leadership narrowed: communication services led on Alphabet, while consumer staples fell about 2%, chip-equipment makers slid and the small-company Russell 2000 (+0.3%) lagged again.",
-  "status": "Narrower, small caps lag",
+  "why": "Tuesday's fall was concentrated in tech: the S&P 500 fell 0.4% and the Nasdaq 1.1%, but the Dow was flat, the equal-weight S&P 500 was down only about 0.3% at midday and more than half of S&P 500 stocks rose. The Russell 2000 was down about 0.7% at midday. Tech falling while the broad market holds is not yet the bursting pattern.",
+  "status": "Tech-led dip; broad market holding",
   "state": "Watch"
  }
 ]

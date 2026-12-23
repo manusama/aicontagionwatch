@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Wall Street's four-day rally ended on Tuesday: chip stocks fell about 4.6% after Congress sent a chip export-control bill to President Trump, and S&P cut Nvidia's credit rating to AA−, but the broader market held up (S&P 500 down 0.4%, Dow flat) and the 10-yr yield stayed near 5.0%. The clock is steady at about 4.3 minutes to midnight, with oil jumping 3% on new tanker attacks and Anthropic down about 7% (disclosure: Claude is made by Anthropic). Next: US PCE inflation at 12.30am Thursday 24 December and the next US close at 8am Thursday, Melbourne time."
+  "text": "Stocks bounced on Wednesday: chip and AI shares recovered part of Tuesday's slide (Nvidia up 4.4%, Anthropic up about 11%; disclosure: Claude is made by Anthropic), the S&P 500 rose 0.8% with broad gains, the VIX fell to 15.7 and the US and China extended their trade truce. But November core PCE inflation came in hot at 3.4%, keeping the 10-yr yield near 5.03% and January hike odds near 85%, so the clock edges back only slightly, to about 4.4 minutes to midnight. Next: a US half-day session closing at 5am Friday 25 December Melbourne time, with markets shut for Christmas Day; Australian November CPI is out on 7 January."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 23 Dec 2026 Melbourne time (market data to the US close on Tue 22 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 24 Dec 2026 Melbourne time (market data to the US close on Wed 23 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

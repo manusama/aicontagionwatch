@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,318",
-  "value": 7349.16,
-  "change": "Down 0.4% to 7,318.07 on Tue 22 Dec, ending a four-day winning run as chip stocks slid after Congress sent a chip export-control bill to President Trump. Losses were mild outside tech: the Dow was flat (−0.04% to 49,781.23), the equal-weight S&P 500 was down only about 0.3% at midday and more than half of S&P 500 stocks rose, while energy gained with oil. December consumer confidence fell 10.2 points to 92.2, well below forecasts",
+  "display": "~7,378",
+  "value": 7318.07,
+  "change": "Up 0.8% to 7,378.44 on Wed 23 Dec, its highest close since 3 Dec, as chip and AI stocks rebounded and the US and China extended their trade truce to July 2027. The rally was broad: the Dow rose 0.65% to 50,106.46, the equal-weight S&P 500 rose 0.7%, all 11 sectors gained and advancers beat decliners 406 to 92. This came despite hotter-than-expected inflation (core PCE 3.4% a year) and new home sales at their lowest since 2022",
   "status": "Watch",
-  "asof": "Close 22 Dec 2026",
-  "source": "BigGo Finance and MLQ.ai 22 Dec (closes); TheStreet Pro live blog 22 Dec (midday breadth); FinancialMarkets.com 22 Dec (consumer confidence)"
+  "asof": "Close 23 Dec 2026",
+  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec (breadth, equal-weight, sectors); FinancialJuice US market wrap 23 Dec (trade truce)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,746",
-  "value": 25017.28,
-  "change": "Down 1.1% to 24,745.98 on Tue 22 Dec; the Nasdaq-100 fell 1.3% to 27,528.26. Anthropic fell about 7% on its second day in the index, after Monday's 4% drop from a record US$155.07 (disclosure: Claude is made by Anthropic). On the Nasdaq about 63% of stocks fell at midday",
+  "display": "~25,029",
+  "value": 24745.98,
+  "change": "Up 1.1% to 25,028.96 on Wed 23 Dec, its highest close since 13 Nov; the Nasdaq-100 rose about 1.2%. Anthropic jumped about 10.9% to US$152.91, recovering most of Monday's and Tuesday's losses (disclosure: Claude is made by Anthropic). The Russell 2000 rose 0.4% to 2,686.51",
   "status": "Watch",
-  "asof": "Close 22 Dec 2026",
-  "source": "BigGo Finance 22 Dec (closes); MLQ.ai 22 Dec (Anthropic headline); TheStreet Pro live blog 22 Dec (breadth); FinancialContent (Anthropic history)"
+  "asof": "Close 23 Dec 2026",
+  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec; FinancialJuice US market wrap 23 Dec (Nasdaq-100)"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,663",
-  "value": 10125.62,
-  "change": "Fell 4.6% to 9,662.63 on Tue 22 Dec (from 10,125.62), its lowest close in this watch's December run, after the House passed the chip export-control bill 331-0 and sent it to President Trump. The bill would require chip tracking and push allies to restrict chipmaking-equipment sales to China. Lam Research fell 5.8%, Cadence about 12% and Coherent about 14%; Asian chip stocks also fell about 3%",
+  "display": "~9,827 (approx.)",
+  "value": 9662.63,
+  "change": "Rose about 1.7% on Wed 23 Dec (no index level published; about 9,827 implied from Tuesday's 9,662.63 close), recovering only part of Tuesday's 4.6% fall. President Trump signalled hesitation over signing the chip export-control bill, saying it could ignite a trade war, and the US-China trade truce was extended to 10 July 2027",
   "status": "Watch",
-  "asof": "Close 22 Dec 2026",
-  "source": "MLQ.ai 22 Dec (SOX, Lam closes); TheStreet Pro and StockTitan live blogs 22 Dec; Admiral Markets 22 Dec (Asia)"
+  "asof": "Close 23 Dec 2026 (approx.)",
+  "source": "TheStreet Pro live blog 23 Dec (SOX move, truce timing); Yahoo Finance live 23 Dec (Trump on the bill)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$134.9",
-  "value": 141.44,
-  "change": "Fell 4.6% to US$134.93 on Tue 22 Dec after the chip export bill passed and S&P Global cut Nvidia's credit rating one notch to AA− from AA (outlook negative), citing material weaknesses in internal controls, management-oversight deficiencies and ongoing investigations, 27 days after putting it on watch",
+  "display": "~US$140.8",
+  "value": 134.93,
+  "change": "Rose 4.4% to US$140.81 on Wed 23 Dec after a New York Times report that SpaceX plans to buy about US$250bn of its chips in 2027, recovering nearly all of Tuesday's fall. S&P Global's 22 Dec credit-rating cut to AA− (outlook negative) over internal-control weaknesses still stands",
   "status": "Watch",
-  "asof": "Close 22 Dec 2026",
-  "source": "MLQ.ai and BigGo Finance 22 Dec (close, rating); StockTitan 22 Dec (rating time)"
+  "asof": "Close 23 Dec 2026",
+  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec (NYT SpaceX report); MLQ.ai 22 Dec (rating)"
  },
  {
   "id": "amd",
@@ -58,12 +58,12 @@
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~17.7",
-  "value": 17.0,
-  "change": "Rose about 4% to roughly 17.7 during Tue 22 Dec as chips fell, ending four straight declines; still near calm territory (no close found)",
-  "status": "Watch",
-  "asof": "22 Dec 2026 (intraday)",
-  "source": "Around Prague market report 22 Dec (intraday VIX)"
+  "display": "~15.7",
+  "value": 17.7,
+  "change": "Fell 9.6% to 15.68 on Wed 23 Dec, its lowest close since 13 Oct, as stocks rallied into the holiday",
+  "status": "Calm",
+  "asof": "Close 23 Dec 2026",
+  "source": "TheStreet Pro live blog 23 Dec (close); Yahoo Finance live 23 Dec"
  },
  {
   "id": "crwv",
@@ -124,12 +124,12 @@
   "id": "hyoas",
   "group": "Credit",
   "label": "US high-yield bond spread",
-  "display": "380 bp",
+  "display": "365 bp",
   "value": 380,
-  "change": "Widened to 380 bp on Fri 11 Dec from 363 bp on 7 Dec and 348 bp on 2–3 Dec, just above the November high of about 377 bp. Stress is concentrated in AI borrowers: a tracker of AI-related bonds showed a median spread of 526 bp on 10 Dec against 265 bp for the broad junk market. Still well below crisis levels",
+  "change": "Narrowed to 365 bp on Fri 18 Dec from 380 bp on 11 Dec, below the November high of about 377 bp, as worries about AI debt eased. Stress is still concentrated in AI borrowers: a tracker of AI-related bonds showed a median spread of 526 bp on 10 Dec against 265 bp for the broad junk market. Still well below crisis levels",
   "status": "Watch",
-  "asof": "11 Dec 2026",
-  "source": "ICE BofA US High Yield OAS (FRED BAMLH0A0HYM2) via DollarLiquidity; FinancialMarkets.com 14 Dec (AI bond tracker)"
+  "asof": "18 Dec 2026",
+  "source": "ICE BofA US High Yield OAS (FRED BAMLH0A0HYM2) via MacroRadar and GovSpending, 18 Dec; FinancialMarkets.com 14 Dec (AI bond tracker)"
  },
  {
   "id": "capex",
@@ -146,12 +146,12 @@
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~5.01%",
+  "display": "~5.03%",
   "value": 5.01,
-  "change": "Steady at about 5.01% on Tue 22 Dec (about 5.03% early), barely moving even as consumer confidence slumped, ahead of Wednesday's PCE inflation report. Yields holding while chips fell is not the bursting pattern (in a bust, yields fall sharply as money runs to safety)",
+  "change": "Edged up to about 5.03% on Wed 23 Dec (5.02% just after the data) as November PCE inflation came in hotter than expected; the 2-yr was about 4.85% and the 30-yr about 5.42%. Yields holding above 5% while stocks rally is not the bursting pattern",
   "status": "Stress",
-  "asof": "22 Dec 2026 (afternoon)",
-  "source": "FinancialMarkets.com 22 Dec; TheStreet Pro live blog 22 Dec"
+  "asof": "23 Dec 2026 (late afternoon)",
+  "source": "TheStreet Pro live blog 23 Dec (3.35pm reading); Unbiased Headlines 23 Dec (2-yr, 30-yr after release); Yahoo Finance live 23 Dec"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. Futures on Tue 22 Dec implied about an 84% chance of a hike on 27 January. November PCE inflation is due Wednesday 8.30am New York (core expected about 3.3% a year)",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. November PCE inflation was 3.8% a year (3.7% expected) and core PCE 3.4% (3.3% expected), the highest core reading since November 2023. CME FedWatch puts the chance of a hike at the 26-27 January meeting at about 83-85%",
   "status": "Stress",
-  "asof": "22 Dec 2026",
-  "source": "FinancialMarkets.com 22 Dec (futures pricing, PCE)"
+  "asof": "23 Dec 2026",
+  "source": "Unbiased Headlines 23 Dec (PCE, FedWatch ~85%); Yahoo Finance live 23 Dec (FedWatch 82.7%, PCE); TheStreet Pro 23 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$84.3",
-  "value": 81.8,
-  "change": "WTI February futures settled up 3.3% at US$84.34 on Tue 22 Dec and Brent rose about 3.3% to roughly US$93.6, as tanker attacks spread from the Strait of Hormuz to Iraq's Basra port and Houthi strikes on Saudi Arabia continued. Rising Saudi exports and a forecast 2027 surplus limit the gains",
+  "display": "~US$81.3",
+  "value": 84.34,
+  "change": "WTI fell 3.6% to settle at US$81.29 on Wed 23 Dec and Brent fell 3.5% to US$90.65, after President Trump said he had no immediate plans for further military action against Iran, US crude stocks unexpectedly rose by 828,000 barrels and the dollar firmed, in thin holiday trade",
   "status": "Watch",
-  "asof": "22 Dec 2026 (WTI settle)",
-  "source": "StockTitan 22 Dec (WTI settle); The National 22 Dec (Brent, reasons)"
+  "asof": "23 Dec 2026 (WTI settle)",
+  "source": "House of Saud 23 Dec (settlements, inventories, Trump); EnergyNow 23 Dec; TheStreet Pro 23 Dec"
  },
  {
   "id": "cpi",
@@ -190,22 +190,22 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,607/oz",
-  "value": 3633.0,
-  "change": "Slid to about US$3,607, under 1% lower and near a three-week low, as the 10-yr yield held above 5% ahead of PCE data. Gold falling while stocks only dip is not the 'everything falls together' pattern",
+  "display": "~US$3,640/oz",
+  "value": 3607.0,
+  "change": "Rose about 0.9% to roughly US$3,640 on Wed 23 Dec, bouncing from near a three-week low even as yields held above 5%. Gold and stocks rising together is not the 'everything falls together' pattern",
   "status": "Watch",
-  "asof": "22 Dec 2026",
-  "source": "USAGold daily report 22 Dec (headline); TheStreet Pro live blog 22 Dec (midday US$3,613)"
+  "asof": "23 Dec 2026",
+  "source": "TheStreet Pro live blog 23 Dec (4pm); Yahoo Finance live 23 Dec (US$3,635.80)"
  },
  {
   "id": "copper",
   "group": "Havens",
   "label": "Copper",
-  "display": "~US$5.46/lb",
-  "value": 5.48,
-  "change": "About US$5.46/lb at midday on Tue 22 Dec, down 0.5%, holding most of last week's rebound from the 11 Dec low near US$5.42",
+  "display": "~US$5.45–5.50/lb",
+  "value": 5.46,
+  "change": "About US$5.45/lb at midday on Wed 23 Dec and up about 0.7% by the close, holding near the middle of its December range",
   "status": "Watch",
-  "asof": "22 Dec 2026 (midday)",
-  "source": "TheStreet Pro live blog 22 Dec"
+  "asof": "23 Dec 2026",
+  "source": "TheStreet Pro live blog 23 Dec"
  }
 ]

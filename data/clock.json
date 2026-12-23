@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.01,
+  "now": 5.03,
   "unit": "%",
-  "now_display": "~5.01% (22 Dec afternoon, FinancialMarkets.com; steady above 5% ahead of PCE)",
+  "now_display": "~5.03% (23 Dec late afternoon, TheStreet Pro; up slightly after hotter PCE inflation)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; futures imply ~84% odds of a 27 Jan hike, FinancialMarkets.com 22 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; CME FedWatch ~83-85% odds of a 27 Jan hike after hotter PCE, 23 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 17.7,
+  "now": 15.68,
   "unit": "",
-  "now_display": "~17.7 (22 Dec intraday, up about 4% as chips fell; no close found)",
+  "now_display": "~15.7 (23 Dec close, down 9.6%, lowest close since 13 Oct; TheStreet Pro)",
   "thresholds": "15 → 30"
  },
  {

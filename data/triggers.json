@@ -7,50 +7,50 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips fell hard on Tuesday 22 Dec: the SOX index dropped 4.6% to 9,663, Nvidia 4.6% to US$134.93 and AMD 5.8%, after Congress sent a chip export-control bill to President Trump (chip tracking, tighter equipment sales to China). S&P Global also cut Nvidia's credit rating to AA− (outlook negative) over internal-control weaknesses and governance. The index is now about a third below its June record.",
-  "status": "SOX −4.6%; Nvidia rating cut to AA−",
-  "state": "Stress"
+  "why": "Chips steadied on Wednesday 23 Dec: the SOX index rose about 1.7% and Nvidia 4.4% to US$140.81, after a New York Times report that SpaceX plans to buy about US$250bn of Nvidia chips in 2027. That recovered only part of Tuesday's 4.6% fall, when Congress sent a chip export-control bill to President Trump; Trump has since signalled hesitation, saying it could ignite a trade war, and the US-China trade truce was extended to July 2027. S&P Global's cut to Nvidia's credit rating (AA−, outlook negative) still stands. The index remains about a third below its June record.",
+  "status": "SOX +1.7%, Nvidia +4.4% after Tuesday's slide",
+  "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. Futures on Tuesday implied about an 84% chance of another hike on 27 January. November PCE inflation, the Fed's preferred gauge, is due Wednesday 8.30am New York time (Thursday 12.30am Melbourne).",
-  "status": "~84% odds of a January hike",
+  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. November PCE inflation, the Fed's preferred gauge, came in hotter than expected on Wednesday: 3.8% a year headline and 3.4% core, the highest core reading since November 2023. CME FedWatch puts the odds of another hike on 27 January at about 83-85%.",
+  "status": "Core PCE 3.4%; ~85% odds of a January hike",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "No newer default-protection readings since Thursday 17 Dec. Oracle's was about 360 bp then (Bloomberg data via Moneycontrol), down from a ~420 bp record on 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,180 bp, below the 1,500 bp distress level. CoreWeave shares fell 4.7% on Tuesday with the chip sell-off.",
+  "why": "No newer default-protection readings since Thursday 17 Dec. Oracle's was about 360 bp then (Bloomberg data via Moneycontrol), down from a ~420 bp record on 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,180 bp, below the 1,500 bp distress level. The broad high-yield spread narrowed to 365 bp on 18 Dec.",
   "status": "Oracle ~360 bp; CoreWeave ~1,180 bp, both easing",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic fell about 7% on Tuesday, its second day in the Nasdaq-100, after Monday's 4% drop from a record US$155.07, as chip and AI stocks sold off. Monday's reasons included profit-taking after index buying, a 'DeClaude' developer boycott over new limits on using Claude for model-training research, and Google's cheaper Gemini Helium. More lock-up expiries follow on 5 and 19 January. Broadcom reportedly will backstop much of OpenAI's custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Anthropic −7% on day two in index",
-  "state": "Stress"
+  "why": "Anthropic jumped about 10.9% to US$152.91 on Wednesday, recovering most of Monday's and Tuesday's losses in its first days in the Nasdaq-100. Earlier reasons for the fall included profit-taking after index buying, a 'DeClaude' developer boycott and Google's cheaper Gemini Helium. More lock-up expiries follow on 5 and 19 January. Broadcom reportedly will backstop much of OpenAI's custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic +10.9%, recovering",
+  "state": "Watch"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr held at about 5.01% on Tuesday even as chips fell and consumer confidence slumped, ahead of Wednesday's PCE report. A bursting pattern would show yields falling sharply as stocks fall; instead they are stuck high, which keeps pressure on debt-funded AI build-outs.",
-  "status": "Steady above 5%",
+  "why": "The 10-yr edged up to about 5.03% on Wednesday after hotter PCE inflation, while stocks rallied. A bursting pattern would show yields falling sharply as stocks fall; instead they are stuck high, which keeps pressure on debt-funded AI build-outs.",
+  "status": "~5.03%, still above 5%",
   "state": "Watch"
  },
  {
   "signal": "Oil and the Iran war",
-  "why": "Oil jumped about 3% on Tuesday as tanker attacks spread from the Strait of Hormuz to Iraq's Basra port and Houthi strikes on Saudi Arabia continued: WTI settled at US$84.34 and Brent was about US$93.6. Rising Saudi exports and a forecast 2027 surplus cap gains.",
-  "status": "~US$84.3 WTI, ~US$93.6 Brent",
+  "why": "Oil fell about 3.5% on Wednesday: WTI settled at US$81.29 and Brent at US$90.65 after President Trump said he had no immediate plans for further military action against Iran, US crude stocks unexpectedly rose and the dollar firmed. Tanker attacks earlier in the week show supply risk has not gone away.",
+  "status": "~US$81.3 WTI, ~US$90.7 Brent",
   "state": "Watch"
  },
  {
   "signal": "Private credit and non-banks",
-  "why": "The high-yield spread widened to 380 bp on Fri 11 Dec, just above its November high, from 348 bp in early December. Stress is concentrated in AI borrowers, whose bonds trade at a median 526 bp against 265 bp for the broad junk market. In Bank of America's survey, private credit ranks second (35%) behind AI debt as the likeliest source of a credit event. IMF: US bank loans to non-bank lenders rose 18% in 2026.",
-  "status": "Widening (380 bp)",
+  "why": "The high-yield spread narrowed to 365 bp on Fri 18 Dec from 380 bp on 11 Dec, back below its November high. Stress is still concentrated in AI borrowers, whose bonds traded at a median 526 bp on 10 Dec against 265 bp for the broad junk market. In Bank of America's survey, private credit ranks second (35%) behind AI debt as the likeliest source of a credit event. IMF: US bank loans to non-bank lenders rose 18% in 2026.",
+  "status": "Narrowing (365 bp)",
   "state": "Watch"
  },
  {
   "signal": "Market breadth",
-  "why": "Tuesday's fall was concentrated in tech: the S&P 500 fell 0.4% and the Nasdaq 1.1%, but the Dow was flat, the equal-weight S&P 500 was down only about 0.3% at midday and more than half of S&P 500 stocks rose. The Russell 2000 was down about 0.7% at midday. Tech falling while the broad market holds is not yet the bursting pattern.",
-  "status": "Tech-led dip; broad market holding",
-  "state": "Watch"
+  "why": "Wednesday's rally was broad: the S&P 500 rose 0.8%, the equal-weight S&P 500 0.7%, the Dow 0.65% and the Russell 2000 0.4%, all 11 sectors gained and S&P 500 advancers beat decliners 406 to 92. That is the opposite of the bursting pattern (tech and the broad market falling together).",
+  "status": "Broad rally; 406 up, 92 down",
+  "state": "Calm"
  }
 ]

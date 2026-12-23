@@ -3,7 +3,7 @@
   "title": "Temperature",
   "question": "How much of the market rides on AI",
   "metric": "Share of the US share market held by its 10 biggest companies",
-  "now": 36.4,
+  "now": 36.9,
   "cold": 20,
   "hot": 45,
   "redline": 35,
@@ -11,9 +11,9 @@
    "value": 26,
    "label": "2000 peak"
   },
-  "display": "36.4%",
-  "asof": "18 Dec 2026 (accessed)",
-  "source": "Slickcharts S&P 500 index weights, sum of the 10 largest (accessed 18 Dec 2026; Alphabet's two share classes counted separately, so not directly comparable with the earlier Trefis figure); Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
+  "display": "36.9%",
+  "asof": "24 Dec 2026 (accessed)",
+  "source": "Slickcharts S&P 500 index weights, sum of the 10 largest (accessed 24 Dec 2026; Alphabet's two share classes counted separately, so not directly comparable with the earlier Trefis figure); Morgan Stanley historical series for the 2000 peak and the 1990–2015 range",
   "update_note": "Sum the 10 largest weights in the S&P 500 (for example from Slickcharts or SPY holdings)."
  },
  "pressure": {
@@ -24,13 +24,13 @@
    {
     "id": "ust10",
     "label": "US 10-year bond yield",
-    "now": 5.01,
+    "now": 5.03,
     "low": 4.0,
     "high": 5.5,
     "weight": 0.35,
-    "display": "~5.01%",
-    "asof": "22 Dec 2026 (afternoon)",
-    "source": "FinancialMarkets.com, 22 Dec (10-yr steady just above 5% ahead of PCE)"
+    "display": "~5.03%",
+    "asof": "23 Dec 2026 (late afternoon)",
+    "source": "TheStreet Pro live blog, 23 Dec (10-yr edged up after hotter PCE inflation)"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 93.63,
+    "now": 90.65,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$93.6",
-    "asof": "22 Dec 2026 (intraday)",
-    "source": "The National, 22 Dec (Brent up 3.3% on tanker attacks)"
+    "display": "~US$90.7",
+    "asof": "23 Dec 2026 (settle)",
+    "source": "House of Saud, 23 Dec (Brent settled down US$3.25)"
    },
    {
     "id": "aucpi",

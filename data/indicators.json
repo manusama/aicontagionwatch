@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,378",
-  "value": 7318.07,
-  "change": "Up 0.8% to 7,378.44 on Wed 23 Dec, its highest close since 3 Dec, as chip and AI stocks rebounded and the US and China extended their trade truce to July 2027. The rally was broad: the Dow rose 0.65% to 50,106.46, the equal-weight S&P 500 rose 0.7%, all 11 sectors gained and advancers beat decliners 406 to 92. This came despite hotter-than-expected inflation (core PCE 3.4% a year) and new home sales at their lowest since 2022",
+  "display": "~7,431",
+  "value": 7378.44,
+  "change": "Up 0.7% to 7,430.93 in Thursday 24 Dec's half-day Christmas Eve session, its highest close since mid-November and about 5% below its 6 October high. The Dow rose 0.9% (432.69 points) to 50,539.15 and the equal-weight S&P 500 fund rose about 0.8%. The US-China trade truce extension to 10 July 2027 kept lifting sentiment. US markets are shut Friday for Christmas",
   "status": "Watch",
-  "asof": "Close 23 Dec 2026",
-  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec (breadth, equal-weight, sectors); FinancialJuice US market wrap 23 Dec (trade truce)"
+  "asof": "Close 24 Dec 2026 (half-day)",
+  "source": "The Company Chronicle 24 Dec (closes); StockTitan live blog 24 Dec (CNBC percentages, equal-weight fund, chip bill)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~25,029",
-  "value": 24745.98,
-  "change": "Up 1.1% to 25,028.96 on Wed 23 Dec, its highest close since 13 Nov; the Nasdaq-100 rose about 1.2%. Anthropic jumped about 10.9% to US$152.91, recovering most of Monday's and Tuesday's losses (disclosure: Claude is made by Anthropic). The Russell 2000 rose 0.4% to 2,686.51",
+  "display": "~25,187",
+  "value": 25028.96,
+  "change": "Up 0.6% to 25,187.15 on Thu 24 Dec (half-day). Anthropic rose 2.7% to US$157.05, ahead of a lock-up expiry on 5 January when up to 303 million shares can be sold (disclosure: Claude is made by Anthropic). The Russell 2000 rose 0.5% to 2,701.40",
   "status": "Watch",
-  "asof": "Close 23 Dec 2026",
-  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec; FinancialJuice US market wrap 23 Dec (Nasdaq-100)"
+  "asof": "Close 24 Dec 2026 (half-day)",
+  "source": "The Company Chronicle 24 Dec (closes); Kalkine 24 Dec (Anthropic close, lock-up); StockTitan 24 Dec"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,827 (approx.)",
-  "value": 9662.63,
-  "change": "Rose about 1.7% on Wed 23 Dec (no index level published; about 9,827 implied from Tuesday's 9,662.63 close), recovering only part of Tuesday's 4.6% fall. President Trump signalled hesitation over signing the chip export-control bill, saying it could ignite a trade war, and the US-China trade truce was extended to 10 July 2027",
+  "display": "~9,739 (approx.)",
+  "value": 9827,
+  "change": "Fell about 0.9% on Thu 24 Dec (no index level published; about 9,739 implied) after President Trump told NBC he will sign the AI chip export-control bill and 'not veto' it, while warning it 'can cause lots of problems'. Beijing is reported to be weighing broad rare-earth export controls if he signs",
   "status": "Watch",
-  "asof": "Close 23 Dec 2026 (approx.)",
-  "source": "TheStreet Pro live blog 23 Dec (SOX move, truce timing); Yahoo Finance live 23 Dec (Trump on the bill)"
+  "asof": "Close 24 Dec 2026 (approx.)",
+  "source": "StockTitan live blog 24 Dec (SOX move, NBC report); Washington Sun 24 Dec (Trump quotes); The Company Chronicle 24 Dec (rare earths, via Reuters)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$140.8",
-  "value": 134.93,
-  "change": "Rose 4.4% to US$140.81 on Wed 23 Dec after a New York Times report that SpaceX plans to buy about US$250bn of its chips in 2027, recovering nearly all of Tuesday's fall. S&P Global's 22 Dec credit-rating cut to AA− (outlook negative) over internal-control weaknesses still stands",
+  "display": "~US$141.8",
+  "value": 140.81,
+  "change": "Rose 0.7% to US$141.83 on Thu 24 Dec, giving back some intraday gains after President Trump said he will sign the chip export-control bill (China was about 9.5% of Nvidia sales). S&P Global's 22 Dec rating cut to AA− (outlook negative) over internal-control weaknesses and export-compliance probes still stands; S&P stresses no violations have been established",
   "status": "Watch",
-  "asof": "Close 23 Dec 2026",
-  "source": "Yahoo Finance live 23 Dec (closes); TheStreet Pro live blog 23 Dec (NYT SpaceX report); MLQ.ai 22 Dec (rating)"
+  "asof": "Close 24 Dec 2026 (half-day)",
+  "source": "Kalkine 24 Dec (close, chip bill, S&P rating details)"
  },
  {
   "id": "amd",
@@ -49,21 +49,21 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "~US$475.6",
   "value": 504.94,
-  "change": "Fell 5.8% to US$475.64 on Tue 22 Dec (down as much as about 8% early) with the chip sell-off. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "change": "Down about 1.3% minutes before Thursday 24 Dec's 1pm close (no closing price found; last confirmed close US$475.64 on Tue 22 Dec, down 5.8%). The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Watch",
   "asof": "Close 22 Dec 2026",
-  "source": "MLQ.ai 22 Dec (close and intraday)"
+  "source": "StockTitan live blog 24 Dec (12:59pm ET move); MLQ.ai 22 Dec (close)"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~15.7",
-  "value": 17.7,
-  "change": "Fell 9.6% to 15.68 on Wed 23 Dec, its lowest close since 13 Oct, as stocks rallied into the holiday",
+  "display": "~14.9",
+  "value": 15.68,
+  "change": "Fell to 14.86 on Thu 24 Dec from 15.68, a fresh two-month low and below the 15 calm level, as stocks extended their holiday rally",
   "status": "Calm",
-  "asof": "Close 23 Dec 2026",
-  "source": "TheStreet Pro live blog 23 Dec (close); Yahoo Finance live 23 Dec"
+  "asof": "Close 24 Dec 2026",
+  "source": "The Company Chronicle 24 Dec"
  },
  {
   "id": "crwv",
@@ -147,11 +147,11 @@
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
   "display": "~5.03%",
-  "value": 5.01,
-  "change": "Edged up to about 5.03% on Wed 23 Dec (5.02% just after the data) as November PCE inflation came in hotter than expected; the 2-yr was about 4.85% and the 30-yr about 5.42%. Yields holding above 5% while stocks rally is not the bursting pattern",
+  "value": 5.03,
+  "change": "Steady at about 5.03% on Thu 24 Dec (5.028% early afternoon); the 30-yr was about 5.43%. Yields holding above 5% while stocks rally is not the bursting pattern",
   "status": "Stress",
-  "asof": "23 Dec 2026 (late afternoon)",
-  "source": "TheStreet Pro live blog 23 Dec (3.35pm reading); Unbiased Headlines 23 Dec (2-yr, 30-yr after release); Yahoo Finance live 23 Dec"
+  "asof": "24 Dec 2026 (afternoon)",
+  "source": "SquawkNews LiveCast 24 Dec (17:13 UTC yields); The Company Chronicle 24 Dec (Yahoo Finance late quote)"
  },
  {
   "id": "fed",
@@ -190,12 +190,12 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,640/oz",
-  "value": 3607.0,
-  "change": "Rose about 0.9% to roughly US$3,640 on Wed 23 Dec, bouncing from near a three-week low even as yields held above 5%. Gold and stocks rising together is not the 'everything falls together' pattern",
+  "display": "~US$3,665/oz (approx.)",
+  "value": 3640.0,
+  "change": "Up about 0.8% on Thu 24 Dec (roughly US$3,665 implied from Wednesday's ~US$3,640; spot was US$3,657 early in the day) as the dollar eased. Gold and stocks rising together is not the 'everything falls together' pattern",
   "status": "Watch",
-  "asof": "23 Dec 2026",
-  "source": "TheStreet Pro live blog 23 Dec (4pm); Yahoo Finance live 23 Dec (US$3,635.80)"
+  "asof": "24 Dec 2026 (afternoon, approx.)",
+  "source": "SquawkNews LiveCast 24 Dec (gold move, early spot, dollar index)"
  },
  {
   "id": "copper",
@@ -203,9 +203,9 @@
   "label": "Copper",
   "display": "~US$5.45–5.50/lb",
   "value": 5.46,
-  "change": "About US$5.45/lb at midday on Wed 23 Dec and up about 0.7% by the close, holding near the middle of its December range",
+  "change": "About US$5.45/lb at midday on Wed 23 Dec and up about 0.7% by that close. On Thu 24 Dec copper was reported on track for its best week since October (no price published)",
   "status": "Watch",
   "asof": "23 Dec 2026",
-  "source": "TheStreet Pro live blog 23 Dec"
+  "source": "TheStreet Pro live blog 23 Dec; SquawkNews LiveCast 24 Dec"
  }
 ]

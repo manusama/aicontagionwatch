@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Stocks bounced on Wednesday: chip and AI shares recovered part of Tuesday's slide (Nvidia up 4.4%, Anthropic up about 11%; disclosure: Claude is made by Anthropic), the S&P 500 rose 0.8% with broad gains, the VIX fell to 15.7 and the US and China extended their trade truce. But November core PCE inflation came in hot at 3.4%, keeping the 10-yr yield near 5.03% and January hike odds near 85%, so the clock edges back only slightly, to about 4.4 minutes to midnight. Next: a US half-day session closing at 5am Friday 25 December Melbourne time, with markets shut for Christmas Day; Australian November CPI is out on 7 January."
+  "text": "Stocks rose again in Thursday's half-day Christmas Eve session: the S&P 500 gained 0.7% to its highest close since mid-November, the rally was broad and the VIX fell to 14.9. Chip stocks slipped after President Trump said he will sign the AI chip export bill, with China weighing rare-earth curbs in response, while the 10-yr yield held near 5.03%. The clock stays at about 4.4 minutes to midnight. Next: US markets reopen Monday, closing at 8am Tuesday 29 December Melbourne time; watch for the chip bill signing and China's response, Anthropic's lock-up expiry on 5 January (disclosure: Claude is made by Anthropic) and Australian November CPI on 7 January."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 24 Dec 2026 Melbourne time (market data to the US close on Wed 23 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 25 Dec 2026 Melbourne time (market data to the US close on Thu 24 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

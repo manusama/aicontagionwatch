@@ -44,7 +44,7 @@
   "breach": 5.5,
   "now": 5.03,
   "unit": "%",
-  "now_display": "~5.03% (23 Dec late afternoon, TheStreet Pro; up slightly after hotter PCE inflation)",
+  "now_display": "~5.03% (24 Dec afternoon, 5.028% per SquawkNews; steady above 5%)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 15.68,
+  "now": 14.86,
   "unit": "",
-  "now_display": "~15.7 (23 Dec close, down 9.6%, lowest close since 13 Oct; TheStreet Pro)",
+  "now_display": "~14.9 (24 Dec close, a two-month low and below the 15 calm level; The Company Chronicle)",
   "thresholds": "15 → 30"
  },
  {

@@ -168,12 +168,12 @@
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$81.3",
-  "value": 84.34,
-  "change": "WTI fell 3.6% to settle at US$81.29 on Wed 23 Dec and Brent fell 3.5% to US$90.65, after President Trump said he had no immediate plans for further military action against Iran, US crude stocks unexpectedly rose by 828,000 barrels and the dollar firmed, in thin holiday trade",
+  "display": "~US$80.9",
+  "value": 81.29,
+  "change": "WTI slipped 0.4% (36 cents) to settle at US$80.93 on Thu 24 Dec and Brent edged up 0.2% to US$90.80 in thin Christmas Eve trade, steadying after Wednesday's 3.5% fall. President Trump ruling out immediate military action against Iran, Gulf exports near pre-war levels and a surprise rise in US crude stocks offset reports of two tankers attacked off Oman and unconfirmed Houthi claims of strikes on Saudi facilities. US crude is still up about 40% in 2026",
   "status": "Watch",
-  "asof": "23 Dec 2026 (WTI settle)",
-  "source": "House of Saud 23 Dec (settlements, inventories, Trump); EnergyNow 23 Dec; TheStreet Pro 23 Dec"
+  "asof": "24 Dec 2026 (WTI settle)",
+  "source": "The Company Chronicle 24 Dec (settlements, tanker attacks, inventories); House of Saud 23 Dec (prior settles)"
  },
  {
   "id": "cpi",

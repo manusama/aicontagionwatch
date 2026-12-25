@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "Stocks rose again in Thursday's half-day Christmas Eve session: the S&P 500 gained 0.7% to its highest close since mid-November, the rally was broad and the VIX fell to 14.9. Chip stocks slipped after President Trump said he will sign the AI chip export bill, with China weighing rare-earth curbs in response, while the 10-yr yield held near 5.03%. The clock stays at about 4.4 minutes to midnight. Next: US markets reopen Monday, closing at 8am Tuesday 29 December Melbourne time; watch for the chip bill signing and China's response, Anthropic's lock-up expiry on 5 January (disclosure: Claude is made by Anthropic) and Australian November CPI on 7 January."
+  "text": "No new US share trading since Christmas Eve: markets were shut on Friday for Christmas, so the S&P 500 still sits near its mid-November highs with the VIX at 14.9 and the 10-yr yield just above 5%. Oil steadied on Thursday (Brent US$90.80) and the main open questions are President Trump signing the AI chip export bill and whether China answers with rare-earth curbs. The clock stays at about 4.4 minutes to midnight. Next: US markets reopen Monday, closing at 8am Tuesday 29 December Melbourne time; then Anthropic's lock-up expiry on 5 January (disclosure: Claude is made by Anthropic) and Australian November CPI on 7 January."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 25 Dec 2026 Melbourne time (market data to the US close on Thu 24 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 26 Dec 2026 Melbourne time (market data to the US close on Thu 24 Dec; US markets closed Fri 25 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

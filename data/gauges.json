@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 90.65,
+    "now": 90.8,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$90.7",
-    "asof": "23 Dec 2026 (settle)",
-    "source": "House of Saud, 23 Dec (Brent settled down US$3.25)"
+    "display": "~US$90.8",
+    "asof": "24 Dec 2026 (settle)",
+    "source": "The Company Chronicle, 24 Dec (Brent February contract settled up 15 cents)"
    },
    {
     "id": "aucpi",

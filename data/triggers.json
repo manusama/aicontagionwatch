@@ -1,44 +1,44 @@
 [
  {
   "signal": "Big-tech capex and cash flow",
-  "why": "No hyperscaler has cut 2027 plans, but the warnings are getting louder. RBC said on Monday that AI infrastructure spending is a bubble that pops in 2027, leading to credit losses, and 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June. The Financial Times reported that part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Broadcom has reportedly agreed to backstop much of the funding for OpenAI's custom chips, and Anthropic is in talks on about US$17bn of debt for Nvidia chips. (Disclosure: Claude is made by Anthropic.)",
-  "status": "RBC warns of 2027 bust; Nscale site collapse",
+  "why": "No hyperscaler has cut 2027 plans. Goldman Sachs now expects AI investment to rise by another US$500bn in 2027, and US imports of AI-related capital goods hit a record US$373.6bn in November. The warnings are still loud: RBC says AI infrastructure spending is a bubble that pops in 2027, 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June, and the FT reported that part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Lenders to OpenAI's chip deals want loans repaid in three years rather than five. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Spending still rising; RBC warns of 2027 bust",
   "state": "Stress"
  },
  {
   "signal": "Chip stocks",
-  "why": "Chips slipped on Thursday 24 Dec: the SOX index fell about 0.9% after President Trump told NBC he will sign the chip export-control bill and 'not veto' it, though he warned it 'can cause lots of problems'. Nvidia still edged up 0.7% to US$141.83 and AMD fell about 1.3%. Beijing is reported to be weighing broad rare-earth export controls if the bill is signed. S&P Global's cut to Nvidia's credit rating (AA−, outlook negative) still stands. The index remains about a third below its June record. Update 28 Dec: Trump now says he will let the chip export bill become law without his signature (expected to take effect 1 January), and Beijing has warned of 'resolute countermeasures'. Nvidia fell 2.4% in overnight trading and Nasdaq 100 futures were down about 1.2%, on top of the Cuba strike.",
-  "status": "Chip bill to become law; Nvidia −2.4% overnight",
+  "why": "President Trump is letting the chip export-control bill become law without his signature; it takes effect on 1 January and China has promised 'resolute countermeasures'. Chips fell early on Monday 28 Dec (the SOX was down as much as 1.8% and Nvidia about 2.9% before the open) but recovered in the afternoon: the SOX closed up about 0.8%, Nvidia flat at US$141.85, AMD up 0.6% and Broadcom up 1.4%, while Micron fell 1.8%. Rare-earth miners jumped on expected Chinese retaliation. S&P Global's cut to Nvidia's credit rating (AA−, outlook negative) still stands, and the index remains about a third below its June record.",
+  "status": "Early sell-off reversed; SOX +0.8%",
   "state": "Watch"
  },
  {
   "signal": "Fed: December hike",
-  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. November PCE inflation, the Fed's preferred gauge, came in hotter than expected on Wednesday: 3.8% a year headline and 3.4% core, the highest core reading since November 2023. CME FedWatch puts the odds of another hike on 27 January at about 83-85%.",
-  "status": "Core PCE 3.4%; ~85% odds of a January hike",
+  "why": "The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027. November PCE inflation came in hotter than expected: 3.8% a year headline and 3.4% core, the highest core reading since November 2023. CME FedWatch put the odds of another hike on 27 January at about 85% on 24 Dec. The minutes of the December meeting come out on Wednesday 30 Dec at 2pm New York time (6am Thursday 31 Dec in Melbourne).",
+  "status": "~85% odds of a January hike; minutes 30 Dec",
   "state": "Stress"
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "No newer default-protection readings since Thursday 17 Dec. Oracle's was about 360 bp then (Bloomberg data via Moneycontrol), down from a ~420 bp record on 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,180 bp, below the 1,500 bp distress level. The broad high-yield spread narrowed to 365 bp on 18 Dec.",
-  "status": "Oracle ~360 bp; CoreWeave ~1,180 bp, both easing",
+  "why": "Default protection keeps edging lower. Oracle's was about 357.5 bp on Thursday 24 Dec (Investing.com data), little changed from about 360 bp on 17 Dec and below the ~420 bp record of 8 Dec, but still above the 300 bp bursting threshold. CoreWeave's was about 1,159 bp on 23 Dec (Bloomberg data), below the 1,500 bp distress level. Oracle shares fell about 2.9% by midday Monday. The broad high-yield spread was 365 bp on 18 Dec.",
+  "status": "Oracle ~358 bp; CoreWeave ~1,159 bp, easing",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "Anthropic rose 2.7% to US$157.05 on Thursday, adding to Wednesday's 10.9% rebound. Up to 303 million shares become eligible for sale when a lock-up expires on 5 January, with another expiry on 19 January. Earlier pressure came from profit-taking after index buying, a 'DeClaude' developer boycott and Google's cheaper Gemini Helium. Broadcom reportedly will backstop much of OpenAI's custom-chip funding. (Disclosure: Claude is made by Anthropic.)",
-  "status": "Anthropic +2.7%; lock-up expiry 5 Jan",
+  "why": "Anthropic fell about 1.7% on Monday 28 Dec from its record close of US$157.05. Short interest has risen 79% in a month to about 14% of tradable shares, and up to 303 million shares become eligible for sale when a lock-up expires on 5 January, with another expiry on 19 January. OpenAI is trying to finish a funding round cut to US$20bn from US$30bn, and its lenders want shorter loan terms. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic −1.7%; lock-up expiry 5 Jan",
   "state": "Watch"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr held at about 5.03% on Thursday while stocks rallied again. A bursting pattern would show yields falling sharply as stocks fall; instead they are stuck high, which keeps pressure on debt-funded AI build-outs.",
-  "status": "~5.03%, still above 5%",
+  "why": "The 10-yr was little changed at about 5.04% on Monday while stocks dipped slightly; the 2-yr was 4.85%. A bursting pattern would show yields falling sharply as stocks fall; instead they are stuck high, which keeps pressure on debt-funded AI build-outs.",
+  "status": "~5.04%, still above 5%",
   "state": "Watch"
  },
  {
   "signal": "Oil, Iran and now Cuba",
-  "why": "US F-35s struck a military facility and naval shipyard in the Port of Havana early on Mon 28 Dec (about 2am Cuban time). President Trump said the strike destroyed Cuba's attack drones and missiles and warned of 'a much more powerful and severe attack' if Cuba hits back. Oil barely moved overnight: Brent was up 0.3% to US$91.11 after settling at US$90.80 on Christmas Eve. Cuba produces little oil, so the risk to markets is a wider conflict near the US coast while the Iran war is still running, not lost supply.",
-  "status": "Strike on Havana; Brent ~US$91.1 overnight",
+  "why": "The US struck a military facility and naval shipyard in the Port of Havana early on Monday 28 Dec. Oil spiked briefly and then fell: WTI was about US$80.20 late in the day (down about 0.9%) and Brent about US$89.90 during the session. Cuba has not imported crude since March, so the market focused on hopes for US-Iran talks, offset by a tanker struck near Oman and tankers hitting mines near the Strait of Hormuz. The risk is a wider conflict while the Iran war is still running, not lost supply.",
+  "status": "Strike on Havana; oil slightly lower",
   "state": "Watch"
  },
  {
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Thursday's half-day rally was broad again: the S&P 500 rose 0.7%, the Dow 0.9%, the equal-weight S&P 500 fund about 0.8% and the Russell 2000 0.5%, with the VIX down to 14.9. That is the opposite of the bursting pattern (tech and the broad market falling together).",
-  "status": "Broad gains; VIX 14.9",
+  "why": "Monday's dip was shallow: the S&P 500 fell 0.16%, the Dow 0.11%, the equal-weight S&P 500 fund less than 0.1% and the Russell 2000 0.34%, while the VIX rose to 15.4. Around midday, losers outnumbered winners on the Nasdaq (62.5% down) but the S&P 500 was evenly split. This is not the bursting pattern of tech and the broad market falling hard together.",
+  "status": "Mild, mixed dip; VIX 15.4",
   "state": "Calm"
  }
 ]

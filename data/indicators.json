@@ -3,89 +3,89 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,431",
-  "value": 7378.44,
-  "change": "Up 0.7% to 7,430.93 in Thursday 24 Dec's half-day Christmas Eve session, its highest close since mid-November and about 5% below its 6 October high. The Dow rose 0.9% (432.69 points) to 50,539.15 and the equal-weight S&P 500 fund rose about 0.8%. The US-China trade truce extension to 10 July 2027 kept lifting sentiment. US markets are shut Friday for Christmas",
+  "display": "~7,419",
+  "value": 7430.93,
+  "change": "Down 0.16% (11.96 points) to 7,418.97 on Monday 28 Dec, a mild dip after the US strike on Havana and President Trump saying he will let the AI chip export bill become law without his signature. The Dow fell 0.11% to 50,481.92 and the equal-weight S&P 500 fund was down less than 0.1%, so the selling was shallow and not broad. Still about 5% below the 6 October high",
   "status": "Watch",
-  "asof": "Close 24 Dec 2026 (half-day)",
-  "source": "The Company Chronicle 24 Dec (closes); StockTitan live blog 24 Dec (CNBC percentages, equal-weight fund, chip bill)"
+  "asof": "Close 28 Dec 2026",
+  "source": "The Company Chronicle 28 Dec (closes); Yahoo Finance live 28 Dec (Cuba, chip bill); Unusual Whales 28 Dec"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~25,187",
-  "value": 25028.96,
-  "change": "Up 0.6% to 25,187.15 on Thu 24 Dec (half-day). Anthropic rose 2.7% to US$157.05, ahead of a lock-up expiry on 5 January when up to 303 million shares can be sold (disclosure: Claude is made by Anthropic). The Russell 2000 rose 0.5% to 2,701.40",
+  "display": "~25,091",
+  "value": 25187.15,
+  "change": "Down 0.38% to 25,090.63 on Mon 28 Dec; the Nasdaq 100 fell 0.28% and communication services led losses (−0.9%). Anthropic fell about 1.7% from its record US$157.05, ahead of a lock-up expiry on 5 January when up to 303 million shares can be sold; short interest has risen 79% in a month to about 14% of tradable shares (disclosure: Claude is made by Anthropic). The Russell 2000 fell 0.34% to 2,692.19",
   "status": "Watch",
-  "asof": "Close 24 Dec 2026 (half-day)",
-  "source": "The Company Chronicle 24 Dec (closes); Kalkine 24 Dec (Anthropic close, lock-up); StockTitan 24 Dec"
+  "asof": "Close 28 Dec 2026",
+  "source": "The Company Chronicle 28 Dec (closes); Yahoo Finance 28 Dec (Russell 2000); Unusual Whales 28 Dec (Anthropic); FinanceFeeds 28 Dec (short interest)"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,739 (approx.)",
-  "value": 9827,
-  "change": "Fell about 0.9% on Thu 24 Dec (no index level published; about 9,739 implied) after President Trump told NBC he will sign the AI chip export-control bill and 'not veto' it, while warning it 'can cause lots of problems'. Beijing is reported to be weighing broad rare-earth export controls if he signs",
+  "display": "~9,820 (approx.)",
+  "value": 9739,
+  "change": "Rose about 0.8% on Mon 28 Dec (no index level published; about 9,820 implied) after falling as much as 1.8% early. Chipmakers recovered in the afternoon (Lam Research +3.8%, Broadcom +1.4%) even though the chip export-control law takes effect on 1 January and China has promised 'resolute countermeasures'. Micron fell 1.8%. Rare-earth miners jumped on expected Chinese retaliation",
   "status": "Watch",
-  "asof": "Close 24 Dec 2026 (approx.)",
-  "source": "StockTitan live blog 24 Dec (SOX move, NBC report); Washington Sun 24 Dec (Trump quotes); The Company Chronicle 24 Dec (rare earths, via Reuters)"
+  "asof": "Close 28 Dec 2026 (approx.)",
+  "source": "The Company Chronicle 28 Dec (SOX, Broadcom, Micron); Unusual Whales 28 Dec (afternoon recovery); TheStreet Pro 28 Dec (early low); Chip Dispatch 28 Dec (China response)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$141.8",
-  "value": 140.81,
-  "change": "Rose 0.7% to US$141.83 on Thu 24 Dec, giving back some intraday gains after President Trump said he will sign the chip export-control bill (China was about 9.5% of Nvidia sales). S&P Global's 22 Dec rating cut to AA− (outlook negative) over internal-control weaknesses and export-compliance probes still stands; S&P stresses no violations have been established",
+  "display": "~US$141.9",
+  "value": 141.83,
+  "change": "Closed flat at US$141.85 on Mon 28 Dec after falling about 2.9% before the open to US$137.71, as President Trump let the chip export bill become law (effective 1 January) and Singapore charged a former customer over about US$162m of servers. S&P Global's 22 Dec rating cut to AA− (outlook negative) still stands; S&P stresses no violations have been established",
   "status": "Watch",
-  "asof": "Close 24 Dec 2026 (half-day)",
-  "source": "Kalkine 24 Dec (close, chip bill, S&P rating details)"
+  "asof": "Close 28 Dec 2026",
+  "source": "The Company Chronicle 28 Dec (close); Benzinga 28 Dec (premarket, Singapore case, effective date); Kalkine 24 Dec (S&P rating)"
  },
  {
   "id": "amd",
   "group": "Equities",
   "label": "AMD after Nvidia’s CEO exit",
-  "display": "~US$475.6",
-  "value": 504.94,
-  "change": "Down about 1.3% minutes before Thursday 24 Dec's 1pm close (no closing price found; last confirmed close US$475.64 on Tue 22 Dec, down 5.8%). The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "display": "~US$473 (approx.)",
+  "value": 475.64,
+  "change": "Up about 0.6% on Mon 28 Dec after a 1.9% fall before the open (no closing price published; about US$473 implied from the last confirmed close of US$475.64 on 22 Dec and Thursday's ~1.3% fall). The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Watch",
-  "asof": "Close 22 Dec 2026",
-  "source": "StockTitan live blog 24 Dec (12:59pm ET move); MLQ.ai 22 Dec (close)"
+  "asof": "Close 28 Dec 2026 (approx.)",
+  "source": "The Company Chronicle 28 Dec (move); TheStreet Pro 28 Dec (premarket); StockTitan 24 Dec; MLQ.ai 22 Dec (close)"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~14.9",
-  "value": 15.68,
-  "change": "Fell to 14.86 on Thu 24 Dec from 15.68, a fresh two-month low and below the 15 calm level, as stocks extended their holiday rally",
-  "status": "Calm",
-  "asof": "Close 24 Dec 2026",
-  "source": "The Company Chronicle 24 Dec"
+  "display": "~15.4",
+  "value": 14.86,
+  "change": "Rose 4% to 15.43 on Mon 28 Dec from Thursday's two-month low of 14.82, back just above the 15 calm level after the Cuba strike and chip bill news. It touched about 16 around midday",
+  "status": "Watch",
+  "asof": "Close 28 Dec 2026",
+  "source": "Yahoo Finance 28 Dec (close); TheStreet Pro 28 Dec (midday)"
  },
  {
   "id": "crwv",
   "group": "Credit",
   "label": "CoreWeave 5-yr default protection",
-  "display": "~1,180 bp",
-  "value": 1300,
-  "change": "Fell about 105 bp in one session to roughly 1,180 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 1,294-1,300 bp earlier in the week, as worries about AI debt eased with the chip rally. Still far above healthy levels but further from the 1,500 bp distress level and the 1,534 bp intraday record of 25 Nov. Greenwich Research estimates four of six CoreWeave-leased campuses are worth less than their debt on paper, and CoreWeave leaves the Nasdaq-100 on 21 Dec. Its shares fell 4.7% to US$52.27 on 22 Dec with the chip sell-off; no newer default-protection reading found",
+  "display": "~1,159 bp",
+  "value": 1180,
+  "change": "About 1,159 bp at the close on Wed 23 Dec (Bloomberg data via Moneycontrol), down from about 1,180 bp on 17 Dec and about 1,300 bp the week before, as worries about AI debt eased. Still far above healthy levels but further from the 1,500 bp distress level and the 1,534 bp intraday record of 25 Nov. CoreWeave has about US$47.5bn of debt to manage through 2027, and lenders to OpenAI-linked chip deals are asking for shorter three-year terms (FT, 20 Dec)",
   "status": "Stress",
-  "asof": "17 Dec 2026 (close)",
-  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; Greenwich Research via Blockspace Media 14 Dec; 24/7 Wall St 12 Dec (Nasdaq-100); BigGo Finance 22 Dec (shares)"
+  "asof": "23 Dec 2026 (close)",
+  "source": "Bloomberg data via Moneycontrol and AIStockWire 28 Dec; Chip Dispatch (debt); FT via The Next Web 21 Dec"
  },
  {
   "id": "orcl",
   "group": "Credit",
   "label": "Oracle 5-yr default protection",
-  "display": "~360 bp",
-  "value": 374,
-  "change": "Eased to about 360 bp at the close on Thu 17 Dec (Bloomberg data via Moneycontrol), from about 374 bp on 16 Dec and a record of about 420 bp reported on 8 Dec. Still well above this watch's 300 bp bursting level. Its 2046 bonds yield about 9.4%. Free cash flow was −US$24.4bn last quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's",
+  "display": "~358 bp",
+  "value": 360,
+  "change": "About 357.5 bp on Thu 24 Dec (Investing.com data), little changed from about 360 bp on 17 Dec and below the ~420 bp record reported on 8 Dec. Still well above this watch's 300 bp bursting level. Oracle shares fell about 2.9% by midday Monday 28 Dec. Free cash flow was −US$24.4bn last quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's",
   "status": "Stress",
-  "asof": "17 Dec 2026 (close)",
-  "source": "Bloomberg data via Moneycontrol and The Inference 18 Dec; S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release via PR Newswire 14 Dec"
+  "asof": "24 Dec 2026",
+  "source": "Investing.com data via AIStockWire 28 Dec; TheStreet Pro 28 Dec (shares); S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release 14 Dec"
  },
  {
   "id": "googl",
@@ -137,21 +137,21 @@
   "label": "Big-tech capex outlook",
   "display": "Rising, cash-flow negative",
   "value": 0,
-  "change": "No hyperscaler has cut 2027 plans, but warnings are growing: RBC said on Monday that AI infrastructure spending is a bubble that pops in 2027, leading to credit losses, and 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June. The Financial Times reported part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Broadcom has reportedly agreed to backstop much of the funding for OpenAI's custom chips. Oracle burned US$24.4bn of free cash last quarter (disclosure: Claude is made by Anthropic)",
+  "change": "No hyperscaler has cut 2027 plans, and Goldman Sachs expects AI investment to rise by another US$500bn in 2027 to a US$1.4tn annual pace by year end. US imports of AI-related capital goods hit a record US$373.6bn in November. But warnings are growing: RBC says AI infrastructure spending is a bubble that pops in 2027, 56% of fund managers in Bank of America's December survey expect a major AI spender to cut by June, and the FT reported part of an Nscale data centre in West Virginia, tied to a US$45bn compute deal with Anthropic, partially collapsed after work halted over financial issues. Oracle burned US$24.4bn of free cash last quarter (disclosure: Claude is made by Anthropic)",
   "status": "Stress",
-  "asof": "Nov–21 Dec 2026",
-  "source": "Yahoo Finance live 21 Dec (RBC, Broadcom); FT via GuruFocus 21 Dec (Nscale); BofA survey via Yahoo Finance 15 Dec; Oracle release 14 Dec"
+  "asof": "Nov–28 Dec 2026",
+  "source": "Yahoo Finance live 28 Dec (Goldman); TheStreet Pro 28 Dec (trade data); Yahoo Finance live 21 Dec (RBC); FT via GuruFocus 21 Dec (Nscale); BofA survey 15 Dec; Oracle release 14 Dec"
  },
  {
   "id": "ust10",
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
-  "display": "~5.03%",
+  "display": "~5.04%",
   "value": 5.03,
-  "change": "Steady at about 5.03% on Thu 24 Dec (5.028% early afternoon); the 30-yr was about 5.43%. Yields holding above 5% while stocks rally is not the bursting pattern",
+  "change": "Little changed at about 5.04% on Mon 28 Dec; the 2-yr was 4.85% and a 2-yr auction cleared at 4.864%. Yields holding above 5% while stocks dip only slightly is not the bursting pattern (that would be yields falling sharply as stocks fall)",
   "status": "Stress",
-  "asof": "24 Dec 2026 (afternoon)",
-  "source": "SquawkNews LiveCast 24 Dec (17:13 UTC yields); The Company Chronicle 24 Dec (Yahoo Finance late quote)"
+  "asof": "Close 28 Dec 2026",
+  "source": "The Company Chronicle 28 Dec; Yahoo Finance 28 Dec; TheStreet Pro 28 Dec (auctions)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. November PCE inflation was 3.8% a year (3.7% expected) and core PCE 3.4% (3.3% expected), the highest core reading since November 2023. CME FedWatch puts the chance of a hike at the 26-27 January meeting at about 83-85%",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. November PCE inflation was 3.8% a year and core PCE 3.4%, the highest core reading since November 2023. CME FedWatch put the chance of a hike at the 26-27 January meeting at about 85% on 24 Dec. Minutes of the December meeting come out on Wednesday 30 Dec at 2pm New York time",
   "status": "Stress",
-  "asof": "23 Dec 2026",
-  "source": "Unbiased Headlines 23 Dec (PCE, FedWatch ~85%); Yahoo Finance live 23 Dec (FedWatch 82.7%, PCE); TheStreet Pro 23 Dec"
+  "asof": "24 Dec 2026",
+  "source": "CME FedWatch via Kalkine 24 Dec; Unbiased Headlines 23 Dec (PCE); Yahoo Finance live 23 Dec"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$80.9",
-  "value": 81.29,
-  "change": "WTI slipped 0.4% (36 cents) to settle at US$80.93 on Thu 24 Dec and Brent edged up 0.2% to US$90.80 in thin Christmas Eve trade, steadying after Wednesday's 3.5% fall. President Trump ruling out immediate military action against Iran, Gulf exports near pre-war levels and a surprise rise in US crude stocks offset reports of two tankers attacked off Oman and unconfirmed Houthi claims of strikes on Saudi facilities. US crude is still up about 40% in 2026",
+  "display": "~US$80.2",
+  "value": 80.93,
+  "change": "WTI fell about 0.9% to roughly US$80.20 late on Mon 28 Dec and Brent was about US$89.90 (down 1%) during the session, after a brief spike on the US strike on Havana faded. Cuba has not imported crude since March, so supply is not at risk; traders focused instead on hopes for US-Iran talks, offset by a tanker struck near Oman and tankers hitting mines near the Strait of Hormuz. US crude is still up about 40% in 2026",
   "status": "Watch",
-  "asof": "24 Dec 2026 (WTI settle)",
-  "source": "The Company Chronicle 24 Dec (settlements, tanker attacks, inventories); House of Saud 23 Dec (prior settles)"
+  "asof": "28 Dec 2026 (late, approx.)",
+  "source": "The Company Chronicle 28 Dec (late WTI); NDTV Profit via ROIC.ai 28 Dec (Brent); GV Wire (Reuters) 28 Dec (drivers)"
  },
  {
   "id": "cpi",
@@ -190,22 +190,22 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,665/oz (approx.)",
-  "value": 3640.0,
-  "change": "Up about 0.8% on Thu 24 Dec (roughly US$3,665 implied from Wednesday's ~US$3,640; spot was US$3,657 early in the day) as the dollar eased. Gold and stocks rising together is not the 'everything falls together' pattern",
+  "display": "~US$3,606/oz",
+  "value": 3665.0,
+  "change": "Fell about 1.1% to roughly US$3,606/oz on Mon 28 Dec (February futures, late quote) as the US dollar firmed. Gold falling while stocks only dip is not the 'everything falls together' pattern, which would need broad forced selling",
   "status": "Watch",
-  "asof": "24 Dec 2026 (afternoon, approx.)",
-  "source": "SquawkNews LiveCast 24 Dec (gold move, early spot, dollar index)"
+  "asof": "28 Dec 2026 (late)",
+  "source": "The Company Chronicle 28 Dec; Yahoo Finance 28 Dec (US$3,608.10); TheStreet Pro 28 Dec (dollar)"
  },
  {
   "id": "copper",
   "group": "Havens",
   "label": "Copper",
-  "display": "~US$5.45–5.50/lb",
+  "display": "~US$5.46/lb",
   "value": 5.46,
-  "change": "About US$5.45/lb at midday on Wed 23 Dec and up about 0.7% by that close. On Thu 24 Dec copper was reported on track for its best week since October (no price published)",
+  "change": "About US$5.46/lb at midday on Mon 28 Dec, down about 1.0%, after its best week since October",
   "status": "Watch",
-  "asof": "23 Dec 2026",
-  "source": "TheStreet Pro live blog 23 Dec; SquawkNews LiveCast 24 Dec"
+  "asof": "28 Dec 2026 (midday)",
+  "source": "TheStreet Pro live blog 28 Dec; SquawkNews 24 Dec"
  }
 ]

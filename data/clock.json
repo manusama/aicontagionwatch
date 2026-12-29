@@ -32,7 +32,7 @@
   "breach": 0,
   "now": 35,
   "unit": "%",
-  "now_display": "+35% (no hyperscaler cut yet; Goldman expects another US$500bn of AI investment in 2027; RBC calls it a bubble that pops in 2027; Nscale West Virginia site tied to Anthropic partially collapsed, FT 21 Dec)",
+  "now_display": "+35% (no hyperscaler cut yet; Moody's 29 Dec: capex near US$1tn in 2027 but the credit boost fades; Goldman expects another US$500bn of AI investment in 2027; RBC calls it a bubble that pops in 2027)",
   "thresholds": "+50% → flat or cut"
  },
  {
@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.04,
+  "now": 5.06,
   "unit": "%",
-  "now_display": "~5.04% (28 Dec close, little changed; 2-yr 4.85%)",
+  "now_display": "~5.06% (29 Dec close, up from 5.03%; briefly 5.10%, highest since early Dec; 2-yr ~4.87%)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; CME FedWatch ~85% odds of a 27 Jan hike, 24 Dec; minutes due 30 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; CME FedWatch ~82% odds of a 27 Jan hike, 29 Dec; minutes due 30 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 15.43,
+  "now": 15.79,
   "unit": "",
-  "now_display": "~15.4 (28 Dec close, up 4% from a two-month low of 14.8; Yahoo Finance)",
+  "now_display": "~15.8 (29 Dec, late session, up about 2.3%; Yahoo Finance)",
   "thresholds": "15 → 30"
  },
  {
@@ -78,9 +78,9 @@
   "weight": 0.15,
   "calm": 0,
   "breach": 1,
-  "now": 0.6,
+  "now": 0.65,
   "unit": "score",
-  "now_display": "WSJ 4 Dec: annualised revenue ~US$50bn, ~20% below internal Q4 target; funding round cut to US$20bn from US$30bn; 2026 cash burn ~US$45bn; lenders want chip loans repaid in three years, not five (FT, 20 Dec)",
+  "now_display": "Judgement raised to 0.65 from 0.6: FT (via Benzinga, 29 Dec) reports OpenAI missed internal Q4 targets; WSJ: funding round cut to US$20bn from US$30bn; 2026 cash burn ~US$45bn; lenders want chip loans repaid in three years, not five (FT, 20 Dec)",
   "thresholds": "Funded → delayed or renegotiated"
  }
 ]

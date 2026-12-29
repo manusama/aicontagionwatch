@@ -24,13 +24,13 @@
    {
     "id": "ust10",
     "label": "US 10-year bond yield",
-    "now": 5.04,
+    "now": 5.06,
     "low": 4.0,
     "high": 5.5,
     "weight": 0.35,
-    "display": "~5.04%",
-    "asof": "28 Dec 2026 (close)",
-    "source": "The Company Chronicle, 28 Dec (10-yr 5.04%, unchanged)"
+    "display": "~5.06%",
+    "asof": "29 Dec 2026 (close)",
+    "source": "AP via WHEC and Invezz, 29 Dec (10-yr about 5.06%, briefly 5.10%)"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 89.9,
+    "now": 89.37,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$89.9",
-    "asof": "28 Dec 2026 (intraday)",
-    "source": "NDTV Profit via ROIC.ai, 28 Dec (Brent down 1% at US$89.90 during the session)"
+    "display": "~US$89.4",
+    "asof": "29 Dec 2026 (settle)",
+    "source": "TipRanks, 29 Dec (Brent settled down 0.87% at US$89.37)"
    },
    {
     "id": "aucpi",

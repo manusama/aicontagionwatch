@@ -3,45 +3,45 @@
   "id": "spx",
   "group": "Equities",
   "label": "S&P 500",
-  "display": "~7,394",
-  "value": 7418.97,
-  "change": "Down 0.34% to 7,393.56 on Tuesday 29 Dec, a second straight loss, as the 10-yr yield climbed to its highest since early December and big tech slipped again. The Dow edged down 0.05% to 50,456.72. Roughly 58% of S&P 500 stocks closed lower, so the selling was wider than Monday but still mild. About 5.5% below the 6 October high",
+  "display": "~7,331",
+  "value": 7393.56,
+  "change": "Down 0.84% to 7,331.17 on Wednesday 30 Dec, a third straight loss, after minutes of the Fed's December meeting showed almost all officials expect further rate rises. The Dow fell 0.98% (494 points) to 49,961.35. The selling was broad: at midday about 88% of S&P 500 stocks were down and the equal-weight S&P 500 fell 0.7%. About 6.4% below the 6 October high",
   "status": "Watch",
-  "asof": "Close 29 Dec 2026",
-  "source": "Invezz 29 Dec (closes); AP via WHEC 29 Dec (breadth); TipRanks 29 Dec"
+  "asof": "Close 30 Dec 2026",
+  "source": "Yahoo Finance live 30 Dec (closes); IBTimes 30 Dec; TheStreet Pro 30 Dec (midday breadth)"
  },
  {
   "id": "ndx",
   "group": "Equities",
   "label": "Nasdaq Composite",
-  "display": "~24,936",
-  "value": 25090.63,
-  "change": "Down 0.61% to 24,936.23 on Tue 29 Dec. Alphabet fell about 1.6% after disclosing that a hacker copied code from two Gemini AI models over Christmas (Google says no customer or training data was reached), Oracle fell about 2% and Micron about 4.5%. Anthropic was up about 0.2% at midday, a week before its 5 January lock-up expiry (disclosure: Claude is made by Anthropic). The Russell 2000 was down about 0.4% late in the session",
+  "display": "~24,730",
+  "value": 24936.23,
+  "change": "Down 0.83% to 24,729.82 on Wed 30 Dec. The Russell 2000 of smaller companies fell harder, down 1.63% to 2,642.48, so this was a broad sell-off rather than a tech-only one. Nvidia and Meta fell about 2% and SpaceX about 2-3%; Anthropic rose about 2%, a few sessions before its 5 January lock-up expiry, after falling 2.5% on Tuesday (disclosure: Claude is made by Anthropic). Cybersecurity stocks such as Palo Alto and CrowdStrike rose",
   "status": "Watch",
-  "asof": "Close 29 Dec 2026",
-  "source": "Invezz 29 Dec (close, Oracle, Micron); AP via WHEC 29 Dec (Alphabet); Benzinga 29 Dec midday (Anthropic, Gemini); Yahoo Finance live 29 Dec (Russell 2000, late)"
+  "asof": "Close 30 Dec 2026",
+  "source": "Yahoo Finance live 30 Dec (closes, Russell 2000, stocks); FinanceFeeds 30 Dec (Anthropic Tuesday close)"
  },
  {
   "id": "sox",
   "group": "Equities",
   "label": "Semiconductor index (SOX)",
-  "display": "~9,670 (approx.)",
-  "value": 9820,
-  "change": "Fell on Tue 29 Dec, with chip stocks sliding further in the afternoon ahead of the export-control law taking effect on 1 January (no index close published; the iShares chip fund was down about 1.5% at midday, implying roughly 9,670). Micron fell about 4.5%, SiTime, Astera Labs and MACOM 4-5% at midday, and Intel 1.6%. Rare-earth miners rose again on fears of Chinese export curbs",
+  "display": "~9,560 (approx.)",
+  "value": 9670,
+  "change": "Fell again on Wed 30 Dec, down about 1.1% at midday after starting higher, on the eve of the export-control law taking effect on 1 January (no index close published; roughly 9,560 implied). Nvidia fell 2.5%. The Information reported that Broadcom is financing up to US$15.7bn for Oracle to buy custom Broadcom chips for OpenAI, a sign big customers are shifting some spending away from Nvidia",
   "status": "Watch",
-  "asof": "29 Dec 2026 (approx.)",
-  "source": "Benzinga 29 Dec midday (SOXX, chip names); StockTitan live 29 Dec (afternoon slide, rare earths); Invezz 29 Dec (Micron, Intel)"
+  "asof": "30 Dec 2026 (approx.)",
+  "source": "TheStreet Pro 30 Dec (midday SOX); Bloomberg via SWI swissinfo 30 Dec (Nvidia); Benzinga 30 Dec (Broadcom-Oracle financing, The Information)"
  },
  {
   "id": "nvda",
   "group": "Equities",
   "label": "Nvidia after Huang’s return",
-  "display": "~US$140.2",
-  "value": 141.85,
-  "change": "Fell about 1.2% on Tue 29 Dec (about US$140.15 implied from Monday's US$141.85 close) as chipmakers slipped ahead of the export law's 1 January start. Nvidia is down about 25% this year. S&P Global's 22 Dec rating cut to AA− (outlook negative) still stands; S&P stresses no violations have been established",
+  "display": "~US$136.6",
+  "value": 140.15,
+  "change": "Fell 2.5% on Wed 30 Dec (about US$136.65 implied from Tuesday's roughly US$140.15), its third straight fall, the day before the export-control law starts on 1 January. A report that Broadcom will finance up to US$15.7bn of custom chips for Oracle and OpenAI added to worry about customers designing their own chips. Nvidia is down more than a quarter this year. S&P Global's 22 Dec rating cut to AA− (outlook negative) still stands; S&P stresses no violations have been established",
   "status": "Watch",
-  "asof": "Close 29 Dec 2026 (approx.)",
-  "source": "AP via WHEC 29 Dec (move); Eurasia Business News 29 Dec (year-to-date); Kalkine 24 Dec (S&P rating)"
+  "asof": "Close 30 Dec 2026 (approx.)",
+  "source": "Bloomberg via SWI swissinfo 30 Dec (move); Benzinga 30 Dec (Broadcom-Oracle report); Kalkine 24 Dec (S&P rating)"
  },
  {
   "id": "amd",
@@ -49,21 +49,21 @@
   "label": "AMD after Nvidia’s CEO exit",
   "display": "~US$477 (premarket)",
   "value": 484.15,
-  "change": "Down 1.4% at US$477.22 before the open on Tue 29 Dec (implying a Monday close of about US$484, higher than the earlier estimate here); no closing price published. Pressured by the export-control law and reports that China may widen rare-earth export curbs in response. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
+  "change": "Up about 1.1% before the open on Wed 30 Dec (TheStreet); no closing price published. Tuesday it was down 1.4% premarket at US$477.22. Pressured by the export-control law and reports that China may widen rare-earth export curbs in response. The Hunterbrook firmware allegation remains unresolved (AMD denies wrongdoing)",
   "status": "Watch",
-  "asof": "29 Dec 2026 (premarket)",
-  "source": "Benzinga 29 Dec (premarket, rare earths); StockTitan 24 Dec"
+  "asof": "30 Dec 2026 (premarket)",
+  "source": "TheStreet Pro 30 Dec (premarket); Benzinga 29 Dec (premarket, rare earths); StockTitan 24 Dec"
  },
  {
   "id": "vix",
   "group": "Equities",
   "label": "VIX volatility index",
-  "display": "~15.8",
-  "value": 15.43,
-  "change": "Up about 2.3% to roughly 15.8 late on Tue 29 Dec, a little above the 15 calm level, as stocks fell for a second day",
+  "display": "~16.9",
+  "value": 15.79,
+  "change": "Up 8.6% to 16.89 at the close on Wed 30 Dec, its highest in a while but still close to the 15 calm level and far from the 30 stress level",
   "status": "Watch",
-  "asof": "29 Dec 2026 (late session)",
-  "source": "Yahoo Finance live 29 Dec (about 1h 49m before the close)"
+  "asof": "Close 30 Dec 2026",
+  "source": "Yahoo Finance live 30 Dec"
  },
  {
   "id": "crwv",
@@ -82,10 +82,10 @@
   "label": "Oracle 5-yr default protection",
   "display": "~358 bp",
   "value": 360,
-  "change": "About 357.5 bp on Thu 24 Dec (Investing.com data), little changed from about 360 bp on 17 Dec and below the ~420 bp record reported on 8 Dec; no newer dated figure published. Still well above this watch's 300 bp bursting level. Oracle shares fell about 2% on Tue 29 Dec after a nearly 4% intraday drop on Monday, on worry about its reliance on OpenAI (about half its US$638bn backlog) after the FT reported OpenAI missed internal fourth-quarter targets. Free cash flow was −US$24.4bn last quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's",
+  "change": "About 357.5 bp on Thu 24 Dec (Investing.com data), little changed from about 360 bp on 17 Dec and below the ~420 bp record reported on 8 Dec; no newer dated figure published. Still well above this watch's 300 bp bursting level. Oracle shares fell about 2% on Tue 29 Dec, on worry about its reliance on OpenAI (about half its US$638bn backlog) after the FT reported OpenAI missed internal fourth-quarter targets. Free cash flow was −US$24.4bn last quarter and debt is about US$135bn. Rated BBB− by S&P (one notch above junk) and Baa2 with a negative outlook by Moody's. The Information reported on 30 Dec that Broadcom will provide up to US$15.7bn of financing for Oracle to buy custom Broadcom chips for OpenAI, adding to vendor financing on Oracle's build-out",
   "status": "Stress",
   "asof": "24 Dec 2026",
-  "source": "Investing.com data via AIStockWire 28 Dec; Invezz 29 Dec and Benzinga 29 Dec (shares, OpenAI, backlog); S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release 14 Dec"
+  "source": "Investing.com data via AIStockWire 28 Dec; Invezz 29 Dec and Benzinga 29 Dec (shares, OpenAI, backlog); S&P Global Market Intelligence via Benzinga 16 Dec; Oracle Q2 FY27 release 14 Dec; Benzinga 30 Dec (Broadcom financing, The Information)"
  },
  {
   "id": "googl",
@@ -124,12 +124,12 @@
   "id": "hyoas",
   "group": "Credit",
   "label": "US high-yield bond spread",
-  "display": "365 bp",
-  "value": 380,
-  "change": "Narrowed to 365 bp on Fri 18 Dec from 380 bp on 11 Dec, below the November high of about 377 bp, as worries about AI debt eased. Stress is still concentrated in AI borrowers: a tracker of AI-related bonds showed a median spread of 526 bp on 10 Dec against 265 bp for the broad junk market. Still well below crisis levels",
+  "display": "352 bp",
+  "value": 365,
+  "change": "Narrowed to 352 bp on Mon 28 Dec from 365 bp on 18 Dec, the lowest in this watch for weeks, so the broad junk-bond market is still calm. Stress is concentrated in AI borrowers: a tracker of AI-related bonds showed a median spread of 526 bp on 10 Dec against 265 bp for the broad junk market. Well below crisis levels",
   "status": "Watch",
-  "asof": "18 Dec 2026",
-  "source": "ICE BofA US High Yield OAS (FRED BAMLH0A0HYM2) via MacroRadar and GovSpending, 18 Dec; FinancialMarkets.com 14 Dec (AI bond tracker)"
+  "asof": "28 Dec 2026",
+  "source": "ICE BofA US High Yield OAS (FRED BAMLH0A0HYM2) via GovSpending, 28 Dec; FinancialMarkets.com 14 Dec (AI bond tracker)"
  },
  {
   "id": "capex",
@@ -147,11 +147,11 @@
   "group": "Macro",
   "label": "US 10-yr Treasury yield",
   "display": "~5.06%",
-  "value": 5.04,
-  "change": "Rose to about 5.06% on Tue 29 Dec from 5.03% on Monday, briefly touching 5.10%, its highest since early December, after a weak US$44bn seven-year note auction (high yield 4.985%). The 2-yr was about 4.87% and the 30-yr about 5.46% at midday. Yields rising while stocks fall is the opposite of the bursting pattern (yields falling sharply as stocks fall), but it adds pressure on debt-funded AI build-outs",
+  "value": 5.06,
+  "change": "Little changed at about 5.06% on Wed 30 Dec after touching 5.09%, holding near its highest since early December after the Fed minutes signalled more hikes. The US dollar rose to its highest in about 21 months. Yields holding up while stocks fall is the opposite of the bursting pattern (yields falling sharply as stocks fall), but it keeps pressure on debt-funded AI build-outs. No 2-yr or 30-yr close found (Tuesday: 2-yr about 4.87%, 30-yr about 5.46%)",
   "status": "Stress",
-  "asof": "Close 29 Dec 2026",
-  "source": "AP via WHEC 29 Dec; Invezz 29 Dec; Eurasia Business News 29 Dec (auction); Benzinga 29 Dec midday (2-yr, 30-yr)"
+  "asof": "Close 30 Dec 2026",
+  "source": "Yahoo Finance live 30 Dec; TheStreet Pro 30 Dec (intraday); Bloomberg via SWI swissinfo 30 Dec (dollar)"
  },
  {
   "id": "fed",
@@ -159,21 +159,21 @@
   "label": "US Fed funds rate",
   "display": "4.00–4.25%",
   "value": 4.25,
-  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec and its projections show two more hikes in 2027. November PCE inflation was 3.8% a year and core PCE 3.4%, the highest core reading since November 2023. CME FedWatch put the chance of a hike at the 26-27 January meeting at about 82% on 29 Dec (85% on 24 Dec). Minutes of the December meeting come out on Wednesday 30 Dec at 2pm New York time (6am Thursday 31 Dec in Melbourne)",
+  "change": "The Fed raised rates by 25 bp to 4.00-4.25% on 9 Dec. Minutes released on 30 Dec show every official backed that hike, almost all see further rises as appropriate, a couple favoured a half-point move, and most judged that progress on inflation has stalled, with the AI build-out cited as a driver of prices for data-centre goods and services. November PCE inflation was 3.8% a year and core 3.4%. CME FedWatch puts the chance of a hike at the 26-27 January meeting at about 85% and of another by March at about 61% (30 Dec)",
   "status": "Stress",
-  "asof": "29 Dec 2026",
-  "source": "CME FedWatch via Yahoo Finance live 29 Dec; Kalkine 24 Dec; Unbiased Headlines 23 Dec (PCE)"
+  "asof": "30 Dec 2026",
+  "source": "Fed minutes via Seoul Economic Daily 31 Dec and IBTimes 30 Dec (FedWatch); Unbiased Headlines 23 Dec (PCE)"
  },
  {
   "id": "oil",
   "group": "Macro",
   "label": "Oil (WTI crude)",
-  "display": "~US$78.9",
-  "value": 80.2,
-  "change": "WTI settled down 1.2% at US$78.93 and Brent down 0.87% at US$89.37 on Tue 29 Dec, giving up an earlier rise of more than 1% on reports of tanker attacks near the Strait of Hormuz, after Iran rejected a US proposal for direct talks. Markets are treating the US strike on Havana as contained. US crude is still up strongly in 2026",
+  "display": "~US$76.4",
+  "value": 78.93,
+  "change": "WTI settled down 3.3% at US$76.36 and Brent down 2.6% at US$87.03 on Wed 30 Dec after US crude stocks unexpectedly rose 5 million barrels (a fall had been expected). Tanker attacks near the Strait of Hormuz and new Houthi strikes in Saudi Arabia did not lift prices",
   "status": "Watch",
-  "asof": "Settle 29 Dec 2026",
-  "source": "TipRanks 29 Dec (settlements, Hormuz); Eurasia Business News 29 Dec (Iran talks, Cuba)"
+  "asof": "Settle 30 Dec 2026",
+  "source": "Oklahoma Energy Today 30 Dec (settlements, EIA, Investing.com)"
  },
  {
   "id": "cpi",
@@ -190,22 +190,22 @@
   "id": "gold",
   "group": "Havens",
   "label": "Gold",
-  "display": "~US$3,559/oz",
-  "value": 3606.0,
-  "change": "Fell about 1.2% to roughly US$3,559/oz late on Tue 29 Dec (February futures) as Treasury yields rose. Gold falling while stocks dip only mildly is not the 'everything falls together' pattern, which would need broad forced selling",
+  "display": "~US$3,521/oz",
+  "value": 3558.5,
+  "change": "Comex gold settled 0.86% lower at US$3,520.60/oz on Wed 30 Dec, and spot gold fell to its lowest in about 16 months as the US dollar strengthened after the Fed minutes. Gold falling alongside stocks is worth watching, but it reflects a stronger dollar and higher rates more than forced selling",
   "status": "Watch",
-  "asof": "29 Dec 2026 (late session)",
-  "source": "Yahoo Finance live 29 Dec (US$3,558.50, down 44.60)"
+  "asof": "Settle 30 Dec 2026",
+  "source": "GoldSeek 30 Dec (Comex settle); Bloomberg via SWI swissinfo 30 Dec (spot low)"
  },
  {
   "id": "copper",
   "group": "Havens",
   "label": "Copper",
-  "display": "~US$5.46/lb",
+  "display": "~US$5.49/lb",
   "value": 5.46,
-  "change": "About US$5.46/lb at midday on Mon 28 Dec, down about 1.0%, after its best week since October",
+  "change": "About US$5.49/lb at midday on Wed 30 Dec, up about 1%",
   "status": "Watch",
-  "asof": "28 Dec 2026 (midday)",
-  "source": "TheStreet Pro live blog 28 Dec; SquawkNews 24 Dec"
+  "asof": "30 Dec 2026 (midday)",
+  "source": "TheStreet Pro 30 Dec"
  }
 ]

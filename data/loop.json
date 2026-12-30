@@ -106,5 +106,11 @@
   "type": "Funding backstop (reported)",
   "amount": "Undisclosed",
   "note": "Reported 21 Dec 2026: Broadcom has agreed to backstop much of the funding for OpenAI's custom AI chips, which Broadcom designs and supplies, so the chipmaker carries part of its own customer's financing risk (Yahoo Finance live, 21 Dec)"
+ },
+ {
+  "flow": "Broadcom (financing) → Oracle → OpenAI custom chips",
+  "type": "Vendor financing (reported)",
+  "amount": "Up to US$15.7bn",
+  "note": "Reported 30 Dec 2026 by The Information (via Benzinga): Oracle has arranged up to US$15.7bn of financing from Broadcom to buy Broadcom-designed custom 'Jalapeno' AI chips for OpenAI, so the chip supplier funds its own sale through a cash-burning middleman"
  }
 ]

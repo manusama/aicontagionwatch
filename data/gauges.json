@@ -29,8 +29,8 @@
     "high": 5.5,
     "weight": 0.35,
     "display": "~5.06%",
-    "asof": "29 Dec 2026 (close)",
-    "source": "AP via WHEC and Invezz, 29 Dec (10-yr about 5.06%, briefly 5.10%)"
+    "asof": "30 Dec 2026 (close)",
+    "source": "Yahoo Finance live, 30 Dec (10-yr about 5.06%, touched 5.09%)"
    },
    {
     "id": "uscpi",
@@ -46,13 +46,13 @@
    {
     "id": "brent",
     "label": "Brent crude oil",
-    "now": 89.37,
+    "now": 87.03,
     "low": 70,
     "high": 120,
     "weight": 0.2,
-    "display": "~US$89.4",
-    "asof": "29 Dec 2026 (settle)",
-    "source": "TipRanks, 29 Dec (Brent settled down 0.87% at US$89.37)"
+    "display": "~US$87.0",
+    "asof": "30 Dec 2026 (settle)",
+    "source": "Oklahoma Energy Today citing Investing.com, 30 Dec (Brent settled down 2.62% at US$87.03)"
    },
    {
     "id": "aucpi",

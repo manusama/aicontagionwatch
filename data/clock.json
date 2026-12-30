@@ -44,7 +44,7 @@
   "breach": 5.5,
   "now": 5.06,
   "unit": "%",
-  "now_display": "~5.06% (29 Dec close, up from 5.03%; briefly 5.10%, highest since early Dec; 2-yr ~4.87%)",
+  "now_display": "~5.06% (30 Dec close, little changed after the Fed minutes; touched 5.09% intraday)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -56,7 +56,7 @@
   "breach": 3,
   "now": 2,
   "unit": "hikes",
-  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; dots show two more in 2027; CME FedWatch ~82% odds of a 27 Jan hike, 29 Dec; minutes due 30 Dec)",
+  "now_display": "~2 (Dec hike delivered to 4.00-4.25%; minutes 30 Dec: almost all officials see further hikes as appropriate, a couple floated a half-point move; CME FedWatch ~85% odds of a 27 Jan hike and ~61% of another by March, 30 Dec)",
   "thresholds": "0 → 3 hikes"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 15.79,
+  "now": 16.89,
   "unit": "",
-  "now_display": "~15.8 (29 Dec, late session, up about 2.3%; Yahoo Finance)",
+  "now_display": "~16.9 (30 Dec close, up about 8.6% as stocks fell for a third day; Yahoo Finance)",
   "thresholds": "15 → 30"
  },
  {

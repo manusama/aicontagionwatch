@@ -1,7 +1,7 @@
 [
  {
   "id": "takeaway",
-  "text": "US stocks fell for a third day on Wednesday 30 December, and more broadly: the S&P 500 lost 0.84%, the Nasdaq 0.83% and smaller companies 1.6%, after Fed minutes showed almost all officials expect more rate rises. Nvidia fell 2.5% the day before the chip export law starts and the VIX rose to about 16.9, edging the clock a little closer to midnight (still about 4.3 minutes); falls are still small, credit is calm and yields are not dropping, so this is not yet a bust. Next: US markets are open on New Year's Eve (closing 8am Friday 1 January Melbourne time) and shut on New Year's Day, the export law takes effect on 1 January, Anthropic's lock-up expires on 5 January (disclosure: Claude is made by Anthropic) and Australian November CPI comes out at 11:30am on Wednesday 7 January."
+  "text": "US stocks fell for a fourth day on Thursday 31 December, the last trading day of 2026: the S&P 500 and the Dow lost 0.9% and the Nasdaq 1%, with about 95% of S&P 500 stocks down, after oil jumped about 6-7% on a report the US may resume strikes on Iran and the 10-yr yield rose to about 5.21%. Higher yields and a VIX near 19 moved the clock closer to midnight (about 4.0 minutes, from 4.3); falls are still small, broad credit is calm and gold and miners rose, so this is not yet a bust. Next: US markets are shut on New Year's Day and next close on Monday 4 January (8am Tuesday 5 January Melbourne time), the chip export law takes effect on 1 January, Anthropic's lock-up expires on 5 January (disclosure: Claude is made by Anthropic) and Australian November CPI comes out at 11:30am on Wednesday 7 January."
  },
  {
   "id": "imf",
@@ -17,6 +17,6 @@
  },
  {
   "id": "disclaimer",
-  "text": "Research snapshot as at 31 Dec 2026 Melbourne time (market data to the US close on Wed 30 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
+  "text": "Research snapshot as at 1 Jan 2027 Melbourne time (market data to the US close on Thu 31 Dec), built from public sources. Claude is made by Anthropic, which appears in this data. I’m not a licensed financial adviser and this isn’t a recommendation to buy or sell anything. It’s a framework for your own decisions or a conversation with an adviser."
  }
 ]

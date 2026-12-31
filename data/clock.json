@@ -42,9 +42,9 @@
   "weight": 0.1,
   "calm": 4.0,
   "breach": 5.5,
-  "now": 5.06,
+  "now": 5.21,
   "unit": "%",
-  "now_display": "~5.06% (30 Dec close, little changed after the Fed minutes; touched 5.09% intraday)",
+  "now_display": "~5.21% (31 Dec, up from 5.06% as oil jumped on a report of possible new US strikes on Iran; AP)",
   "thresholds": "4.0% → 5.5%"
  },
  {
@@ -66,9 +66,9 @@
   "weight": 0.1,
   "calm": 15,
   "breach": 30,
-  "now": 16.89,
+  "now": 18.73,
   "unit": "",
-  "now_display": "~16.9 (30 Dec close, up about 8.6% as stocks fell for a third day; Yahoo Finance)",
+  "now_display": "~18.7 (31 Dec midday, up about 11%; touched ~19.3; no close found; Longbridge)",
   "thresholds": "15 → 30"
  },
  {

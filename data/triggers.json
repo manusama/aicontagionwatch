@@ -7,8 +7,8 @@
  },
  {
   "signal": "Chip stocks",
-  "why": "Chipmakers fell for a third day on Wednesday 30 Dec, the eve of the export-control law taking effect on 1 January (China has promised 'resolute countermeasures' and may widen rare-earth curbs). The chip index was down about 1.1% at midday and Nvidia closed down 2.5% (roughly US$136.6). The Information reported Broadcom will finance up to US$15.7bn for Oracle to buy custom Broadcom chips for OpenAI, adding to worry about customers moving away from Nvidia. S&P Global's cut to Nvidia's credit rating (AA−, outlook negative) still stands.",
-  "status": "Third day down; export law starts 1 Jan",
+  "why": "Chipmakers fell for a fourth day on Thursday 31 Dec, the eve of the export-control law taking effect on 1 January (China has promised 'resolute countermeasures' and may widen rare-earth curbs). Micron fell 2.8%, AMD 2.2%, Broadcom 1.6% and Nvidia about 1.3-1.8% (about US$134.85). Nvidia ends 2026 down about 28%. Broadcom's reported financing of up to US$15.7bn of custom chips for Oracle and OpenAI adds to worry about customers moving away from Nvidia. S&P Global's cut to Nvidia's credit rating (AA-, outlook negative) still stands.",
+  "status": "Fourth day down; export law starts 1 Jan",
   "state": "Watch"
  },
  {
@@ -19,27 +19,27 @@
  },
  {
   "signal": "Oracle and CoreWeave credit",
-  "why": "No newer dated default-protection figures have been published. Oracle's was about 357.5 bp on Thursday 24 Dec (Investing.com data), below the ~420 bp record of 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,159 bp on 23 Dec (Bloomberg data), below the 1,500 bp distress level. The Information reported on 30 Dec that Broadcom will provide up to US$15.7bn of financing for Oracle to buy custom chips for OpenAI, more vendor financing for a company that burned US$24.4bn of free cash last quarter. The broad high-yield spread narrowed to 352 bp on 28 Dec.",
+  "why": "No newer dated default-protection figures have been published. Oracle's was about 357.5 bp on Thursday 24 Dec (Investing.com data), below the ~420 bp record of 8 Dec but still above the 300 bp bursting threshold. CoreWeave's was about 1,159 bp on 23 Dec (Bloomberg data), below the 1,500 bp distress level. The Information reported on 30 Dec that Broadcom will provide up to US$15.7bn of financing for Oracle to buy custom chips for OpenAI, more vendor financing for a company that burned US$24.4bn of free cash last quarter. Oracle shares fell about 2.3% and CoreWeave's about 3.9% on Thursday 31 Dec. The broad high-yield spread narrowed to 352 bp on 28 Dec.",
   "status": "Oracle ~358 bp; CoreWeave ~1,159 bp, easing",
   "state": "Stress"
  },
  {
   "signal": "AI lab IPOs and funding",
-  "why": "The FT reported that OpenAI missed its internal fourth-quarter targets; it is still trying to finish a funding round cut to US$20bn from US$30bn, and its lenders want shorter loan terms. Its custom chips are now reportedly being financed by Broadcom through Oracle (up to US$15.7bn). Anthropic rose about 2% on Wednesday 30 Dec after falling 2.5% on Tuesday; up to 303 million shares become eligible for sale when a lock-up expires on 5 January, with another expiry on 19 January. (Disclosure: Claude is made by Anthropic.)",
-  "status": "OpenAI Q4 miss reported; Anthropic lock-up 5 Jan",
+  "why": "The FT reported that OpenAI missed its internal fourth-quarter targets; it is still trying to finish a funding round cut to US$20bn from US$30bn, and its lenders want shorter loan terms. Anthropic fell about 7% to around US$142 on Thursday 31 Dec, after a 2% rise on Wednesday; up to 303 million shares become eligible for sale when a lock-up expires on 5 January, with another expiry on 19 January. (Disclosure: Claude is made by Anthropic.)",
+  "status": "Anthropic down ~7% before 5 Jan lock-up",
   "state": "Watch"
  },
  {
   "signal": "10-yr Treasury yield",
-  "why": "The 10-yr held at about 5.06% on Wednesday after touching 5.09%, near its highest since early December, as the Fed minutes pointed to more hikes. A bursting pattern would show yields falling sharply as stocks fall; instead they are holding up, which keeps pressure on debt-funded AI build-outs.",
-  "status": "~5.06%, holding near Dec high",
+  "why": "The 10-yr jumped to about 5.21% on Thursday from 5.06%, and the 2-yr to about 4.99%, as oil surged on a report of possible new US strikes on Iran and revived inflation fears. It is set to be the first year-end above 5.1% since 2000. A bursting pattern would show yields falling sharply as stocks fall; instead they are rising, which keeps pressure on debt-funded AI build-outs.",
+  "status": "~5.21%, up sharply",
   "state": "Stress"
  },
  {
   "signal": "Oil, Iran and now Cuba",
-  "why": "Oil fell sharply on Wednesday 30 Dec: WTI settled down 3.3% at US$76.36 and Brent down 2.6% at US$87.03 after an unexpected 5-million-barrel rise in US crude stocks. Tanker attacks near the Strait of Hormuz and new Houthi strikes in Saudi Arabia did not lift prices. Markets still treat the US strike on Havana as contained. The risk is a wider conflict while the Iran war is still running, not lost supply.",
-  "status": "Oil down ~3% on stock build",
-  "state": "Watch"
+  "why": "Oil jumped on Thursday 31 Dec: WTI settled up 5.9% at US$80.87 and Brent up 7.1% at US$90.33 after Reuters reported Washington may resume strikes on Iran; Trump told Axios no decision had been made. Unconfirmed reports of sea mines in the Red Sea also featured. Markets still treat the US strike on Havana as contained. The risk is a wider conflict while the Iran war is still running.",
+  "status": "Oil up ~6-7% on Iran strike report",
+  "state": "Stress"
  },
  {
   "signal": "Private credit and non-banks",
@@ -49,8 +49,8 @@
  },
  {
   "signal": "Market breadth",
-  "why": "Wednesday's fall was broader: the S&P 500 fell 0.84%, the Nasdaq 0.83%, the Dow 0.98% and the Russell 2000 of smaller companies 1.63%. At midday about 88% of S&P 500 stocks were down and the equal-weight index fell 0.7%. The VIX rose 8.6% to 16.9. Tech and the broad market are now falling together, an early form of the bursting pattern, though the falls are still small.",
-  "status": "Broad third down day; VIX ~16.9",
+  "why": "Thursday's fall was broad again: the S&P 500 and the Dow fell 0.9%, the Nasdaq 0.96%, and the Russell 2000 of smaller companies was down about 1.4-1.6% in the afternoon. About 95% of S&P 500 stocks fell and all 11 sectors were lower. The VIX rose to about 18.7 at midday. Tech and the broad market are falling together for a fourth day, an early form of the bursting pattern, though each day's fall is still under 1%.",
+  "status": "Fourth broad down day; VIX ~18.7",
   "state": "Watch"
  }
 ]
